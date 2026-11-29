@@ -1,6 +1,6 @@
 {
  "fonte": "openrouter",
- "coletadoEm": "2026-11-28T17:16:38.948Z",
+ "coletadoEm": "2026-11-29T17:20:05.628Z",
  "modelos": [
   {
    "origem": "inclusionai/lingsante-3.1-air-vl",
@@ -403,8 +403,8 @@
    "chave": "kimi-k3.1-pro",
    "nome": "Kimi K3.1 Pro",
    "empresa": "Moonshot AI",
-   "precoEntrada": 0.2403,
-   "precoSaida": 8.4023,
+   "precoEntrada": 0.253,
+   "precoSaida": 8.8,
    "contexto": 1048576,
    "lancamento": "2026-10-23",
    "aberto": true,
@@ -1844,7 +1844,7 @@
    "nome": "Nemotron 3 Ultra",
    "empresa": "NVIDIA",
    "precoEntrada": 0.5,
-   "precoSaida": 2.2,
+   "precoSaida": 2.15,
    "contexto": 262144,
    "lancamento": "2026-06-04",
    "aberto": true,
@@ -2407,8 +2407,8 @@
    "chave": "qwen3.5-9b",
    "nome": "Qwen3.5-9B",
    "empresa": "Alibaba",
-   "precoEntrada": 0.085,
-   "precoSaida": 0.125,
+   "precoEntrada": 0.078,
+   "precoSaida": 0.114,
    "contexto": 262144,
    "lancamento": "2026-03-10",
    "aberto": true,
@@ -3319,8 +3319,8 @@
    "chave": "gpt-oss-20b",
    "nome": "gpt-oss-20b",
    "empresa": "OpenAI",
-   "precoEntrada": 0.03,
-   "precoSaida": 0.13,
+   "precoEntrada": 0.075,
+   "precoSaida": 0.3,
    "contexto": 131072,
    "lancamento": "2025-08-05",
    "aberto": true,
@@ -3445,18 +3445,6 @@
    "lancamento": "2025-07-21",
    "aberto": true,
    "hf": "Qwen/Qwen3-235B-A22B-Instruct-2507"
-  },
-  {
-   "origem": "moonshotai/kimi-k2",
-   "chave": "kimi-k2",
-   "nome": "Kimi K2 0711",
-   "empresa": "Moonshot AI",
-   "precoEntrada": 0.57,
-   "precoSaida": 2.3,
-   "contexto": 131072,
-   "lancamento": "2025-07-11",
-   "aberto": true,
-   "hf": "moonshotai/Kimi-K2-Instruct"
   },
   {
    "origem": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
