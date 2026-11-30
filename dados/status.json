@@ -1,27 +1,27 @@
 {
  "openrouter": {
   "ok": true,
-  "coletadoEm": "2026-11-29T17:20:05.628Z",
-  "tentativa": "2026-11-29T17:20:05.628Z"
+  "coletadoEm": "2026-11-30T21:49:02.032Z",
+  "tentativa": "2026-11-30T21:49:02.032Z"
  },
  "livebench": {
   "ok": true,
-  "coletadoEm": "2026-11-29T17:20:06.076Z",
-  "tentativa": "2026-11-29T17:20:06.076Z"
+  "coletadoEm": "2026-11-30T21:49:02.511Z",
+  "tentativa": "2026-11-30T21:49:02.511Z"
  },
  "lmarena": {
   "ok": true,
-  "coletadoEm": "2026-11-29T17:20:07.409Z",
-  "tentativa": "2026-11-29T17:20:07.409Z"
+  "coletadoEm": "2026-11-30T21:49:04.274Z",
+  "tentativa": "2026-11-30T21:49:04.274Z"
  },
  "artificialanalysis": {
   "ok": true,
-  "coletadoEm": "2026-11-29T17:20:08.038Z",
-  "tentativa": "2026-11-29T17:20:08.038Z"
+  "coletadoEm": "2026-11-30T21:49:05.623Z",
+  "tentativa": "2026-11-30T21:49:05.623Z"
  },
  "cambio": {
   "ok": true,
-  "coletadoEm": "2026-11-29T17:20:08.521Z",
-  "tentativa": "2026-11-29T17:20:08.521Z"
+  "coletadoEm": "2026-11-30T21:49:06.087Z",
+  "tentativa": "2026-11-30T21:49:06.087Z"
  }
 }
