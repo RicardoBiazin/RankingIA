@@ -143,6 +143,13 @@
   ]
  },
  {
+  "chave": "gemini-2.5-flash",
+  "parecidas": [
+   "gemini-2.5-flash-image",
+   "gemini-2.5-flash-lite"
+  ]
+ },
+ {
   "chave": "kimi-k2-turbo",
   "parecidas": [
    "kimi",
