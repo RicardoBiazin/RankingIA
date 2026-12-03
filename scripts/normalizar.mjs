@@ -3,7 +3,7 @@
 // Uso: node scripts/normalizar.mjs
 
 import { chave, empresaPorNome, familia, versao, gravarJSON, lerJSON } from './util.mjs';
-import { METRICAS, CATEGORIAS_LB, CATEGORIAS, EXIGE_UMA_DE, PESO_NEUTRO } from '../src/pesos.mjs';
+import { FONTES, METRICAS, CATEGORIAS_LB, CATEGORIAS, EXIGE_UMA_DE, PESO_NEUTRO } from '../src/pesos.mjs';
 
 const aliases = lerJSON('dados/aliases.json', {});
 const k = (origem) => { const c = chave(origem); return aliases[c] ?? c; };
@@ -166,7 +166,8 @@ const candidatos = lista.filter((x) => !x.origens.openrouter).map((x) => ({
 
 const hoje = new Date().toISOString().slice(0, 10);
 const fontes = {};
-for (const [id, s] of Object.entries(status)) fontes[id] = { ok: s.ok, coletadoEm: s.coletadoEm ?? null, erro: s.ok ? null : s.erro ?? null };
+// Notícias e tradução não são fonte de nota: têm status próprio e não entram no rodapé.
+for (const [id, s] of Object.entries(status)) if (id in FONTES) fontes[id] = { ok: s.ok, coletadoEm: s.coletadoEm ?? null, erro: s.ok ? null : s.erro ?? null };
 if (lb) fontes.livebench.release = lb.release;
 if (arena) fontes.lmarena.datas = Object.fromEntries(Object.entries(arena.arenas).map(([n, a]) => [n, a.data]));
 

@@ -13,6 +13,15 @@ O site junta placares públicos numa nota de 0 a 100 e mostra preço, contexto e
 
 A página inicial tem 3 visuais alternativos além do Padrão, escolhidos no menu "Visual" do cabeçalho: **Instagram** (`/instagram/`, feed com stories das empresas), **Lens** (`/lens/`, busca visual com mosaico) e **Apple** (`/apple/`, tipografia grande e grade bento). Existem nos 11 idiomas e ficam fora do índice de busca. A inicial de cada um é uma página própria; modelo, gráficos, comparar, metodologia e 404 continuam as do Padrão, vestidas com o `skin.css` do visual escolhido (aplicado no navegador). Cada visual fica em [`modelos/<id>/`](modelos) e segue o [contrato](modelos/CONTRATO.md). Os visuais mostram o logo de cada empresa/IA ([`src/logos/`](src/logos), do pacote `@lobehub/icons-static-svg`, MIT; as marcas pertencem aos seus donos e servem só para identificar o modelo). Para gerar e conferir sem apagar o `public/`: `RK_PUBLIC=<pasta absoluta> node scripts/gerar.mjs`.
 
+## Notícias das empresas de IA
+
+A página [/noticias.html](https://rankingia.biazin.com.br/noticias.html), só em português, reúne as publicações mais recentes das próprias empresas de IA (OpenAI, Anthropic, Google, Mistral, NVIDIA, Microsoft, Amazon e Cohere), traduzidas automaticamente do inglês. Cada cartão mostra o título e um resumo curto em português e leva ao texto original; o texto completo nunca é copiado. Há filtro por empresa e "mostrar mais"; sem JavaScript a lista aparece inteira. O item "Notícias" do menu só existe no site em português e só aparece havendo notícia traduzida.
+
+- **Fontes** ([`src/noticias-fontes.mjs`](src/noticias-fontes.mjs)): feeds RSS oficiais (OpenAI, Google DeepMind, Google AI, NVIDIA, Microsoft AI, AWS Machine Learning) e, onde não há feed, o sitemap da empresa mais o `og:title`, `og:description` e a data de cada página (Anthropic, Mistral, Cohere). Para incluir outra empresa basta uma linha nessa lista. A Meta fica de fora porque o `robots.txt` dela veda tudo.
+- **Boas maneiras**: User-Agent que se identifica, no máximo 1 requisição por segundo e o `robots.txt` de cada domínio é conferido antes de ler. Uma fonte que falhe não derruba as outras.
+- **Tradução** ([`scripts/traduzir-noticias.mjs`](scripts/traduzir-noticias.mjs)): API gratuita da NVIDIA NIM (`NVIDIA_API_KEY`). Só as notícias novas são traduzidas; o resultado fica em `dados/noticias.json` (versionado, até 200 itens de 90 dias). O modelo vem de `NOTICIAS_MODELO` ou da lista de preferência, conferida contra o catálogo da NIM. Cada tradução é validada (JSON, não vazia, sem tags, diferente do original). Sem chave, sem modelo ou com a API fora do ar, o site mantém o que já estava traduzido e a notícia nova espera; o status vai para `dados/status.json` (chave `traducao`).
+- A página avisa que a tradução é automática e que os textos e marcas são de cada empresa.
+
 ## Idiomas
 
 O site existe em 11 idiomas: português (raiz), inglês (`/en`), espanhol (`/es`), francês (`/fr`), chinês (`/zh`), hindi (`/hi`), árabe (`/ar`, da direita para a esquerda), bengali (`/bn`), russo (`/ru`), japonês (`/ja`) e indonésio (`/id`).
@@ -48,21 +57,23 @@ Requer Node 20 ou mais novo.
 
 ```
 npm install
-npm run atualizar      # coletar + normalizar + gerar + testar
+npm run atualizar      # coletar + traduzir notícias + normalizar + gerar + testar
 npm run preview        # http://localhost:4191
 ```
 
 Também existe o `gerar-e-abrir.bat`, que faz tudo isso e abre o navegador.
 
-A chave da Artificial Analysis é opcional. Ela fica num `.env` na raiz, que não vai para o git:
+As chaves da Artificial Analysis (preço e velocidade) e da NVIDIA NIM (tradução das notícias) são opcionais. Ficam num `.env` na raiz, que não vai para o git:
 
 ```
 AA_API_KEY=...
+NVIDIA_API_KEY=...
 ```
 
 | Script | O que faz |
 |---|---|
-| `scripts/coletar.mjs` | baixa cada fonte para `dados/brutos/` e registra o status em `dados/status.json` |
+| `scripts/coletar.mjs` | baixa cada fonte (inclusive as notícias) para `dados/brutos/` e registra o status em `dados/status.json` |
+| `scripts/traduzir-noticias.mjs` | traduz para português as notícias novas e mantém o cache em `dados/noticias.json` |
 | `scripts/normalizar.mjs` | junta os nomes, calcula percentis e nota e grava `dados/modelos.json` e `dados/historico/AAAA-MM-DD.json` |
 | `scripts/gerar.mjs` | gera o site estático em `public/` |
 | `scripts/testar.mjs` | confere regras, dados, páginas, links, versão no cabeçalho e CSP |
@@ -83,7 +94,8 @@ O workflow precisa destes secrets:
 
 - `NETLIFY_AUTH_TOKEN`;
 - `NETLIFY_SITE_ID`;
-- `AA_API_KEY`, que é opcional.
+- `AA_API_KEY`, que é opcional;
+- `NVIDIA_API_KEY`, que é opcional: sem ela as notícias novas não são traduzidas (`gh secret set NVIDIA_API_KEY`).
 
 Para publicar à mão: `npm run publicar`, ou rodar o workflow pelo GitHub (`gh workflow run atualizar.yml`), que coleta, commita e publica do jeito do dia a dia.
 

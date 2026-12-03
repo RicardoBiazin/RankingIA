@@ -19,6 +19,7 @@ const NCORES = 12; // classes .c0 .. .c11 (cor da empresa)
 const ICONES = {
   ranking: '<rect x="3" y="12" width="5" height="9" rx="1.2"/><rect x="9.5" y="4" width="5" height="17" rx="1.2"/><rect x="16" y="9" width="5" height="12" rx="1.2"/>',
   graficos: '<path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/>',
+  noticias: '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/>',
   comparar: '<path d="M7 4L3 8l4 4"/><path d="M3 8h13"/><path d="M17 20l4-4-4-4"/><path d="M21 16H8"/>',
   metodologia: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/><path d="M9 8h6M9 12h4"/>',
   coracao: '<path d="M12 20.5s-8.500-5.200-9.800-10.600A5.300 5.300 0 0 1 12 6.800a5.300 5.300 0 0 1 9.800 3.100C20.500 15.300 12 20.500 12 20.500z"/>',
@@ -52,7 +53,7 @@ export function render(d) {
   for (const m of d.outros.lista) qtd.set(m.empresa, (qtd.get(m.empresa) ?? 0) + 1);
   // stories: empresas com mais modelos primeiro
   const empresasOrdem = [...d.empresas].sort((a, b) => (qtd.get(b) ?? 0) - (qtd.get(a) ?? 0) || a.localeCompare(b));
-  const ordemMenu = { 'nav.ranking': 'ranking', 'nav.graficos': 'graficos', 'nav.comparar': 'comparar', 'nav.metodologia': 'metodologia' };
+  const ordemMenu = { 'nav.ranking': 'ranking', 'nav.graficos': 'graficos', 'nav.comparar': 'comparar', 'nav.metodologia': 'metodologia', 'nav.noticias': 'noticias' };
 
   const menu = d.menu.map((x) => `<a href="${esc(x.href)}">${ic(ordemMenu[x.chave] ?? 'ranking')}<span>${esc(x.rotulo)}</span></a>`).join('\n      ');
 

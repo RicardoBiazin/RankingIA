@@ -5,7 +5,7 @@
 
 import { readFileSync, readdirSync, rmSync, copyFileSync, mkdirSync } from 'node:fs';
 import { caminho, chave, esc, gravarJSON, gravarTexto, lerJSON } from './util.mjs';
-import { pagina, prefixo, formatos, SITE, MENU, LOGO, SOL_LUA } from '../src/layout.mjs';
+import { pagina, prefixo, formatos, SITE, menuItens, LOGO, SOL_LUA } from '../src/layout.mjs';
 import { FONTES, PESO_NEUTRO } from '../src/pesos.mjs';
 import { formatar, MOEDAS } from '../src/moedas.mjs';
 import { TEMAS_ALTERNATIVOS, seletorVisual, urlTema } from '../src/temas.mjs';
@@ -15,11 +15,15 @@ import { IDIOMAS, tradutor, textosCliente } from '../src/i18n.mjs';
 import { METODOLOGIA, METODOLOGIA_TITULO, STATUS_CAB } from '../src/metodologia.mjs';
 import { PERFIL } from '../src/perfil.mjs';
 import { robotsTxt, llmsTxt, llmsFullTxt } from '../src/ia.mjs';
+import { NOTICIAS_TEXTOS as NT } from '../src/noticias-textos.mjs';
 
 const versao = JSON.parse(readFileSync(caminho('package.json'), 'utf8')).version;
 const dados = lerJSON('dados/modelos.json');
 if (!dados) throw new Error('rode antes: node scripts/normalizar.mjs');
 const { modelos, metricas } = dados;
+// Notícias das empresas de IA: só as já traduzidas (dados/noticias.json). A página e o item do menu só existem em português.
+const noticias = (lerJSON('dados/noticias.json', { itens: [] }).itens ?? []).filter((n) => n.tituloPt).sort((a, b) => b.data.localeCompare(a.data) || a.id.localeCompare(b.id));
+dados.temNoticias = noticias.length > 0;
 const ranking = modelos.filter((m) => !m.parcial);
 const outros = modelos.filter((m) => m.parcial);
 const ponderadas = metricas.filter((m) => m.peso > 0);
@@ -80,7 +84,7 @@ for (const idioma of IDIOMAS) {
   const { data, dataHora, nf } = formatos(idioma);
   const grava = (rel, html) => gravarTexto(`public${pre}${rel === '/' ? '/index.html' : rel}`, html);
   const base = { idioma, t, versao, dados };
-  urlsSitemap.push(...['/', '/graficos.html', '/comparar.html', '/metodologia.html', ...modelos.map((m) => `/modelo/${m.slug}.html`)].map((r) => pre + r));
+  urlsSitemap.push(...['/', '/graficos.html', '/comparar.html', '/metodologia.html', ...(idioma.i === 0 && dados.temNoticias ? ['/noticias.html'] : []), ...modelos.map((m) => `/modelo/${m.slug}.html`)].map((r) => pre + r));
 
   // Formatação no idioma.
   const posicao = (n) => n == null ? '—' : t('pos', { n });
@@ -255,7 +259,7 @@ ${outros.map(linhaOutro).join('\n')}
       total: ranking.length, cambio: dados.cambio?.taxas ?? null, homePadrao: `${pre}/`,
       h1: t('idx.h1'),
       intro: t('idx.intro', { fontes: nomesFontes, l: `<a href="${pre}/metodologia.html">${t('idx.como')}</a>` }),
-      menu: MENU.map(([href, chave]) => ({ href: pre + href, rotulo: t(chave), chave })),
+      menu: menuItens(idioma, t, dados.temNoticias).map((x) => ({ ...x, href: pre + x.href })),
       podio: [
         { rotulo: t('podio.primeiro'), m: top ? ficha(top) : null, valor: t('nota.n', { n: nf(top?.nota) }) },
         { rotulo: t('podio.custo'), m: custoBeneficio ? ficha(custoBeneficio) : null, valor: custoBeneficio ? `${t('nota.n', { n: nf(custoBeneficio.nota) })} · ${precoH(custoBeneficio.precoEntrada)} / ${precoH(custoBeneficio.precoSaida)} ${t('por1m')}` : '' },
@@ -440,6 +444,36 @@ ${cats.map((c) => `<tr><td>${esc(nomeCat(c.id))}</td><td>${esc(c.metricas.map(no
     conteudo: `<div class="texto">\n${METODOLOGIA[idioma.codigo](ctx)}\n</div>`,
   }));
 
+  // ---------- notícias (só em português) ----------
+  if (idioma.i === 0 && dados.temNoticias) {
+    const empresas = [...new Set(noticias.map((n) => n.empresa))].sort((a, b) => a.localeCompare(b));
+    const iniciais = (e) => esc(String(e).trim().charAt(0).toUpperCase());
+    const cartao = (n) => {
+      const logo = logoDe(n.empresa);
+      return `<li class="cartao noticia" data-empresa="${esc(n.empresa)}">
+<div class="noticia-topo"><span class="noticia-logo" aria-hidden="true">${logo ? `<img src="${logo}" alt="" width="18" height="18" loading="lazy">` : iniciais(n.empresa)}</span><span class="noticia-empresa">${esc(n.empresa)}</span><time datetime="${esc(n.data)}">${data(n.data)}</time></div>
+<h2>${esc(n.tituloPt)}</h2>
+${n.resumoPt ? `<p class="noticia-resumo">${esc(n.resumoPt)}</p>` : ''}
+<div class="noticia-pe"><span class="noticia-selo">${esc(NT.traduzido)} · ${esc(n.fonte)}</span><a href="${esc(n.url)}" rel="noopener">${esc(NT.original)}</a></div>
+</li>`;
+    };
+    grava('/noticias.html', pagina({
+      ...base, rel: '/noticias.html', idiomaUnico: true,
+      titulo: NT.titulo, descricao: NT.descricao,
+      scripts: ['/assets/noticias.js'],
+      conteudo: `<div class="noticias-cab"><h1>${esc(NT.h1)}</h1><p>${esc(NT.intro)}</p></div>
+<div id="noticias-filtros" role="group" aria-label="${esc(NT.filtro)}" hidden>
+<button type="button" class="chip" data-empresa="" aria-pressed="true">${esc(NT.todas)}</button>
+${empresas.map((e) => `<button type="button" class="chip" data-empresa="${esc(e)}" aria-pressed="false">${esc(e)}</button>`).join('\n')}
+</div>
+<ul id="noticias" class="noticias-grade">
+${noticias.map(cartao).join('\n')}
+</ul>
+<button type="button" id="noticias-mais" class="chip noticias-mais" hidden>${esc(NT.mostrarMais)}</button>
+<p class="noticias-aviso">${esc(NT.aviso)}</p>`,
+    }));
+  }
+
   // ---------- 404 ----------
   grava('/404.html', pagina({
     ...base, rel: '/404.html', noindex: true,
@@ -462,7 +496,7 @@ for (const x of TEMAS_ALTERNATIVOS) {
   mkdirSync(caminho(`public/${x.id}`), { recursive: true });
   for (const a of readdirSync(caminho(`modelos/${x.id}`)).filter((n) => !n.endsWith('.mjs'))) copyFileSync(caminho(`modelos/${x.id}/${a}`), caminho(`public/${x.id}/${a}`));
 }
-for (const a of ['visual.js', 'visual-cedo.js', 'tema.js', 'moeda.js', 'tabela.js', 'graficos.js', 'comparar.js', 'comum.js', 'modelo.js']) copyFileSync(caminho('src/assets/' + a), caminho('public/assets/' + a));
+for (const a of ['visual.js', 'visual-cedo.js', 'tema.js', 'moeda.js', 'tabela.js', 'graficos.js', 'comparar.js', 'comum.js', 'modelo.js', 'noticias.js']) copyFileSync(caminho('src/assets/' + a), caminho('public/assets/' + a));
 mkdirSync(caminho('public/vendor'), { recursive: true });
 copyFileSync(caminho('node_modules/chart.js/dist/chart.umd.min.js'), caminho('public/vendor/chart.umd.min.js'));
 for (const a of ['og.png', 'og-pt.png']) copyFileSync(caminho('src/assets/' + a), caminho('public/' + a));

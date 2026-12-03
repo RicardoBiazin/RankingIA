@@ -15,6 +15,12 @@ export const SOL_LUA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColo
 
 export const MENU = [['/', 'nav.ranking'], ['/graficos.html', 'nav.graficos'], ['/comparar.html', 'nav.comparar'], ['/metodologia.html', 'nav.metodologia']];
 
+/** Itens do menu no idioma: os 4 de sempre e, só no português e havendo notícias traduzidas, "Notícias" (página que só existe em pt-BR). */
+export const menuItens = (idioma, t, comNoticias = false) => [
+  ...MENU.map(([href, chave]) => ({ href, chave, rotulo: t(chave) })),
+  ...(idioma.i === 0 && comNoticias ? [{ href: '/noticias.html', chave: 'nav.noticias', rotulo: 'Notícias' }] : []),
+];
+
 /** Beacon do Cloudflare Web Analytics (sem cookies); vazio se `PERFIL.cloudflareToken` estiver vazio. */
 export const beaconCloudflare = () => (PERFIL.cloudflareToken ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${PERFIL.cloudflareToken}"}'></script>\n` : '');
 
@@ -46,13 +52,15 @@ export function formatos(idioma) {
 }
 
 // parte: 'rodape' devolve só os parágrafos do rodapé (para os visuais de src/temas.mjs).
-export function pagina({ idioma, t, rel, titulo, descricao, conteudo, scripts = [], versao, dados, noindex = false, jsonLd = null, corpo = '', parte = '' }) {
+// idiomaUnico: página que só existe em um idioma (ex.: notícias em pt-BR): sem hreflang dos outros e o
+// seletor de idioma leva à inicial de cada idioma, não a uma página que não existe.
+export function pagina({ idioma, t, rel, titulo, descricao, conteudo, scripts = [], versao, dados, noindex = false, jsonLd = null, corpo = '', parte = '', idiomaUnico = false }) {
   const pre = prefixo(idioma);
   const { data, dataHora } = formatos(idioma);
   const url = (i, r = rel) => SITE + prefixo(i) + r;
-  const nav = MENU.map(([href, chave]) => `<a href="${pre}${href}"${href === rel ? ' aria-current="page"' : ''}>${t(chave)}</a>`).join('');
-  const idiomas = IDIOMAS.map((i) => `<li><a href="${prefixo(i)}${rel}" hreflang="${i.codigo}" lang="${i.codigo}"${i === idioma ? ' aria-current="true"' : ''}>${esc(i.nome)}</a></li>`).join('');
-  const alternativos = IDIOMAS.map((i) => `<link rel="alternate" hreflang="${i.codigo}" href="${url(i)}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="${url(IDIOMAS[0])}">`;
+  const nav = menuItens(idioma, t, dados.temNoticias).map(({ href, rotulo }) => `<a href="${pre}${href}"${href === rel ? ' aria-current="page"' : ''}>${esc(rotulo)}</a>`).join('');
+  const idiomas = IDIOMAS.map((i) => `<li><a href="${prefixo(i)}${idiomaUnico && i !== idioma ? '/' : rel}" hreflang="${i.codigo}" lang="${i.codigo}"${i === idioma ? ' aria-current="true"' : ''}>${esc(i.nome)}</a></li>`).join('');
+  const alternativos = idiomaUnico ? '' : IDIOMAS.map((i) => `<link rel="alternate" hreflang="${i.codigo}" href="${url(i)}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="${url(IDIOMAS[0])}">`;
 
   const partes = [];
   for (const [id, f] of Object.entries(dados.fontes)) {
@@ -85,13 +93,12 @@ ${cambio ? `<p>${cambio}</p>\n` : ''}${falhas.length ? `<p class="fontes-falha">
 <title>${esc(titulo)}</title>
 <meta name="description" content="${esc(descricao)}">
 <link rel="canonical" href="${url(idioma)}">
-${alternativos}
-${noindex ? '<meta name="robots" content="noindex">\n' : ''}<meta property="og:type" content="website">
+${alternativos ? alternativos + '\n' : ''}${noindex ? '<meta name="robots" content="noindex">\n' : ''}<meta property="og:type" content="website">
 <meta property="og:title" content="${esc(titulo)}">
 <meta property="og:description" content="${esc(descricao)}">
 <meta property="og:url" content="${url(idioma)}">
 <meta property="og:locale" content="${idioma.og}">
-${IDIOMAS.filter((i) => i !== idioma).map((i) => `<meta property="og:locale:alternate" content="${i.og}">`).join('\n')}
+${idiomaUnico ? '' : IDIOMAS.filter((i) => i !== idioma).map((i) => `<meta property="og:locale:alternate" content="${i.og}">`).join('\n')}
 <meta property="og:site_name" content="RankingIA">
 ${imagemSocial(idioma)}<meta name="twitter:title" content="${esc(titulo)}">
 <meta name="twitter:description" content="${esc(descricao)}">

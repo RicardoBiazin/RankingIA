@@ -47,6 +47,7 @@ export function llmsTxt(dados) {
     `- [Gráficos](${SITE}/graficos.html): nota por preço, Elo da Arena por preço e nota por velocidade.`,
     `- [Comparar modelos](${SITE}/comparar.html): compare de 2 a 4 modelos lado a lado.`,
     `- [Metodologia](${SITE}/metodologia.html): fontes, pesos e como a nota é calculada.`,
+    ...(dados.temNoticias ? [`- [Notícias](${SITE}/noticias.html): publicações das próprias empresas de IA, traduzidas automaticamente para o português, com link para o original.`] : []),
     '',
     `## Modelos com maior nota (atualizado em ${data})`,
     '',

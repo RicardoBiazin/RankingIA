@@ -1,5 +1,17 @@
 # Histórico
 
+## 0.13.0 — 03/12/2026
+
+Página de notícias das empresas de IA, traduzidas para o português (`/noticias.html`, só em português).
+
+- **Coleta** (`scripts/fontes/noticias.mjs`, fontes em `src/noticias-fontes.mjs`): 6 feeds RSS (OpenAI, Google DeepMind, Google AI, NVIDIA, Microsoft AI, AWS ML) e 3 sites sem feed lidos pelo sitemap e pelos metadados da página (Anthropic, Mistral, Cohere). Parser de RSS, sitemap e meta sem dependência nova; `robots.txt` conferido por domínio e por página; User-Agent identificado; 1 requisição por segundo; cada fonte isolada. Só os últimos 60 dias. A Meta ficou de fora (`robots.txt` veda tudo). Descrições genéricas do site inteiro (Anthropic, Mistral) são descartadas.
+- **Tradução** (`scripts/traduzir-noticias.mjs`, novo passo de `npm run atualizar` entre coletar e normalizar): NVIDIA NIM, `NVIDIA_API_KEY`; modelo escolhido pelo catálogo (`GET /v1/models`) entre os preferidos ou por `NOTICIAS_MODELO`; lotes de 8, depois uma a uma para as que falharem; validação de cada tradução; cache por id em `dados/noticias.json` (90 dias, 200 itens). Sem chave ou com a API fora do ar nada quebra: a notícia nova espera e o status vai para `dados/status.json`. As 55 notícias de hoje foram traduzidas na carga inicial (a chave da NVIDIA ainda não estava no projeto); a partir do secret `NVIDIA_API_KEY` o fluxo diário traduz as novas sozinho.
+- **Site**: cartões com logo, empresa, data, título e resumo em português, selo "Traduzido automaticamente do inglês" e link "Ler no original" (`rel="noopener"`); filtro por empresa e "mostrar mais" (`src/assets/noticias.js`); aviso de que o texto é de cada empresa. Item "Notícias" no menu só em português e só havendo notícia traduzida (também nos visuais Instagram, Lens e Apple; o Apple ganhou um ajuste de título no `skin.css`). `pagina()` ganhou `idiomaUnico`: sem hreflang dos outros idiomas e o seletor de idioma leva à inicial. Entra no `sitemap.xml` e no `llms.txt` (só em português).
+- `normalizar` não põe `noticias` nem `traducao` no rodapé (não são fonte de nota).
+- Testes novos (36 conferências em `scripts/testar.mjs`): parsers com fixtures (RSS, sitemap, meta, robots, truncamento), escolha do modelo, leitura e validação da resposta, poda; dados (id único, URL https do domínio da fonte, data, tradução válida e diferente do original); site (página só em pt, sem hreflang, um link por notícia, aviso, sitemap, menu só em pt, logos, llms.txt, menu dos 3 visuais). Falha de fonte ou de tradução só avisa.
+- Conferido no navegador (Chromium com a CSP do `netlify.toml`) no Padrão e nos 3 visuais, 1280 e 390 px, claro e escuro: sem rolagem horizontal e sem erro além do beacon do Cloudflare, que não aceita a origem local.
+- Pendente: criar o secret `NVIDIA_API_KEY` no GitHub e conferir a primeira tradução automática. Fase 2: Qwen, DeepSeek, Moonshot, Z.ai e xAI (não têm feed achado).
+
 ## 0.12.2 — 03/12/2026
 
 Imagem de compartilhamento (`og:image`) em todas as páginas.

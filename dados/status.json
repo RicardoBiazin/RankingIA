@@ -1,27 +1,40 @@
 {
  "openrouter": {
   "ok": true,
-  "coletadoEm": "2026-12-03T10:51:32.267Z",
-  "tentativa": "2026-12-03T10:51:32.267Z"
+  "coletadoEm": "2026-12-03T18:46:12.178Z",
+  "tentativa": "2026-12-03T18:46:12.178Z"
  },
  "livebench": {
   "ok": true,
-  "coletadoEm": "2026-12-03T10:51:32.753Z",
-  "tentativa": "2026-12-03T10:51:32.753Z"
+  "coletadoEm": "2026-12-03T18:46:13.231Z",
+  "tentativa": "2026-12-03T18:46:13.231Z"
  },
  "lmarena": {
   "ok": true,
-  "coletadoEm": "2026-12-03T10:51:34.373Z",
-  "tentativa": "2026-12-03T10:51:34.373Z"
+  "coletadoEm": "2026-12-03T18:46:17.404Z",
+  "tentativa": "2026-12-03T18:46:17.404Z"
  },
  "artificialanalysis": {
   "ok": true,
-  "coletadoEm": "2026-12-03T10:51:35.602Z",
-  "tentativa": "2026-12-03T10:51:35.602Z"
+  "coletadoEm": "2026-12-03T18:46:19.296Z",
+  "tentativa": "2026-12-03T18:46:19.296Z"
  },
  "cambio": {
   "ok": true,
-  "coletadoEm": "2026-12-03T10:51:35.982Z",
-  "tentativa": "2026-12-03T10:51:35.982Z"
+  "coletadoEm": "2026-12-03T18:46:19.890Z",
+  "tentativa": "2026-12-03T18:46:19.890Z"
+ },
+ "noticias": {
+  "ok": true,
+  "coletadoEm": "2026-12-03T18:48:40.067Z",
+  "tentativa": "2026-12-03T18:48:40.067Z"
+ },
+ "traducao": {
+  "ok": true,
+  "modelo": "claude-sonnet-5-5 (carga inicial)",
+  "traduzidas": 0,
+  "pendentes": 0,
+  "erro": null,
+  "tentativa": "2026-12-03T18:48:40.141Z"
  }
 }

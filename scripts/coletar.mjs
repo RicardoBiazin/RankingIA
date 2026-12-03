@@ -8,9 +8,10 @@ import * as livebench from './fontes/livebench.mjs';
 import * as lmarena from './fontes/lmarena.mjs';
 import * as artificialanalysis from './fontes/artificialanalysis.mjs';
 import * as cambio from './fontes/cambio.mjs';
+import * as noticias from './fontes/noticias.mjs';
 
 carregarEnv();
-const FONTES = [openrouter, livebench, lmarena, artificialanalysis, cambio];
+const FONTES = [openrouter, livebench, lmarena, artificialanalysis, cambio, noticias];
 const pedidas = process.argv.slice(2);
 const status = lerJSON('dados/status.json', {});
 let falhas = 0, tentadas = 0;

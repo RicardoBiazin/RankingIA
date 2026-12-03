@@ -297,3 +297,7 @@ html[data-visual="apple"] .rodape .fontes-falha { color: var(--aviso); }
 @media (prefers-reduced-motion: reduce) {
   html[data-visual="apple"] *, html[data-visual="apple"] *::before, html[data-visual="apple"] *::after { transition: none !important; animation: none !important; }
 }
+
+/* Notícias: o título do cartão não é título de seção */
+html[data-visual="apple"] .noticia h2 { font-size: 19px; line-height: 1.25; margin: 0; letter-spacing: var(--ap-ls-titulo); }
+html[data-visual="apple"] .noticias-cab h1 { margin-bottom: .3em; }

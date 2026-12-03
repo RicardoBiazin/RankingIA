@@ -103,6 +103,7 @@ const doCliente = Object.keys(textosCliente(IDIOMAS[0]));
 const pedidas = new Set(readdirSync(caminho('src/assets')).filter((a) => a.endsWith('.js')).flatMap((a) => [...readFileSync(caminho('src/assets/' + a), 'utf8').matchAll(/R\.t\('([\w.]+)'/g)].map((m) => m[1])));
 const faltamCliente = [...pedidas].filter((k) => !doCliente.includes(k));
 conferir(!faltamCliente.length, `${pedidas.size} textos pedidos pelo navegador estão em window.T ${faltamCliente.join(' ')}`);
+if (existsSync(pub('noticias.html'))) paginas.push('noticias.html'); // só em português
 let semVersao = [], inline = [], h1 = [], links = new Set(), quebrados = [], titulo = [];
 for (const p of paginas) {
   const html = readFileSync(pub(p), 'utf8');
@@ -160,7 +161,7 @@ const cliente = JSON.parse(readFileSync(pub('dados/ranking.json'), 'utf8'));
 conferir(cliente.modelos.length === d.modelos.length && cliente.versao === versao, 'public/dados/ranking.json coerente');
 conferir(existsSync(pub('vendor/chart.umd.min.js')), 'Chart.js local em /vendor');
 const sitemap = readFileSync(pub('sitemap.xml'), 'utf8');
-conferir((sitemap.match(/<loc>/g) ?? []).length === (d.modelos.length + 4) * IDIOMAS.length, `sitemap com as 4 páginas e todos os modelos nos ${IDIOMAS.length} idiomas`);
+conferir((sitemap.match(/<loc>/g) ?? []).length === (d.modelos.length + 4) * IDIOMAS.length + (existsSync(pub('noticias.html')) ? 1 : 0), `sitemap com as 4 páginas e todos os modelos nos ${IDIOMAS.length} idiomas (+ notícias só em português)`);
 const toml = readFileSync(caminho('netlify.toml'), 'utf8');
 conferir(/script-src 'self'/.test(toml) && !/unsafe-inline/.test(toml), "CSP do netlify.toml sem 'unsafe-inline'");
 conferir(existsSync(caminho('CODE_OF_CONDUCT.md')), 'CODE_OF_CONDUCT.md na raiz (exigido pelo programa de código aberto da Netlify)');
@@ -294,6 +295,78 @@ conferir(/^\.env$/m.test(gi), '.env no .gitignore');
   conferir(!skinRuim.length, `skin.css só com regras sob html[data-visual="id"] e sem recurso externo ${skinRuim.slice(0, 2).join(' | ')}`);
   const comCedo = ['graficos.html', 'comparar.html', 'metodologia.html', 'en/graficos.html', 'modelo/' + readdirSync(pub('modelo'))[0]].every((p) => readFileSync(pub(p), 'utf8').includes('/assets/visual-cedo.js'));
   conferir(comCedo && !TEMAS_ALTERNATIVOS.some((x) => readFileSync(pub(`${x.id}/index.html`), 'utf8').includes('visual-cedo.js')), 'visual-cedo.js nas páginas do Padrão e fora das inicias dos visuais');
+}
+
+// ---------- notícias das empresas de IA (só em português) ----------
+{
+  const N = await import('./fontes/noticias.mjs');
+  const T = await import('./traduzir-noticias.mjs');
+  const { NOTICIAS_FONTES, NOTICIAS_GUARDAR_DIAS, NOTICIAS_MAX } = await import('../src/noticias-fontes.mjs');
+  const { NOTICIAS_TEXTOS: NT } = await import('../src/noticias-textos.mjs');
+  const { logoDe } = await import('../src/logos.mjs');
+
+  // Leitura dos feeds e páginas (fixtures inline).
+  const rss = N.lerRSS('<rss><channel><item><title><![CDATA[Novo &amp; modelo]]></title><link>https://x.com/a</link><description>&lt;p&gt;Texto &lt;b&gt;em&lt;/b&gt; HTML&lt;/p&gt;</description><pubDate>Tue, 02 Dec 2026 10:00:00 GMT</pubDate></item><item><title>Sem link</title></item></channel></rss>');
+  conferir(rss.length === 1 && rss[0].titulo === 'Novo & modelo' && rss[0].resumo === 'Texto em HTML' && rss[0].data === '2026-12-02' && rss[0].url === 'https://x.com/a', 'notícias: RSS lido (CDATA, entidades, tags e data; item sem link descartado)');
+  const mapa = N.lerSitemap('<sitemapindex><sitemap><loc>https://x.com/s1.xml</loc></sitemap></sitemapindex>');
+  const mapa2 = N.lerSitemap('<urlset><url><loc>https://x.com/news/a/</loc><lastmod>2026-12-01</lastmod></url><url><loc>https://x.com/b</loc></url></urlset>');
+  conferir(mapa.indice[0] === 'https://x.com/s1.xml' && mapa2.paginas.length === 2 && mapa2.paginas[0].lastmod === '2026-12-01', 'notícias: sitemap e índice de sitemaps lidos');
+  const pag = N.lerPagina('<title>t</title><meta property="og:title" content="Anúncio &amp; mais | Anthropic"><meta property="og:description" content="Resumo da página"><script type="application/ld+json">{"datePublished":"2026-11-20T08:00:00Z"}</script>');
+  conferir(pag.titulo === 'Anúncio & mais' && pag.resumo === 'Resumo da página' && pag.data === '2026-11-20', 'notícias: título, resumo e data da página (og:* e JSON-LD)');
+  const longo = N.limparTexto('Primeira frase completa aqui. ' + 'palavra '.repeat(80), 100);
+  conferir(longo.length <= 101 && !/<|>/.test(longo), 'notícias: texto cortado no limite sem tags');
+  const robots = 'User-agent: *\nDisallow: /studio-blog\nAllow: /studio-blog/ok\n\nUser-agent: Bot\nDisallow: /';
+  conferir(!N.permitidoPeloRobots(robots, '/studio-blog/x') && N.permitidoPeloRobots(robots, '/studio-blog/ok') && N.permitidoPeloRobots(robots, '/blog/x') && !N.permitidoPeloRobots('User-agent: *\nDisallow: /', '/news'), 'notícias: robots.txt respeitado (regra mais específica vence)');
+  conferir(NOTICIAS_FONTES.every((f) => /^https:\/\//.test(f.url) && (f.tipo === 'rss' || f.caminho)) && new Set(NOTICIAS_FONTES.map((f) => f.id)).size === NOTICIAS_FONTES.length, 'notícias: fontes com https, tipo e id únicos');
+  conferir(NOTICIAS_FONTES.every((f) => logoDe(f.empresa)), 'notícias: toda fonte tem logo da empresa');
+
+  // Tradução: escolha do modelo, leitura da resposta, validação.
+  conferir(T.escolherModelo(['b', 'a'], ['a', 'b'], undefined) === 'a' && T.escolherModelo(['b'], ['a', 'b'], undefined) === 'b' && T.escolherModelo(['z'], ['a'], undefined) === null && T.escolherModelo(['a', 'b'], ['a'], 'b') === 'b', 'tradução: modelo escolhido pelo catálogo (env tem prioridade, nenhum = null)');
+  const resp = T.lerResposta('<think>pensando</think>```json\n[{"id":"1","titulo":"Oi","resumo":""}]\n```');
+  conferir(resp.length === 1 && resp[0].id === '1' && T.lerResposta('sem json').length === 0 && T.lerResposta('[quebrado').length === 0, 'tradução: resposta do modelo lida (cerca de código e <think>), lixo vira []');
+  const orig = { titulo: 'Introducing a new model for developers', resumo: 'A longer summary that the model should translate faithfully.' };
+  const bom = { titulo: 'Apresentando um novo modelo para desenvolvedores', resumo: 'Um resumo mais longo que o modelo deve traduzir fielmente.' };
+  conferir(T.validarTraducao(orig, bom) !== null && T.validarTraducao(orig, { ...bom, titulo: orig.titulo }) === null && T.validarTraducao(orig, { ...bom, titulo: '' }) === null
+    && T.validarTraducao(orig, { ...bom, resumo: '<b>x</b>' }) === null && T.validarTraducao(orig, { ...bom, titulo: 'x'.repeat(300) }) === null && T.validarTraducao({ ...orig, resumo: '' }, { ...bom, resumo: 'inventado' }) === null
+    && T.validarTraducao({ ...orig, resumo: '' }, { ...bom, resumo: '' }) !== null, 'tradução: validação (não traduziu, vazio, tag, tamanho, resumo inventado)');
+  const podado = T.podar([{ id: 'a', data: '2026-12-01' }, { id: 'b', data: '2020-01-01' }], new Date('2026-12-03'));
+  conferir(podado.length === 1 && podado[0].id === 'a', `tradução: notícia com mais de ${NOTICIAS_GUARDAR_DIAS} dias sai do cache`);
+
+  // Dados traduzidos (dados/noticias.json).
+  const cache = lerJSON('dados/noticias.json', { itens: [] });
+  const itens = cache.itens ?? [];
+  const ids = itens.map((n) => n.id);
+  const dominios = Object.fromEntries(NOTICIAS_FONTES.map((f) => [f.nome, new URL(f.url).hostname.split('.').slice(-2).join('.')]));
+  const ruins = itens.filter((n) => !(n.id && /^https:\/\//.test(n.url) && /^\d{4}-\d{2}-\d{2}$/.test(n.data) && !Number.isNaN(new Date(n.data).getTime())
+    && n.tituloPt && !/[<>]/.test(n.tituloPt + (n.resumoPt ?? '')) && n.tituloPt.length <= 260 && (n.resumoPt ?? '').length <= 700
+    && (n.titulo.length <= 25 || n.tituloPt.trim().toLowerCase() !== n.titulo.trim().toLowerCase())
+    && dominios[n.fonte] && new URL(n.url).hostname.endsWith(dominios[n.fonte]))).map((n) => n.id);
+  conferir(!ruins.length, `notícias: ${itens.length} itens com id, URL https da fonte, data e tradução válidos ${ruins.slice(0, 3).join(' ')}`);
+  conferir(new Set(ids).size === ids.length && itens.length <= NOTICIAS_MAX, 'notícias: ids únicos e no máximo ' + NOTICIAS_MAX);
+  const st = lerJSON('dados/status.json', {});
+  for (const id of ['noticias', 'traducao']) if (st[id] && !st[id].ok) console.log(`aviso ${id}: ${st[id].erro ?? 'falhou'} (não reprova: fica o que já estava traduzido)`);
+  if (!process.env.NVIDIA_API_KEY && !itens.length) console.log('aviso notícias: nada traduzido ainda (falta NVIDIA_API_KEY); a página só aparece quando houver notícia traduzida');
+
+  // Site: a página só existe em português, com o menu e o sitemap; sem notícia traduzida, não existe em lugar nenhum.
+  const temPagina = existsSync(pub('noticias.html'));
+  conferir(temPagina === itens.length > 0, `notícias: /noticias.html ${temPagina ? 'gerada' : 'ausente'} de acordo com os dados (${itens.length} itens)`);
+  conferir(IDIOMAS.slice(1).every((i) => !existsSync(pub(`${i.pasta}/noticias.html`))), 'notícias: a página não existe nos outros 10 idiomas');
+  const sitemap = readFileSync(pub('sitemap.xml'), 'utf8');
+  conferir(sitemap.includes('/noticias.html') === temPagina && !/\/[a-z]{2}\/noticias/.test(sitemap), 'notícias: sitemap lista a página só em português');
+  const menuPt = readFileSync(pub('index.html'), 'utf8').includes('href="/noticias.html"');
+  const menuOutros = IDIOMAS.slice(1).filter((i) => readFileSync(pub(`${i.pasta}/index.html`), 'utf8').includes('noticias.html')).map((i) => i.codigo);
+  conferir(menuPt === temPagina && !menuOutros.length, `notícias: item "Notícias" no menu só em português ${menuOutros.join(' ')}`);
+  if (temPagina) {
+    const h = readFileSync(pub('noticias.html'), 'utf8');
+    const cartoes = h.match(/<li class="cartao noticia"/g)?.length ?? 0;
+    const originais = [...h.matchAll(/<a href="(https:\/\/[^"]+)" rel="noopener">Ler no original<\/a>/g)].map((m) => m[1]);
+    conferir(cartoes === itens.length && originais.length === itens.length && new Set(originais).size === originais.length, `notícias: ${cartoes} cartões, cada um com um link rel="noopener" para o original`);
+    conferir(h.includes(NT.aviso.slice(0, 40)) && h.includes(NT.traduzido), 'notícias: aviso de tradução automática e de direitos de cada empresa');
+    conferir(!h.includes('rel="alternate" hreflang') &&  /<html lang="pt-BR"/.test(h), 'notícias: sem hreflang de outros idiomas e lang pt-BR');
+    conferir(/<img src="\/logos\/[a-z0-9]+\.svg"/.test(h) && h.includes('/assets/noticias.js') && existsSync(pub('assets/noticias.js')), 'notícias: logo das empresas e filtro (noticias.js)');
+    conferir(readFileSync(pub('llms.txt'), 'utf8').includes('/noticias.html'), 'notícias: llms.txt aponta para a página');
+    conferir(['instagram', 'lens', 'apple'].every((v) => readFileSync(pub(`${v}/index.html`), 'utf8').includes('/noticias.html')), 'notícias: item no menu dos 3 visuais (só em português)');
+  }
 }
 
 console.log(falhas ? `\n${falhas} falha(s)` : '\ntudo ok');
