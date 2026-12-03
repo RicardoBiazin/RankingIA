@@ -175,6 +175,30 @@ conferir(existsSync(caminho('CODE_OF_CONDUCT.md')), 'CODE_OF_CONDUCT.md na raiz 
   conferir(!ruins.length, `beacon do Cloudflare Web Analytics coerente com o token em ${htmls.length} páginas ${ruins.slice(0, 3).join(' ')}`);
   conferir(!PERFIL.cloudflareToken || /^[0-9a-f]{32}$/.test(PERFIL.cloudflareToken), 'token do Cloudflare com 32 hexadecimais');
 }
+// Imagem de compartilhamento: toda página (indexável ou não) tem og:image absoluto apontando para um PNG 1200x630 (< 300 KB) que existe em public/, com largura, altura, alt e twitter:card summary_large_image.
+{
+  const htmls = readdirSync(caminho('public'), { recursive: true }).filter((n) => String(n).endsWith('.html')).map(String);
+  const png = new Map();
+  const infoPng = (arq) => {
+    if (!png.has(arq)) {
+      const f = caminho('public/' + arq);
+      const b = existsSync(f) ? readFileSync(f) : Buffer.alloc(0);
+      png.set(arq, b.length > 24 && b.subarray(1, 4).toString() === 'PNG' ? { w: b.readUInt32BE(16), h: b.readUInt32BE(20), kb: b.length / 1024 } : null);
+    }
+    return png.get(arq);
+  };
+  const ruins = htmls.filter((n) => {
+    const h = readFileSync(caminho('public/' + n), 'utf8');
+    const og = h.match(/<meta property="og:image" content="https:\/\/rankingia\.biazin\.com\.br\/([\w.-]+\.png)">/)?.[1];
+    const info = og && infoPng(og);
+    return !(info && info.w === 1200 && info.h === 630 && info.kb < 300
+      && h.includes(`<meta name="twitter:image" content="https://rankingia.biazin.com.br/${og}">`) && h.includes('<meta name="twitter:card" content="summary_large_image">')
+      && h.includes('<meta property="og:image:width" content="1200">') && h.includes('<meta property="og:image:height" content="630">')
+      && /<meta property="og:image:alt" content="[^"]+">/.test(h));
+  });
+  conferir(!ruins.length, `og:image (PNG 1200x630 < 300 KB que existe em public/) e twitter:card em ${htmls.length} páginas ${ruins.slice(0, 3).join(' ')}`);
+  conferir(['og.png', 'og-pt.png'].every((a) => infoPng(a)), 'public/og.png e public/og-pt.png existem');
+}
 conferir(readdirSync(caminho('public'), { recursive: true }).filter((n) => String(n).endsWith('.html')).every((n) => /href="https:\/\/www\.netlify\.com"[^>]*>This site is powered by Netlify</.test(readFileSync(caminho('public/' + n), 'utf8'))), 'todas as páginas têm o link "This site is powered by Netlify"');
 // Agentes de IA (GEO): robots liberado, llms.txt com as páginas principais, llms-full.txt sem "undefined".
 const { RASTREADORES_IA } = await import('../src/ia.mjs');

@@ -1,5 +1,14 @@
 # Histórico
 
+## 0.12.2 — 03/12/2026
+
+Imagem de compartilhamento (`og:image`) em todas as páginas.
+
+- Duas imagens PNG 1200x630 (cerca de 100 KB cada, paleta de 256 cores) em `src/assets/`: `og.png` (inglês, usada por todos os idiomas exceto o português) e `og-pt.png` (português). O `gerar` copia ambas para `public/`.
+- `src/layout.mjs` exporta `imagemSocial(idioma)` com `og:image` (URL absoluta), `og:image:width`, `og:image:height`, `og:image:alt`, `twitter:card` `summary_large_image`, `twitter:image` e `twitter:image:alt`; usado no Padrão e nos visuais Instagram, Lens e Apple (`modelos/_base.mjs`, que são noindex). O `twitter:card` deixou de ser `summary`.
+- Teste novo: as 4939 páginas têm `og:image` apontando para um PNG 1200x630, abaixo de 300 KB, que existe em `public/`, mais as tags de largura, altura, alt e twitter.
+- A CSP já permitia a imagem própria (`img-src 'self'`); nada mudou no `netlify.toml`.
+
 ## 0.12.1 — 28/11/2026
 
 Liga o Cloudflare Web Analytics (sem cookies) em todas as páginas.

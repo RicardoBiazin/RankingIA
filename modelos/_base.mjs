@@ -2,7 +2,7 @@
 // O `d` que cada `render(d)` recebe é montado em scripts/gerar.mjs (veja modelos/CONTRATO.md).
 
 import { esc } from '../scripts/util.mjs';
-import { SITE, LOGO, SOL_LUA, beaconCloudflare } from '../src/layout.mjs';
+import { SITE, LOGO, SOL_LUA, beaconCloudflare, imagemSocial } from '../src/layout.mjs';
 import { TEMAS_ALTERNATIVOS } from '../src/temas.mjs';
 
 export { esc, LOGO, SOL_LUA, TEMAS_ALTERNATIVOS };
@@ -26,7 +26,7 @@ export function head(id, d, { titulo, descricao } = {}) {
 <meta name="description" content="${esc(desc)}">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="${SITE}${d.pre}/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+${imagemSocial(idioma)}<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/${id}/estilo.css?v=${versao}">
 <script src="/assets/t-${idioma.pasta || 'pt'}.js?v=${versao}"></script>
 <script src="/assets/tema.js?v=${versao}"></script>

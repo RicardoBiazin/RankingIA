@@ -18,6 +18,21 @@ export const MENU = [['/', 'nav.ranking'], ['/graficos.html', 'nav.graficos'], [
 /** Beacon do Cloudflare Web Analytics (sem cookies); vazio se `PERFIL.cloudflareToken` estiver vazio. */
 export const beaconCloudflare = () => (PERFIL.cloudflareToken ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${PERFIL.cloudflareToken}"}'></script>\n` : '');
 
+/** Imagem de compartilhamento (1200x630): og-pt.png em português, og.png (inglês) nos demais idiomas. */
+export const imagemSocial = (idioma) => {
+  const pt = idioma.codigo === 'pt-BR';
+  const img = `${SITE}/${pt ? 'og-pt.png' : 'og.png'}`;
+  const alt = esc(pt ? 'RankingIA: ranking de modelos de IA com preços e benchmarks, atualizado todo dia' : 'RankingIA: AI model ranking with prices and benchmarks, updated every day');
+  return `<meta property="og:image" content="${img}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${alt}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="${img}">
+<meta name="twitter:image:alt" content="${alt}">
+`;
+};
+
 // Prefixo de URL do idioma: '' para o português, '/en' etc.
 export const prefixo = (idioma) => (idioma.pasta ? '/' + idioma.pasta : '');
 
@@ -78,8 +93,7 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<meta property="og:t
 <meta property="og:locale" content="${idioma.og}">
 ${IDIOMAS.filter((i) => i !== idioma).map((i) => `<meta property="og:locale:alternate" content="${i.og}">`).join('\n')}
 <meta property="og:site_name" content="RankingIA">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="${esc(titulo)}">
+${imagemSocial(idioma)}<meta name="twitter:title" content="${esc(titulo)}">
 <meta name="twitter:description" content="${esc(descricao)}">
 ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>\n` : ''}<meta name="theme-color" content="#2a78d6">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
