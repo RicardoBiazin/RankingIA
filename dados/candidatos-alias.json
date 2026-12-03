@@ -19,6 +19,12 @@
   ]
  },
  {
+  "chave": "tencent-hy4-flash",
+  "parecidas": [
+   "hy4-flash"
+  ]
+ },
+ {
   "chave": "beam-1.0",
   "parecidas": [
    "beam-1.0-501b-a23b"
@@ -152,8 +158,7 @@
  {
   "chave": "kimi-k2-turbo",
   "parecidas": [
-   "kimi",
-   "kimi-k2"
+   "kimi"
   ]
  },
  {
@@ -184,6 +189,12 @@
   "chave": "qwen3.5-flash",
   "parecidas": [
    "qwen3.5-flash-02-23"
+  ]
+ },
+ {
+  "chave": "kimi-k2",
+  "parecidas": [
+   "kimi"
   ]
  },
  {
@@ -364,6 +375,12 @@
   "chave": "devstral-2",
   "parecidas": [
    "devstral"
+  ]
+ },
+ {
+  "chave": "ergo",
+  "parecidas": [
+   "ergo-1.0"
   ]
  },
  {

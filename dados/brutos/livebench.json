@@ -1,6 +1,6 @@
 {
  "fonte": "livebench",
- "coletadoEm": "2026-12-02T06:21:59.935Z",
+ "coletadoEm": "2026-12-03T10:51:32.753Z",
  "release": "2026-11-06",
  "categorias": [
   "Long Agentic",
@@ -211,6 +211,20 @@
     "Data Analysis": 76.4,
     "Research": 73.9,
     "Design": 73.7
+   }
+  },
+  {
+   "origem": "glm-5.4",
+   "chave": "glm-5.4",
+   "geral": 68.17,
+   "categorias": {
+    "Long Agentic": 41.3,
+    "Reasoning": 85.2,
+    "Coding": 74.5,
+    "Browser": 64.5,
+    "Data Analysis": 72.2,
+    "Research": 86,
+    "Design": 74.2
    }
   },
   {
@@ -720,6 +734,7 @@
     "gemini-4-neon": 87.44,
     "gemma-4-31b": 32.43,
     "glm-5.3-flash": 60.67,
+    "glm-5.4": 68.17,
     "gpt-5.6-terra": 67.15,
     "gpt-6-astra": 84.25,
     "gpt-6-luna": 60.42,
