@@ -1,20 +1,20 @@
 {
- "geradoEm": "2026-12-03T18:48:40.283Z",
+ "geradoEm": "2026-12-03T18:51:42.888Z",
  "fontes": {
   "openrouter": {
    "ok": true,
-   "coletadoEm": "2026-12-03T18:46:12.178Z",
+   "coletadoEm": "2026-12-03T18:49:40.769Z",
    "erro": null
   },
   "livebench": {
    "ok": true,
-   "coletadoEm": "2026-12-03T18:46:13.231Z",
+   "coletadoEm": "2026-12-03T18:49:41.120Z",
    "erro": null,
    "release": "2026-11-06"
   },
   "lmarena": {
    "ok": true,
-   "coletadoEm": "2026-12-03T18:46:17.404Z",
+   "coletadoEm": "2026-12-03T18:49:42.121Z",
    "erro": null,
    "datas": {
     "texto": "2026-11-22",
@@ -24,12 +24,12 @@
   },
   "artificialanalysis": {
    "ok": true,
-   "coletadoEm": "2026-12-03T18:46:19.296Z",
+   "coletadoEm": "2026-12-03T18:49:43.182Z",
    "erro": null
   },
   "cambio": {
    "ok": true,
-   "coletadoEm": "2026-12-03T18:46:19.890Z",
+   "coletadoEm": "2026-12-03T18:49:43.471Z",
    "erro": null
   }
  },

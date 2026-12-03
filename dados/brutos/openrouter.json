@@ -1,6 +1,6 @@
 {
  "fonte": "openrouter",
- "coletadoEm": "2026-12-03T18:46:12.178Z",
+ "coletadoEm": "2026-12-03T18:49:40.769Z",
  "modelos": [
   {
    "origem": "minimax/minimax-m4",
@@ -2120,7 +2120,7 @@
    "nome": "DeepSeek V4 Pro 0423",
    "empresa": "DeepSeek",
    "precoEntrada": 0.7251,
-   "precoSaida": 1.5087,
+   "precoSaida": 1.5298,
    "contexto": 1048576,
    "lancamento": "2026-04-24",
    "aberto": true,
