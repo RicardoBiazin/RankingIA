@@ -3,6 +3,32 @@
  "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
  "itens": [
   {
+   "id": "9d2088865661",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "data": "2026-12-04",
+   "titulo": "Expanding AI access for California’s public servants",
+   "resumo": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "tituloPt": "Expandindo o acesso à IA para servidores públicos da Califórnia",
+   "resumoPt": "Agências estaduais e locais elegíveis da Califórnia podem obter o ChatGPT Enterprise sem taxa mensal de plataforma por usuário e com 50% de desconto no uso. Saiba como solicitar um orçamento.",
+   "traduzidoEm": "2026-12-04T17:36:15.311Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "f3f1592bf6a2",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+   "data": "2026-12-04",
+   "titulo": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+   "resumo": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+   "tituloPt": "Monitorar o uso e a adoção do AWS Quick e do Kiro em toda a organização",
+   "resumoPt": "O AWS Quick fornece conjuntos de dados de uso nativos que registram quem usa o Quick e o Kiro, quanto e para onde vão as horas dos agentes. Esta postagem mostra como configurar os quatro conjuntos de dados de uso, fazer perguntas sobre eles em linguagem simples, controlar quem pode lê-los e estendê-los com o Kiro e dados organizacionais.",
+   "traduzidoEm": "2026-12-04T17:36:15.311Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
    "id": "2823d63cdd31",
    "empresa": "NVIDIA",
    "fonte": "NVIDIA",
@@ -26,6 +52,19 @@
    "tituloPt": "As últimas notícias de IA que anunciamos em novembro de 2026",
    "resumoPt": "Aqui estão as últimas atualizações de IA do Google de novembro de 2026",
    "traduzidoEm": "2026-12-04T01:01:30.950Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "666738e2450b",
+   "empresa": "Microsoft",
+   "fonte": "Microsoft AI",
+   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa/",
+   "data": "2026-12-03",
+   "titulo": "How do you scale employee-built AI agents across the business? Lessons from BDO USA",
+   "resumo": "Learn how BDO USA empowers employees to build agents, measure their impact, and turn promising ideas into enterprise-wide solutions. The post How do you scale employee-built AI agents across the business? Lessons from BDO USA appeared first on The Microsoft Cloud Blog .",
+   "tituloPt": "Como escalar agentes de IA criados por funcionários pela empresa? Lições da BDO USA",
+   "resumoPt": "Saiba como a BDO USA capacita funcionários a criar agentes, medir seu impacto e transformar ideias promissoras em soluções para toda a empresa. A postagem Como escalar agentes de IA criados por funcionários pela empresa? Lições da BDO USA apareceu primeiro no The Microsoft Cloud Blog.",
+   "traduzidoEm": "2026-12-04T17:36:15.311Z",
    "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {

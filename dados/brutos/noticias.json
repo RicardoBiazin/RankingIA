@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-04T01:01:17.941Z",
+ "coletadoEm": "2026-12-04T17:35:58.804Z",
  "fontes": [
   {
    "id": "openai",
@@ -49,6 +49,15 @@
   }
  ],
  "itens": [
+  {
+   "id": "9d2088865661",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "titulo": "Expanding AI access for California’s public servants",
+   "resumo": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "data": "2026-12-04"
+  },
   {
    "id": "ec02305e0a9f",
    "empresa": "OpenAI",
@@ -119,15 +128,6 @@
    "url": "https://openai.com/business/customer-stories/godaddy",
    "titulo": "How GoDaddy brings OpenAI Daybreak into everyday security work",
    "resumo": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-   "data": "2026-12-02"
-  },
-  {
-   "id": "f9f78bf75028",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/momentic",
-   "titulo": "Momentic builds software tests that adapt as products change",
-   "resumo": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
    "data": "2026-12-02"
   },
   {
@@ -446,6 +446,24 @@
    "data": "2026-12-01"
   },
   {
+   "id": "666738e2450b",
+   "empresa": "Microsoft",
+   "fonte": "Microsoft AI",
+   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa/",
+   "titulo": "How do you scale employee-built AI agents across the business? Lessons from BDO USA",
+   "resumo": "Learn how BDO USA empowers employees to build agents, measure their impact, and turn promising ideas into enterprise-wide solutions. The post How do you scale employee-built AI agents across the business? Lessons from BDO USA appeared first on The Microsoft Cloud Blog .",
+   "data": "2026-12-03"
+  },
+  {
+   "id": "c40c7dec55e4",
+   "empresa": "Microsoft",
+   "fonte": "Microsoft AI",
+   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/",
+   "titulo": "AI adoption takes a culture of change, not just training",
+   "resumo": "Three lessons from organizations building a culture of continuous learning, broad participation, and clear ownership to drive lasting change. The post AI adoption takes a culture of change, not just training appeared first on The Microsoft Cloud Blog .",
+   "data": "2026-12-01"
+  },
+  {
    "id": "8defbacffd87",
    "empresa": "Microsoft",
    "fonte": "Microsoft AI",
@@ -473,22 +491,13 @@
    "data": "2026-11-09"
   },
   {
-   "id": "cd7a0860f3f6",
-   "empresa": "Microsoft",
-   "fonte": "Microsoft AI",
-   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/10/29/accelerating-frontier-transformation-reshape-business-processes/",
-   "titulo": "Accelerating Frontier Transformation: Reshape business processes",
-   "resumo": "Discover how organizations are reshaping business processes with AI by connecting knowledge, building trust, and measuring outcomes that create lasting business value. The post Accelerating Frontier Transformation: Reshape business processes appeared first on The Microsoft Cloud Blog .",
-   "data": "2026-10-29"
-  },
-  {
-   "id": "12d6bd2feb1c",
-   "empresa": "Microsoft",
-   "fonte": "Microsoft AI",
-   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/10/05/sovereign-ai-accelerate-innovation-with-control-and-choice/",
-   "titulo": "Sovereign AI: Accelerate innovation with control and choice",
-   "resumo": "Explore how Microsoft and NVIDIA are helping organizations advance sovereign AI with greater control, choice, flexibility, and resilience across cloud, edge, and customer-controlled environments. The post Sovereign AI: Accelerate innovation with control and choice appeared first on The Microsoft Cloud Blog .",
-   "data": "2026-10-05"
+   "id": "f3f1592bf6a2",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+   "titulo": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+   "resumo": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+   "data": "2026-12-04"
   },
   {
    "id": "cf7209eb2a7d",
@@ -516,15 +525,6 @@
    "titulo": "Meta ads is now available in AWS Quick",
    "resumo": "AWS Quick now has a Meta ads AI connector. Meta advertisers can use natural language in Quick to create, manage, and analyze campaigns while staying connected to the Meta ad management network, and combine Meta ad data with first- and third-party sources to build dashboards, documents, slide decks, and automated workflows.",
    "data": "2026-11-22"
-  },
-  {
-   "id": "15d139ec7c49",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/",
-   "titulo": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
-   "resumo": "AWS Quick is the AI workspace built only for work. Today we're releasing updates that help your team get more done: build and run business-process flows in chat, triage your day in the updated web app, get more complete answers from multiple agents at once, and connect new data sources like Meta ads and Amplitude.",
-   "data": "2026-11-21"
   },
   {
    "id": "074991d4c711",
