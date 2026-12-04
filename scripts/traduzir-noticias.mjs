@@ -11,15 +11,22 @@ import { NOTICIAS_GUARDAR_DIAS, NOTICIAS_MAX } from '../src/noticias-fontes.mjs'
 export const BASE = () => (process.env.NVIDIA_BASE_URL || 'https://integrate.api.nvidia.com/v1').replace(/\/$/, '');
 // Modelos preferidos, do melhor para o mais simples. Os da NIM somem sem aviso: usa-se o primeiro que o catálogo
 // (GET /v1/models) ainda listar. NOTICIAS_MODELO (env) tem prioridade.
+// O catálogo lista modelos que não respondem (404 ou tempo esgotado), então a ordem vale pelo que foi medido em 03/12/2026
+// (tradução de 2 notícias): nemotron-3-ultra 5 s, nemotron-3.5-super 12 s, kimi 25 s; os outros não respondiam.
 export const MODELOS_PREFERIDOS = [
+  'nvidia/nemotron-3-ultra-550b-a55b',
+  'moonshotai/kimi-k3.1-pro',
+  'nvidia/nemotron-3.5-super-vl-120b-a12b',
   'mistralai/mistral-large-4-1t-a52b',
   'z-ai/glm-5.3-flash',
   'google/gemma-3-12b-it',
-  'moonshotai/kimi-k3.1-pro',
-  'nvidia/nemotron-3-ultra-550b-a55b',
 ];
 const LOTE = 8;
 const MAX_NOVAS_POR_RODADA = 60;
+
+/** Modelos a tentar, em ordem: o de NOTICIAS_MODELO primeiro, depois os preferidos que o catálogo lista. */
+export const ordemModelos = (disponiveis, preferidos = MODELOS_PREFERIDOS, escolhido = process.env.NOTICIAS_MODELO) =>
+  [...new Set([escolhido, ...preferidos].filter(Boolean))].filter((m) => disponiveis.includes(m));
 
 export const escolherModelo = (disponiveis, preferidos = MODELOS_PREFERIDOS, escolhido = process.env.NOTICIAS_MODELO) =>
   [escolhido, ...preferidos].filter(Boolean).find((m) => disponiveis.includes(m)) ?? null;
@@ -73,7 +80,7 @@ async function chamar(chave, modelo, lote) {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${chave}` },
     body: JSON.stringify({ model: modelo, messages: montarMensagens(lote), temperature: 0.2, max_tokens: 4096, stream: false }),
-    signal: AbortSignal.timeout(180000),
+    signal: AbortSignal.timeout(90000),
   });
   if (!r.ok) throw new Error(`tradução -> HTTP ${r.status}`);
   const j = await r.json();
@@ -122,10 +129,14 @@ async function principal() {
       const r = await fetch(`${BASE()}/models`, { headers: { Authorization: `Bearer ${process.env.NVIDIA_API_KEY}` }, signal: AbortSignal.timeout(60000) });
       if (!r.ok) throw new Error(`catálogo de modelos -> HTTP ${r.status}`);
       const disponiveis = (await r.json()).data?.map((m) => m.id) ?? [];
-      modelo = escolherModelo(disponiveis);
-      if (!modelo) throw new Error('nenhum modelo preferido no catálogo da NIM');
-      ({ feitas, erro } = await traduzir(process.env.NVIDIA_API_KEY, modelo, novas));
-      console.log(`traducao: ${feitas.size}/${novas.length} traduzidas com ${modelo}`);
+      const ordem = ordemModelos(disponiveis);
+      if (!ordem.length) throw new Error('nenhum modelo preferido no catálogo da NIM');
+      for (const m of ordem) { // modelo que não responde (404, tempo esgotado): tenta o próximo
+        modelo = m;
+        ({ feitas, erro } = await traduzir(process.env.NVIDIA_API_KEY, m, novas));
+        console.log(`traducao: ${feitas.size}/${novas.length} traduzidas com ${m}${erro ? ` (${erro})` : ''}`);
+        if (feitas.size || !erro) break;
+      }
     } catch (e) {
       erro = String(e.message ?? e).slice(0, 200);
       console.log(`FALHA traducao: ${erro}`);

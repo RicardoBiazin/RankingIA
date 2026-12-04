@@ -1,5 +1,14 @@
 # Histórico
 
+## 0.13.1 — 03/12/2026
+
+Tradução das notícias testada de verdade com a chave da NVIDIA NIM (`NVIDIA_API_KEY` no `.env`).
+
+- O catálogo `/v1/models` lista modelos que não respondem: `google/gemma-3-12b-it` dá 404 e `mistral-large-4-1t` e `glm-5.3-flash` estouravam o tempo. Medido com 2 notícias: `nvidia/nemotron-3-ultra-550b-a55b` 5 s, `nemotron-3.5-super` 12 s, `kimi-k3.1-pro` 25 s.
+- Lista de preferência reordenada (nemotron-3-ultra primeiro) e o fluxo agora tenta o próximo modelo quando um não responde (`ordemModelos`); tempo máximo por chamada de 90 s.
+- Teste real: 6 notícias traduzidas em um lote, título e resumo corretos, resumo vazio mantido vazio. As outras 49 continuam com a tradução da carga inicial.
+- Teste novo da ordem dos modelos.
+
 ## 0.13.0 — 03/12/2026
 
 Página de notícias das empresas de IA, traduzidas para o português (`/noticias.html`, só em português).

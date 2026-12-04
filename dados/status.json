@@ -31,10 +31,10 @@
  },
  "traducao": {
   "ok": true,
-  "modelo": "claude-sonnet-5-5 (carga inicial)",
-  "traduzidas": 0,
+  "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "traduzidas": 6,
   "pendentes": 0,
   "erro": null,
-  "tentativa": "2026-12-03T18:51:42.793Z"
+  "tentativa": "2026-12-04T00:54:45.987Z"
  }
 }

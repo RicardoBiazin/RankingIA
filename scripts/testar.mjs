@@ -322,6 +322,7 @@ conferir(/^\.env$/m.test(gi), '.env no .gitignore');
 
   // Tradução: escolha do modelo, leitura da resposta, validação.
   conferir(T.escolherModelo(['b', 'a'], ['a', 'b'], undefined) === 'a' && T.escolherModelo(['b'], ['a', 'b'], undefined) === 'b' && T.escolherModelo(['z'], ['a'], undefined) === null && T.escolherModelo(['a', 'b'], ['a'], 'b') === 'b', 'tradução: modelo escolhido pelo catálogo (env tem prioridade, nenhum = null)');
+  conferir(JSON.stringify(T.ordemModelos(['c', 'a', 'b'], ['a', 'b', 'x'], undefined)) === '["a","b"]' && T.ordemModelos(['a', 'b'], ['a'], 'b')[0] === 'b', 'tradução: ordem dos modelos a tentar (só os do catálogo, NOTICIAS_MODELO primeiro)');
   const resp = T.lerResposta('<think>pensando</think>```json\n[{"id":"1","titulo":"Oi","resumo":""}]\n```');
   conferir(resp.length === 1 && resp[0].id === '1' && T.lerResposta('sem json').length === 0 && T.lerResposta('[quebrado').length === 0, 'tradução: resposta do modelo lida (cerca de código e <think>), lixo vira []');
   const orig = { titulo: 'Introducing a new model for developers', resumo: 'A longer summary that the model should translate faithfully.' };

@@ -1,6 +1,6 @@
 {
- "atualizadoEm": "2026-12-03",
- "modelo": "claude-sonnet-5-5 (carga inicial)",
+ "atualizadoEm": "2026-12-04",
+ "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
  "itens": [
   {
    "id": "2823d63cdd31",
@@ -10,10 +10,10 @@
    "data": "2026-12-03",
    "titulo": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
    "resumo": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, senior director and global head of business […]",
-   "tituloPt": "Rory Kelleher, da NVIDIA: na saúde, agentes de IA chegam à beira do leito e à bancada do laboratório",
-   "resumoPt": "Em um momento em que o mundo deve enfrentar uma escassez de 11 milhões de profissionais de saúde até 2030, a superinteligência pode ajudar a oferecer mais cuidado e mais avanços a cada paciente, disse Rory Kelleher, da NVIDIA, em uma sessão de destaque sobre saúde na quarta-feira, na NVIDIA GTC Washington, D.C. Kelleher, diretor sênior e chefe global de negócios […]",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
+   "tituloPt": "Rory Kelleher da NVIDIA: Na Saúde, Agentes de IA Vão para a Cabeceira e o Laboratório",
+   "resumoPt": "Em um momento em que se espera que o mundo enfrente uma escassez de 11 milhões de profissionais de saúde até 2030, a superinteligência pode ajudar a fornecer mais cuidados e mais avanços para cada paciente, disse Rory Kelleher da NVIDIA em uma sessão de destaque sobre saúde na quarta-feira no NVIDIA GTC Washington, D.C. Kelleher, diretor sênior e chefe global de negócios […]",
+   "traduzidoEm": "2026-12-04T00:55:03.558Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
    "id": "cc1f9018dde7",
@@ -101,10 +101,10 @@
    "data": "2026-12-02",
    "titulo": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
    "resumo": "",
-   "tituloPt": "Keyrings e TextOrca: uma marca d'água que preserva a diversidade e não distorce o texto, e um detector mais forte, usados com decodificação especulativa",
+   "tituloPt": "Keyrings e TextOrca: uma marca d'água que preserva a diversidade e sem distorção e um detector mais forte, servidos sob decodificação especulativa",
    "resumoPt": "",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
+   "traduzidoEm": "2026-12-04T00:55:03.558Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
    "id": "94e1925493f4",
@@ -140,10 +140,10 @@
    "data": "2026-12-02",
    "titulo": "Content authenticity and detection tools for generative AI transparency",
    "resumo": "",
-   "tituloPt": "Ferramentas de autenticidade e detecção para transparência em IA generativa",
+   "tituloPt": "Ferramentas de autenticidade e detecção de conteúdo para transparência de IA generativa",
    "resumoPt": "",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
+   "traduzidoEm": "2026-12-04T00:55:03.558Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
    "id": "a7ba952ed867",
@@ -166,10 +166,10 @@
    "data": "2026-12-02",
    "titulo": "GLM 5.4 is now available on Mistral Cloud",
    "resumo": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
-   "tituloPt": "O GLM 5.4 já está disponível na Mistral Cloud",
-   "resumoPt": "A Mistral Cloud agora oferece o GLM-5.4, com raciocínio avançado, suporte a entrada de imagens e janela de contexto de 1 milhão de tokens.",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
+   "tituloPt": "GLM 5.4 já está disponível na Mistral Cloud",
+   "resumoPt": "A Mistral Cloud agora oferece o GLM-5.4 com raciocínio avançado, suporte a entrada de imagem e uma janela de contexto de 1 milhão de tokens.",
+   "traduzidoEm": "2026-12-04T00:55:03.558Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
    "id": "bf6d309d265a",
@@ -179,10 +179,10 @@
    "data": "2026-12-02",
    "titulo": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
    "resumo": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
-   "tituloPt": "Rev Lebaredian, da NVIDIA: o retorno das fábricas americanas une humanos e máquinas",
-   "resumoPt": "As últimas ondas de tecnologia foram digitais. A próxima é física, disse Rev Lebaredian, vice-presidente de simulação de IA física da NVIDIA, na terça-feira, na GTC Washington, D.C., onde anunciou novos modelos abertos para robôs humanoides e navegação, um chip de robô com certificação de segurança e um humanoide de pesquisa desenvolvido com a Agile Robots. \"Nós realmente temos que […]",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
+   "tituloPt": "Rev Lebaredian da NVIDIA: O Retorno das Fábricas dos EUA Une Humanos e Máquinas",
+   "resumoPt": "As últimas ondas tecnológicas foram digitais. A próxima é física, disse Rev Lebaredian, vice-presidente de simulação de IA física na NVIDIA, na terça-feira no GTC Washington, D.C., onde anunciou novos modelos abertos para robôs humanoides e navegação, um chip de robô certificado para segurança e um humanoide de pesquisa construído com a Agile Robots. “Temos que realmente […]",
+   "traduzidoEm": "2026-12-04T00:55:03.558Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
    "id": "d65dde8071b7",
@@ -192,10 +192,10 @@
    "data": "2026-12-02",
    "titulo": "Jensen Huang Joins Agent Safety Panel at GTC Washington, D.C.",
    "resumo": "Safety and capability aren’t a trade-off. NVIDIA founder and CEO Jensen Huang made that case Wednesday at GTC Washington, D.C., joining “Advancing Safety and Security in the Age of Agents,” a panel discussion featuring leaders from NVIDIA, Hugging Face, CrowdStrike, Palantir and the U.S. Department of War. Huang walked onstage to cheers. “It’s so nice […]",
-   "tituloPt": "Jensen Huang participa de painel sobre segurança de agentes na GTC Washington, D.C.",
-   "resumoPt": "Segurança e capacidade não são uma troca. O fundador e CEO da NVIDIA, Jensen Huang, defendeu essa ideia na quarta-feira, na GTC Washington, D.C., ao participar do painel \"Avançando a segurança na era dos agentes\", com líderes da NVIDIA, Hugging Face, CrowdStrike, Palantir e do Departamento de Guerra dos EUA. Huang subiu ao palco sob aplausos. \"É muito bom […]",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
+   "tituloPt": "Jensen Huang Participa de Painel sobre Segurança de Agentes no GTC Washington, D.C.",
+   "resumoPt": "Segurança e capacidade não são um trade-off. O fundador e CEO da NVIDIA, Jensen Huang, defendeu esse ponto na quarta-feira no GTC Washington, D.C., ao participar de “Avançando a Segurança e a Proteção na Era dos Agentes”, uma discussão em painel com líderes da NVIDIA, Hugging Face, CrowdStrike, Palantir e do Departamento de Guerra dos EUA. Huang subiu ao palco sob aplausos. “É tão bom […]",
+   "traduzidoEm": "2026-12-04T00:55:03.558Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
    "id": "f2921a416040",
