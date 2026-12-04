@@ -16,6 +16,45 @@
    "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
+   "id": "37e2b0d2c2bf",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "data": "2026-12-03",
+   "titulo": "The latest AI news we announced in November 2026",
+   "resumo": "Here are Google’s latest AI updates from November 2026",
+   "tituloPt": "As últimas notícias de IA que anunciamos em novembro de 2026",
+   "resumoPt": "Aqui estão as últimas atualizações de IA do Google de novembro de 2026",
+   "traduzidoEm": "2026-12-04T01:01:30.950Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "66a22631f353",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "data": "2026-12-03",
+   "titulo": "Pillsbury is rethinking access to its collective legal knowledge",
+   "resumo": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+   "tituloPt": "Pillsbury está repensando o acesso ao seu conhecimento jurídico coletivo",
+   "resumoPt": "O diretor de IA Oz Benamram explica como a IA pode ajudar advogados a aproveitar o trabalho anterior do escritório, mantendo o julgamento jurídico em suas mãos.",
+   "traduzidoEm": "2026-12-04T01:01:30.950Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "7269235ed2cd",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "data": "2026-12-03",
+   "titulo": "3 Gemini holiday trends — and prompts to try",
+   "resumo": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+   "tituloPt": "3 tendências de festas do Gemini — e prompts para experimentar",
+   "resumoPt": "Veja o que as tendências do Gemini revelam sobre compras de presentes de fim de ano de 2026, planos de viagem e trocas na cozinha — além de prompts para experimentar.",
+   "traduzidoEm": "2026-12-04T01:01:30.950Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
    "id": "cc1f9018dde7",
    "empresa": "Google",
    "fonte": "Google AI",
@@ -716,6 +755,19 @@
    "resumoPt": "Estamos lançando uma versão nova e ampliada do nosso Programa de Verificação Cibernética (CVP), que disponibiliza capacidades cibernéticas avançadas e classificadores de bloqueio reduzidos a profissionais de segurança qualificados.",
    "traduzidoEm": "2026-12-03T18:45:32.353Z",
    "modelo": "claude-sonnet-5-5 (carga inicial)"
+  },
+  {
+   "id": "12d6bd2feb1c",
+   "empresa": "Microsoft",
+   "fonte": "Microsoft AI",
+   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/10/05/sovereign-ai-accelerate-innovation-with-control-and-choice/",
+   "data": "2026-10-05",
+   "titulo": "Sovereign AI: Accelerate innovation with control and choice",
+   "resumo": "Explore how Microsoft and NVIDIA are helping organizations advance sovereign AI with greater control, choice, flexibility, and resilience across cloud, edge, and customer-controlled environments. The post Sovereign AI: Accelerate innovation with control and choice appeared first on The Microsoft Cloud Blog .",
+   "tituloPt": "IA Soberana: Acelere a inovação com controle e escolha",
+   "resumoPt": "Explore como a Microsoft e a NVIDIA estão ajudando organizações a avançar na IA soberana com maior controle, escolha, flexibilidade e resiliência em nuvem, borda e ambientes controlados pelo cliente. O post IA Soberana: Acelere a inovação com controle e escolha apareceu primeiro no The Microsoft Cloud Blog.",
+   "traduzidoEm": "2026-12-04T01:01:30.950Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   }
  ]
 }

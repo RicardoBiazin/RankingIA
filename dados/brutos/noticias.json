@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-03T18:51:42.757Z",
+ "coletadoEm": "2026-12-04T01:01:17.941Z",
  "fontes": [
   {
    "id": "openai",
@@ -10,7 +10,7 @@
   {
    "id": "anthropic",
    "ok": true,
-   "n": 7
+   "n": 6
   },
   {
    "id": "deepmind",
@@ -65,6 +65,15 @@
    "url": "https://openai.com/business/customer-stories/intuit",
    "titulo": "Intuit and OpenAI build NightFalcon to secure complex workflows",
    "resumo": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "data": "2026-12-03"
+  },
+  {
+   "id": "66a22631f353",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "titulo": "Pillsbury is rethinking access to its collective legal knowledge",
+   "resumo": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
    "data": "2026-12-03"
   },
   {
@@ -131,15 +140,6 @@
    "data": "2026-12-02"
   },
   {
-   "id": "574d73863e27",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/openai-aws-reinvent-2026",
-   "titulo": "OpenAI and AWS expand partnership at re:Invent",
-   "resumo": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-   "data": "2026-12-01"
-  },
-  {
    "id": "276e5717eafe",
    "empresa": "Anthropic",
    "fonte": "Anthropic",
@@ -147,15 +147,6 @@
    "titulo": "Joint statement on transition to post-quantum cryptography",
    "resumo": "",
    "data": "2026-12-02"
-  },
-  {
-   "id": "9afed0143cc7",
-   "empresa": "Anthropic",
-   "fonte": "Anthropic",
-   "url": "https://www.anthropic.com/news/ipo-close",
-   "titulo": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-   "resumo": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
-   "data": "2026-11-20"
   },
   {
    "id": "85a32fe1244f",
@@ -266,6 +257,24 @@
    "data": "2026-12-03"
   },
   {
+   "id": "37e2b0d2c2bf",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "titulo": "The latest AI news we announced in November 2026",
+   "resumo": "Here are Google’s latest AI updates from November 2026",
+   "data": "2026-12-03"
+  },
+  {
+   "id": "7269235ed2cd",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "titulo": "3 Gemini holiday trends — and prompts to try",
+   "resumo": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+   "data": "2026-12-03"
+  },
+  {
    "id": "8aca65860ea3",
    "empresa": "Google",
    "fonte": "Google AI",
@@ -309,24 +318,6 @@
    "titulo": "Introducing Tool Retrieval in the Gemini API",
    "resumo": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
    "data": "2026-11-19"
-  },
-  {
-   "id": "c3e7758a2373",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-   "titulo": "Walter Isaacson on curiosity and creativity in the AI age.",
-   "resumo": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
-   "data": "2026-11-19"
-  },
-  {
-   "id": "03ca256a4adf",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-   "titulo": "The Gemini app is now available on lower-memory Android devices.",
-   "resumo": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-   "data": "2026-11-18"
   },
   {
    "id": "acaf4ff00d77",
@@ -406,7 +397,7 @@
    "fonte": "NVIDIA",
    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
    "titulo": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-   "resumo": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, senior director and global head of business […]",
+   "resumo": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]",
    "data": "2026-12-03"
   },
   {
@@ -455,15 +446,6 @@
    "data": "2026-12-01"
   },
   {
-   "id": "c40c7dec55e4",
-   "empresa": "Microsoft",
-   "fonte": "Microsoft AI",
-   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/",
-   "titulo": "AI adoption takes a culture of change, not just training",
-   "resumo": "Three lessons from organizations building a culture of continuous learning, broad participation, and clear ownership to drive lasting change. The post AI adoption takes a culture of change, not just training appeared first on The Microsoft Cloud Blog .",
-   "data": "2026-12-01"
-  },
-  {
    "id": "8defbacffd87",
    "empresa": "Microsoft",
    "fonte": "Microsoft AI",
@@ -498,6 +480,15 @@
    "titulo": "Accelerating Frontier Transformation: Reshape business processes",
    "resumo": "Discover how organizations are reshaping business processes with AI by connecting knowledge, building trust, and measuring outcomes that create lasting business value. The post Accelerating Frontier Transformation: Reshape business processes appeared first on The Microsoft Cloud Blog .",
    "data": "2026-10-29"
+  },
+  {
+   "id": "12d6bd2feb1c",
+   "empresa": "Microsoft",
+   "fonte": "Microsoft AI",
+   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/10/05/sovereign-ai-accelerate-innovation-with-control-and-choice/",
+   "titulo": "Sovereign AI: Accelerate innovation with control and choice",
+   "resumo": "Explore how Microsoft and NVIDIA are helping organizations advance sovereign AI with greater control, choice, flexibility, and resilience across cloud, edge, and customer-controlled environments. The post Sovereign AI: Accelerate innovation with control and choice appeared first on The Microsoft Cloud Blog .",
+   "data": "2026-10-05"
   },
   {
    "id": "cf7209eb2a7d",
