@@ -1,7 +1,33 @@
 {
- "atualizadoEm": "2026-12-04",
+ "atualizadoEm": "2026-12-05",
  "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
  "itens": [
+  {
+   "id": "e60e38ec0b08",
+   "empresa": "Anthropic",
+   "fonte": "Anthropic",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "data": "2026-12-05",
+   "titulo": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "resumo": "",
+   "tituloPt": "Declaração conjunta da Anthropic e da OpenAI sobre avanços recentes em criptografia",
+   "resumoPt": "",
+   "traduzidoEm": "2026-12-05T17:39:25.832Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "6c7d117aaa8b",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "data": "2026-12-04",
+   "titulo": "Sierra completes 3 months of work in 2 days with Codex",
+   "resumo": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "tituloPt": "Sierra conclui 3 meses de trabalho em 2 dias com Codex",
+   "resumoPt": "A Sierra usa o Codex para criar e escalar uma plataforma interna de IA que ajuda os funcionários a encontrar respostas, preparar reuniões, enviar código e muito mais.",
+   "traduzidoEm": "2026-12-05T17:39:25.832Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
   {
    "id": "9d2088865661",
    "empresa": "OpenAI",
