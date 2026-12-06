@@ -297,12 +297,6 @@
   ]
  },
  {
-  "chave": "gpt-4-turbo",
-  "parecidas": [
-   "gpt-4"
-  ]
- },
- {
   "chave": "mistral-large-2",
   "parecidas": [
    "mistral-large"
@@ -360,21 +354,8 @@
    "mistral-large",
    "mistral-small-3.2-24b",
    "mistral-small-3.1-24b",
-   "mistral-saba",
    "mistral-small-24b",
    "mistral-nemo"
-  ]
- },
- {
-  "chave": "mixtral-8x22b-instruct-v0.1",
-  "parecidas": [
-   "mixtral-8x22b"
-  ]
- },
- {
-  "chave": "devstral-2",
-  "parecidas": [
-   "devstral"
   ]
  },
  {

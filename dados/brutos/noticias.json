@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-05T17:39:15.821Z",
+ "coletadoEm": "2026-12-06T17:36:22.668Z",
  "fontes": [
   {
    "id": "openai",
@@ -49,6 +49,15 @@
   }
  ],
  "itens": [
+  {
+   "id": "819f28e69b8a",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "titulo": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "resumo": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "data": "2026-12-05"
+  },
   {
    "id": "9d2088865661",
    "empresa": "OpenAI",
@@ -127,16 +136,7 @@
    "fonte": "OpenAI",
    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
    "titulo": "Joint statement on transition to post-quantum cryptography",
-   "resumo": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-   "data": "2026-12-02"
-  },
-  {
-   "id": "257bab04e1f6",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/godaddy",
-   "titulo": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "resumo": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+   "resumo": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
    "data": "2026-12-02"
   },
   {
@@ -158,6 +158,15 @@
    "data": "2026-12-02"
   },
   {
+   "id": "9afed0143cc7",
+   "empresa": "Anthropic",
+   "fonte": "Anthropic",
+   "url": "https://www.anthropic.com/news/ipo-close",
+   "titulo": "Anthropic announces closing of initial public offering",
+   "resumo": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
+   "data": "2026-11-20"
+  },
+  {
    "id": "85a32fe1244f",
    "empresa": "Anthropic",
    "fonte": "Anthropic",
@@ -174,15 +183,6 @@
    "titulo": "AI for Science expands to foundations and institutions",
    "resumo": "We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program.",
    "data": "2026-10-28"
-  },
-  {
-   "id": "98d45c75b11c",
-   "empresa": "Anthropic",
-   "fonte": "Anthropic",
-   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-   "titulo": "Open call for guest investigators in the life sciences",
-   "resumo": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
-   "data": "2026-10-22"
   },
   {
    "id": "db9c355075ab",

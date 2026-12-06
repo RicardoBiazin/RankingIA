@@ -1,6 +1,6 @@
 {
  "fonte": "openrouter",
- "coletadoEm": "2026-12-05T17:37:14.836Z",
+ "coletadoEm": "2026-12-06T17:34:26.679Z",
  "modelos": [
   {
    "origem": "stealth/tinsel-alpha",
@@ -560,7 +560,7 @@
    "nome": "Kimi K3.1 Pro",
    "empresa": "Moonshot AI",
    "precoEntrada": 0.253,
-   "precoSaida": 8.8,
+   "precoSaida": 8.1,
    "contexto": 1048576,
    "lancamento": "2026-10-23",
    "aberto": true,
@@ -1543,8 +1543,8 @@
    "chave": "deepseek-v4-flash",
    "nome": "DeepSeek V4 Flash 0731",
    "empresa": "DeepSeek",
-   "precoEntrada": 0.0458,
-   "precoSaida": 0.27,
+   "precoEntrada": 0.06,
+   "precoSaida": 0.18,
    "contexto": 1048576,
    "lancamento": "2026-07-31",
    "aberto": true,
@@ -2143,8 +2143,8 @@
    "chave": "qwen3.6-35b-a3b",
    "nome": "Qwen3.6 35B A3B",
    "empresa": "Alibaba",
-   "precoEntrada": 0.102,
-   "precoSaida": 0.765,
+   "precoEntrada": 0.12,
+   "precoSaida": 0.9,
    "contexto": 262144,
    "lancamento": "2026-04-27",
    "aberto": true,
@@ -2467,8 +2467,8 @@
    "chave": "qwen3.5-9b",
    "nome": "Qwen3.5-9B",
    "empresa": "Alibaba",
-   "precoEntrada": 0.083,
-   "precoSaida": 0.122,
+   "precoEntrada": 0.085,
+   "precoSaida": 0.125,
    "contexto": 262144,
    "lancamento": "2026-03-10",
    "aberto": true,
@@ -2857,18 +2857,6 @@
    "lancamento": "2025-12-10",
    "aberto": false,
    "hf": null
-  },
-  {
-   "origem": "mistralai/devstral-2512",
-   "chave": "devstral",
-   "nome": "Devstral 2 2512",
-   "empresa": "Mistral",
-   "precoEntrada": 0.4,
-   "precoSaida": 2,
-   "contexto": 262144,
-   "lancamento": "2025-12-09",
-   "aberto": true,
-   "hf": "mistralai/Devstral-2-123B-Instruct-2512"
   },
   {
    "origem": "relace/relace-search",
@@ -3831,18 +3819,6 @@
    "hf": null
   },
   {
-   "origem": "mistralai/mistral-saba",
-   "chave": "mistral-saba",
-   "nome": "Saba",
-   "empresa": "Mistral",
-   "precoEntrada": 0.2,
-   "precoSaida": 0.6,
-   "contexto": 32768,
-   "lancamento": "2025-02-17",
-   "aberto": false,
-   "hf": null
-  },
-  {
    "origem": "aion-labs/aion-rp-llama-3.1-8b",
    "chave": "aion-rp-llama-3.1-8b",
    "nome": "Aion-RP 1.0 (8B)",
@@ -3919,8 +3895,8 @@
    "chave": "deepseek-chat",
    "nome": "DeepSeek V3",
    "empresa": "DeepSeek",
-   "precoEntrada": 0.2574,
-   "precoSaida": 1.0287,
+   "precoEntrada": 0.32,
+   "precoSaida": 0.89,
    "contexto": 163840,
    "lancamento": "2024-12-26",
    "aberto": true,
@@ -3997,18 +3973,6 @@
    "lancamento": "2024-11-20",
    "aberto": false,
    "hf": null
-  },
-  {
-   "origem": "mistralai/mistral-large-2407",
-   "chave": "mistral-large",
-   "nome": "Mistral Large 2407",
-   "empresa": "Mistral",
-   "precoEntrada": 2,
-   "precoSaida": 6,
-   "contexto": 131072,
-   "lancamento": "2024-11-19",
-   "aberto": true,
-   "hf": "mistralai/Mistral-Large-Instruct-2407"
   },
   {
    "origem": "qwen/qwen-2.5-coder-32b-instruct",
@@ -4203,54 +4167,6 @@
    "hf": null
   },
   {
-   "origem": "mistralai/mixtral-8x22b-instruct",
-   "chave": "mixtral-8x22b",
-   "nome": "Mixtral 8x22B Instruct",
-   "empresa": "Mistral",
-   "precoEntrada": 2,
-   "precoSaida": 6,
-   "contexto": 65536,
-   "lancamento": "2024-04-17",
-   "aberto": true,
-   "hf": "mistralai/Mixtral-8x22B-Instruct-v0.1"
-  },
-  {
-   "origem": "mistralai/mistral-large",
-   "chave": "mistral-large",
-   "nome": "Mistral Large",
-   "empresa": "Mistral",
-   "precoEntrada": 2,
-   "precoSaida": 6,
-   "contexto": 128000,
-   "lancamento": "2024-02-26",
-   "aberto": false,
-   "hf": null
-  },
-  {
-   "origem": "openai/gpt-3.5-turbo-0613",
-   "chave": "gpt-3.5-turbo",
-   "nome": "GPT-3.5 Turbo (older v0613)",
-   "empresa": "OpenAI",
-   "precoEntrada": 1,
-   "precoSaida": 2,
-   "contexto": 4095,
-   "lancamento": "2024-01-25",
-   "aberto": false,
-   "hf": null
-  },
-  {
-   "origem": "openai/gpt-3.5-turbo-16k",
-   "chave": "gpt-3.5-turbo-16k",
-   "nome": "GPT-3.5 Turbo 16k",
-   "empresa": "OpenAI",
-   "precoEntrada": 3,
-   "precoSaida": 4,
-   "contexto": 16385,
-   "lancamento": "2023-08-28",
-   "aberto": false,
-   "hf": null
-  },
-  {
    "origem": "gryphe/mythomax-l2-13b",
    "chave": "mythomax-l2-13b",
    "nome": "MythoMax 13B",
@@ -4261,18 +4177,6 @@
    "lancamento": "2023-07-02",
    "aberto": true,
    "hf": "Gryphe/MythoMax-L2-13b"
-  },
-  {
-   "origem": "openai/gpt-4",
-   "chave": "gpt-4",
-   "nome": "GPT-4",
-   "empresa": "OpenAI",
-   "precoEntrada": 30,
-   "precoSaida": 60,
-   "contexto": 8191,
-   "lancamento": "2023-05-28",
-   "aberto": false,
-   "hf": null
   },
   {
    "origem": "openrouter/free",

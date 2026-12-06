@@ -1,7 +1,20 @@
 {
- "atualizadoEm": "2026-12-05",
+ "atualizadoEm": "2026-12-06",
  "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
  "itens": [
+  {
+   "id": "819f28e69b8a",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "data": "2026-12-05",
+   "titulo": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "resumo": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "tituloPt": "Declaração conjunta da OpenAI e da Anthropic sobre avanços recentes em criptografia",
+   "resumoPt": "A OpenAI e a Anthropic relatam fraquezas em algumas criptografias usadas online e apoiam a adoção mais rápida dos padrões pós-quânticos do NIST, que não são afetados.",
+   "traduzidoEm": "2026-12-06T17:36:27.653Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
   {
    "id": "e60e38ec0b08",
    "empresa": "Anthropic",
