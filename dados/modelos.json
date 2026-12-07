@@ -1,20 +1,20 @@
 {
- "geradoEm": "2026-12-07T17:56:06.992Z",
+ "geradoEm": "2026-12-07T18:01:23.745Z",
  "fontes": {
   "openrouter": {
    "ok": true,
-   "coletadoEm": "2026-12-06T17:34:26.679Z",
+   "coletadoEm": "2026-12-07T17:57:03.888Z",
    "erro": null
   },
   "livebench": {
    "ok": true,
-   "coletadoEm": "2026-12-06T17:34:26.869Z",
+   "coletadoEm": "2026-12-07T17:57:04.367Z",
    "erro": null,
    "release": "2026-11-06"
   },
   "lmarena": {
    "ok": true,
-   "coletadoEm": "2026-12-06T17:34:27.393Z",
+   "coletadoEm": "2026-12-07T17:57:06.803Z",
    "erro": null,
    "datas": {
     "texto": "2026-11-22",
@@ -24,12 +24,12 @@
   },
   "artificialanalysis": {
    "ok": true,
-   "coletadoEm": "2026-12-07T17:56:06.831Z",
+   "coletadoEm": "2026-12-07T17:57:07.560Z",
    "erro": null
   },
   "cambio": {
    "ok": true,
-   "coletadoEm": "2026-12-06T17:34:28.804Z",
+   "coletadoEm": "2026-12-07T17:57:07.962Z",
    "erro": null
   }
  },
@@ -318,17 +318,17 @@
   }
  ],
  "cambio": {
-  "data": "2026-12-04",
+  "data": "2026-12-07",
   "taxas": {
-   "BRL": 5.7035,
-   "EUR": 0.92584,
-   "JPY": 161.05,
-   "GBP": 0.77227,
-   "CNY": 6.6706,
-   "AUD": 1.5225,
-   "CAD": 1.4269,
-   "CHF": 0.8539,
-   "HKD": 7.8338
+   "BRL": 5.6878,
+   "EUR": 0.92039,
+   "JPY": 160.43,
+   "GBP": 0.77009,
+   "CNY": 6.6657,
+   "AUD": 1.517,
+   "CAD": 1.4217,
+   "CHF": 0.85219,
+   "HKD": 7.834
   }
  },
  "modelos": [
@@ -2646,13 +2646,13 @@
    "familia": "ling-flash",
    "versao": 3.2,
    "nome": "Ling 3.2 Flash",
-   "empresa": "InclusionAI",
-   "aberto": null,
-   "hf": null,
-   "lancamento": "2026-12-05",
-   "contexto": null,
-   "precoEntrada": null,
-   "precoSaida": null,
+   "empresa": "Inclusionai",
+   "aberto": true,
+   "hf": "inclusionAI/Ling-3.2-flash",
+   "lancamento": "2026-11-13",
+   "contexto": 262144,
+   "precoEntrada": 0.3,
+   "precoSaida": 0.9,
    "velocidade": null,
    "ttft": null,
    "tempoFim": null,
@@ -2669,7 +2669,8 @@
     "aa_economia": 41
    },
    "origens": {
-    "artificialanalysis": "ling-3-2-flash"
+    "artificialanalysis": "ling-3-2-flash",
+    "openrouter": "inclusionai/ling-3.2-flash"
    },
    "parcial": false,
    "percentis": {
@@ -3124,12 +3125,12 @@
    "slug": "ernie-5.5-flash",
    "familia": "ernie-flash",
    "versao": 5.5,
-   "nome": "ERNIE 5.5 Flash Preview",
+   "nome": "ERNIE-5.5-Flash-Preview",
    "empresa": "Baidu",
    "aberto": true,
-   "hf": null,
-   "lancamento": "2026-11-23",
-   "contexto": null,
+   "hf": "baidu/ERNIE-5.5-Flash-Preview",
+   "lancamento": "2026-11-10",
+   "contexto": 1024000,
    "precoEntrada": 0.28,
    "precoSaida": 1.13,
    "velocidade": 165,
@@ -3150,7 +3151,8 @@
    },
    "origens": {
     "lmarena": "Ernie 5.5 Flash Preview",
-    "artificialanalysis": "ernie-5-5-flash"
+    "artificialanalysis": "ernie-5-5-flash",
+    "openrouter": "baidu/ernie-5.5-flash-preview"
    },
    "parcial": false,
    "percentis": {
@@ -3793,8 +3795,8 @@
    "hf": "zai-org/GLM-5.3-Flash",
    "lancamento": "2026-08-26",
    "contexto": 1048576,
-   "precoEntrada": 0.15,
-   "precoSaida": 0.5,
+   "precoEntrada": 0.0399,
+   "precoSaida": 0.0784,
    "velocidade": 57,
    "ttft": 1.99,
    "tempoFim": 40.41,
@@ -3885,7 +3887,7 @@
     "economia": 45
    },
    "posicao": 39,
-   "pareto": false
+   "pareto": true
   },
   {
    "chave": "kimi-k3",
@@ -4201,7 +4203,7 @@
    "hf": "deepseek-ai/DeepSeek-V4-Pro-0813",
    "lancamento": "2026-08-12",
    "contexto": 1048576,
-   "precoEntrada": 0.1307,
+   "precoEntrada": 0.1259,
    "precoSaida": 4.4,
    "velocidade": 91,
    "ttft": 2.09,
@@ -6810,8 +6812,8 @@
    "hf": "google/gemma-4-26B-A4B-it",
    "lancamento": "2026-04-03",
    "contexto": 262144,
-   "precoEntrada": 0.0675,
-   "precoSaida": 0.225,
+   "precoEntrada": 0.09,
+   "precoSaida": 0.27,
    "velocidade": 124,
    "ttft": 0.95,
    "tempoFim": 21.24,
@@ -12480,7 +12482,7 @@
    "lancamento": "2025-03-12",
    "contexto": 131072,
    "precoEntrada": 0.08,
-   "precoSaida": 0.45,
+   "precoSaida": 0.16,
    "velocidade": 31,
    "ttft": 7.39,
    "tempoFim": null,

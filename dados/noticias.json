@@ -1,7 +1,59 @@
 {
- "atualizadoEm": "2026-12-06",
- "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
+ "atualizadoEm": "2026-12-07",
+ "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
  "itens": [
+  {
+   "id": "0dd02ee288d1",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+   "data": "2026-12-07",
+   "titulo": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+   "resumo": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-up turn from cache at sub-millisecond latency.",
+   "tituloPt": "Busca de alto desempenho de documentos e imagens usando um cache multinível com Amazon Bedrock AgentCore e Amazon ElastiCache",
+   "resumoPt": "Agentes de documentos conversacionais baixam, extraem e reinvocam modelos de visão novamente em cada pergunta subsequente, mesmo quando o documento não mudou. Este post constrói um cache multinível no Amazon Bedrock AgentCore e Amazon ElastiCache que processa cada documento uma vez e atende a cada interação subsequente a partir do cache com latência de sub-milissegundo.",
+   "traduzidoEm": "2026-12-07T18:01:23.641Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "3d2a64adbcb0",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+   "data": "2026-12-07",
+   "titulo": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+   "resumo": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
+   "tituloPt": "Unificar autenticação de múltiplos serviços para agentes de IA com AgentCore Gateway",
+   "resumoPt": "Se você cria agentes de IA que acessam vários serviços de backend, precisa gerenciar uma credencial diferente para cada um. Amazon Bedrock AgentCore Gateway os unifica atrás de um único endpoint MCP usando três estratégias de autenticação de saída (3LO, 2LO e IAM), para que o código do seu agente não lide com credenciais.",
+   "traduzidoEm": "2026-12-07T18:01:23.641Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "a67ca06cdd3a",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+   "data": "2026-12-07",
+   "titulo": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+   "resumo": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and shows how to find or start a user group in your city.",
+   "tituloPt": "Phoenix AWS Quick User Group coloca a mão na massa com IA agente",
+   "resumoPt": "O Phoenix Area AWS Quick User Group se reuniu no escritório da Amazon PHX12 em Tempe, Arizona para um workshop ao vivo e prático. Os participantes construíram agentes, agendas e fluxos de trabalho no AWS Quick, passaram pelas versões mais recentes e compartilharam seus próprios casos de uso. Este post recapitula o dia e mostra como encontrar ou iniciar um grupo de usuários na sua cidade.",
+   "traduzidoEm": "2026-12-07T18:01:23.641Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "dd1b91e8176a",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+   "data": "2026-12-07",
+   "titulo": "How Commonwealth Bank of Australia built agentic data lineage",
+   "resumo": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%.",
+   "tituloPt": "Como o Commonwealth Bank of Australia construiu linhagem de dados agente",
+   "resumoPt": "O Commonwealth Bank of Australia e o AWS Generative AI Innovation Center construíram o CommDataIQ, um aplicativo de linhagem de dados agente no Amazon Bedrock AgentCore e Amazon Neptune Analytics. Ele responde a perguntas em linguagem natural sobre o patrimônio de dados do banco e simula impactos downstream em segundos, reduzindo o tempo de análise de impacto em mais de 50%.",
+   "traduzidoEm": "2026-12-07T18:01:23.641Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
   {
    "id": "819f28e69b8a",
    "empresa": "OpenAI",
