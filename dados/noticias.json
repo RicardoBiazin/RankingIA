@@ -1,6 +1,6 @@
 {
  "atualizadoEm": "2026-12-07",
- "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
  "itens": [
   {
    "id": "0dd02ee288d1",
@@ -29,6 +29,19 @@
    "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
   },
   {
+   "id": "94c7aac9f8a0",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+   "data": "2026-12-07",
+   "titulo": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+   "resumo": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
+   "tituloPt": "Apresentando recursos de treinamento, implantação de modelos e observabilidade para SageMaker HyperPod EKS no SageMaker Studio",
+   "resumoPt": "O Amazon SageMaker HyperPod agora traz envio de jobs de treinamento, implantação de modelos e observabilidade para o Amazon SageMaker Studio. Cientistas de dados podem enviar jobs de treinamento PyTorch e Ray, implantar modelos e diagnosticar cargas de trabalho por meio de formulários de página única e métricas e logs incorporados, sem escrever manifestos do Kubernetes ou executar comandos kubectl.",
+   "traduzidoEm": "2026-12-07T22:21:21.623Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
    "id": "a67ca06cdd3a",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
@@ -40,6 +53,19 @@
    "resumoPt": "O Phoenix Area AWS Quick User Group se reuniu no escritório da Amazon PHX12 em Tempe, Arizona para um workshop ao vivo e prático. Os participantes construíram agentes, agendas e fluxos de trabalho no AWS Quick, passaram pelas versões mais recentes e compartilharam seus próprios casos de uso. Este post recapitula o dia e mostra como encontrar ou iniciar um grupo de usuários na sua cidade.",
    "traduzidoEm": "2026-12-07T18:01:23.641Z",
    "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "be4a6b22ba43",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "data": "2026-12-07",
+   "titulo": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "resumo": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+   "tituloPt": "Participe do novo AI Evaluation Intensive do Google e da Kaggle",
+   "resumoPt": "O Google está lançando um novo curso AI Evaluation Intensive de 5 dias com a Kaggle, e as inscrições já estão abertas.",
+   "traduzidoEm": "2026-12-07T22:21:21.623Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
    "id": "dd1b91e8176a",

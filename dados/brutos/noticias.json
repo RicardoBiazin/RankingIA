@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-07T17:59:13.587Z",
+ "coletadoEm": "2026-12-07T22:21:11.864Z",
  "fontes": [
   {
    "id": "openai",
@@ -239,6 +239,15 @@
    "data": "2026-11-18"
   },
   {
+   "id": "be4a6b22ba43",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "titulo": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "resumo": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+   "data": "2026-12-07"
+  },
+  {
    "id": "cc1f9018dde7",
    "empresa": "Google",
    "fonte": "Google AI",
@@ -300,15 +309,6 @@
    "titulo": "A more tailored Google Search that’s uniquely yours",
    "resumo": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
    "data": "2026-11-23"
-  },
-  {
-   "id": "57728669e048",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-   "titulo": "Introducing Tool Retrieval in the Gemini API",
-   "resumo": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-   "data": "2026-11-19"
   },
   {
    "id": "acaf4ff00d77",
@@ -482,6 +482,15 @@
    "data": "2026-11-09"
   },
   {
+   "id": "94c7aac9f8a0",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+   "titulo": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+   "resumo": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
+   "data": "2026-12-07"
+  },
+  {
    "id": "0dd02ee288d1",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
@@ -506,15 +515,6 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
    "titulo": "How Commonwealth Bank of Australia built agentic data lineage",
    "resumo": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%.",
-   "data": "2026-12-07"
-  },
-  {
-   "id": "a67ca06cdd3a",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
-   "titulo": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
-   "resumo": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and shows how to find or start a user group in your city.",
    "data": "2026-12-07"
   },
   {
