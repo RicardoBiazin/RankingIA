@@ -19,6 +19,12 @@
   ]
  },
  {
+  "chave": "qwen4-35b-a3b",
+  "parecidas": [
+   "qwen4"
+  ]
+ },
+ {
   "chave": "tencent-hy4-flash",
   "parecidas": [
    "hy4-flash"

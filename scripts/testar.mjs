@@ -36,6 +36,11 @@ const aaTeste = converter({ data: [
   { id: 'y', name: 'Modelo X (Max)', slug: 'modelo-x', model_creator: { name: 'OpenAI' }, evaluations: { artificial_analysis_intelligence_index: 70.2 }, pricing: { price_1m_input_tokens: 1, price_1m_output_tokens: 4 }, performance: { median_output_tokens_per_second: 100 } },
 ] });
 conferir(aaTeste.length === 1 && aaTeste[0].chave === 'modelo-x' && aaTeste[0].nome === 'Modelo X', 'Artificial Analysis: modos do mesmo modelo viram uma chave');
+const aaV3 = converter({ data: [{ id: 'v', name: 'Modelo V', slug: 'modelo-v', model_creator: { name: 'OpenAI' }, evaluations: { artificial_analysis_intelligence_index: 60 }, performance: { median_output_tokens_per_second: 100, median_time_to_first_token_seconds: 16 }, performance_v3: { mean_output_tokens_per_second: 178, mean_time_to_first_token_seconds: 9.28 } },
+  { id: 'w', name: 'Modelo W', slug: 'modelo-w', model_creator: { name: 'OpenAI' }, evaluations: { artificial_analysis_intelligence_index: 55 }, performance: { median_output_tokens_per_second: null }, performance_v3: { mean_output_tokens_per_second: 90, mean_time_to_first_token_seconds: 2 } },
+  { id: 'u', name: 'Modelo U', slug: 'modelo-u', model_creator: { name: 'OpenAI' }, evaluations: { artificial_analysis_intelligence_index: 50 }, performance: { median_output_tokens_per_second: 70, median_time_to_first_token_seconds: 3 }, performance_v3: null }] });
+const aaPor = (c) => aaV3.find((x) => x.chave === c);
+conferir(aaPor('modelo-v').velocidade === 178 && aaPor('modelo-v').ttft === 9.28 && aaPor('modelo-w').velocidade === 90 && aaPor('modelo-u').velocidade === 70 && aaPor('modelo-u').ttft === 3, 'Artificial Analysis: velocidade e TTFT vêm de performance_v3 (média), com o campo antigo como reserva');
 conferir(aaTeste[0].inteligencia === 70.2 && aaTeste[0].velocidade === 100 && aaTeste[0].precoSaida === 4, 'Artificial Analysis: fica o melhor modo; velocidade vem de performance');
 
 const aaArea = converter({ data: [{ id: 'z', name: 'Modelo Z', slug: 'modelo-z', model_creator: { name: 'OpenAI' },

@@ -16,8 +16,13 @@
  },
  "artificialanalysis": {
   "ok": true,
+<<<<<<< Updated upstream
   "coletadoEm": "2026-12-06T17:34:28.518Z",
   "tentativa": "2026-12-06T17:34:28.518Z"
+=======
+  "coletadoEm": "2026-12-07T17:55:11.397Z",
+  "tentativa": "2026-12-07T17:55:11.397Z"
+>>>>>>> Stashed changes
  },
  "cambio": {
   "ok": true,

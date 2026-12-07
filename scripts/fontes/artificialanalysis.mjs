@@ -18,7 +18,10 @@ export function converter(j) {
   const porChave = new Map();
   for (const m of j.data ?? []) {
     const e = m.evaluations ?? {};
+    // Performance v3 (a AA zera `performance` em 10/12/2026): média de velocidade e de tempo até o 1º token.
+    // Enquanto o campo antigo existir, serve de reserva (mediana). O tempo de resposta total não tem equivalente na v3.
     const p = m.performance ?? {};
+    const p3 = m.performance_v3 ?? {};
     const x = {
       origem: m.slug ?? m.id,
       chave: chave(m.name ?? m.slug),
@@ -28,8 +31,8 @@ export function converter(j) {
       inteligencia: num(e.artificial_analysis_intelligence_index),
       precoEntrada: num(m.pricing?.price_1m_input_tokens),
       precoSaida: num(m.pricing?.price_1m_output_tokens),
-      velocidade: num(p.median_output_tokens_per_second),
-      ttft: num(p.median_time_to_first_token_seconds),
+      velocidade: num(p3.mean_output_tokens_per_second) ?? num(p.median_output_tokens_per_second),
+      ttft: num(p3.mean_time_to_first_token_seconds) ?? num(p.median_time_to_first_token_seconds),
       tempoFim: num(p.median_end_to_end_response_time_seconds),
       precoCache: num(m.pricing?.price_1m_cache_hit_tokens),
       custoTarefa: num(m.artificial_analysis_intelligence_index_cost?.cost_per_task?.total_cost),

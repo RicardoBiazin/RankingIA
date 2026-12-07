@@ -1,5 +1,9 @@
 {
+<<<<<<< Updated upstream
  "geradoEm": "2026-12-06T17:36:27.794Z",
+=======
+ "geradoEm": "2026-12-07T17:55:11.590Z",
+>>>>>>> Stashed changes
  "fontes": {
   "openrouter": {
    "ok": true,
@@ -24,7 +28,11 @@
   },
   "artificialanalysis": {
    "ok": true,
+<<<<<<< Updated upstream
    "coletadoEm": "2026-12-06T17:34:28.518Z",
+=======
+   "coletadoEm": "2026-12-07T17:55:11.397Z",
+>>>>>>> Stashed changes
    "erro": null
   },
   "cambio": {
@@ -345,9 +353,15 @@
    "contexto": 1048576,
    "precoEntrada": 3,
    "precoSaida": 15,
+<<<<<<< Updated upstream
    "velocidade": 125,
    "ttft": 107.68,
    "tempoFim": 111.67,
+=======
+   "velocidade": 91,
+   "ttft": 59.66,
+   "tempoFim": 101.49,
+>>>>>>> Stashed changes
    "precoCache": 0.15,
    "custoTarefa": 6.44,
    "custoIndice": 7787.91,
@@ -381,7 +395,11 @@
     "lb_geral": 100,
     "aa_inteligencia": 98.4,
     "arena_texto": 96.1,
+<<<<<<< Updated upstream
     "arena_webdev": 90.5,
+=======
+    "arena_webdev": 89.3,
+>>>>>>> Stashed changes
     "aa_financas": 99.5,
     "aa_estrategia": 98.9,
     "aa_juridico": 100,
@@ -396,7 +414,11 @@
     "lb_pesquisa": 98.9,
     "lb_design": 90.9
    },
+<<<<<<< Updated upstream
    "nota": 92.8,
+=======
+   "nota": 92.7,
+>>>>>>> Stashed changes
    "cobertura": 0.95,
    "categorias": {
     "agentico": 73.8,
@@ -446,9 +468,15 @@
    "contexto": 1000000,
    "precoEntrada": 4,
    "precoSaida": 20,
+<<<<<<< Updated upstream
    "velocidade": 99,
    "ttft": 726.48,
    "tempoFim": 731.54,
+=======
+   "velocidade": 116,
+   "ttft": 311.98,
+   "tempoFim": 701.36,
+>>>>>>> Stashed changes
    "precoCache": 0.2,
    "custoTarefa": 10.04,
    "custoIndice": 8909.67,
@@ -480,7 +508,11 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 88.6,
+=======
+    "lb_geral": 88.1,
+>>>>>>> Stashed changes
     "aa_inteligencia": 95.7,
     "arena_texto": 94.1,
     "arena_webdev": 99.1,
@@ -491,6 +523,7 @@
     "aa_saude": 96.9,
     "aa_engenharia": 96.7,
     "aa_economia": 97.3,
+<<<<<<< Updated upstream
     "lb_agentico": 90.9,
     "lb_raciocinio": 92,
     "lb_codigo": 86.4,
@@ -498,6 +531,15 @@
     "lb_dados": 71.6,
     "lb_pesquisa": 79.5,
     "lb_design": 97.7
+=======
+    "lb_agentico": 90.5,
+    "lb_raciocinio": 91.7,
+    "lb_codigo": 85.7,
+    "lb_navegador": 83.3,
+    "lb_dados": 70.2,
+    "lb_pesquisa": 78.6,
+    "lb_design": 97.6
+>>>>>>> Stashed changes
    },
    "nota": 89.5,
    "cobertura": 1,
@@ -551,9 +593,15 @@
    "contexto": 1000000,
    "precoEntrada": 8,
    "precoSaida": 40,
+<<<<<<< Updated upstream
    "velocidade": 92,
    "ttft": 114.4,
    "tempoFim": 119.86,
+=======
+   "velocidade": 110,
+   "ttft": 223.5,
+   "tempoFim": 188.46,
+>>>>>>> Stashed changes
    "precoCache": 0.2,
    "custoTarefa": 26.54,
    "custoIndice": 22191.42,
@@ -656,9 +704,15 @@
    "contexto": 1048576,
    "precoEntrada": 4,
    "precoSaida": 20,
+<<<<<<< Updated upstream
    "velocidade": 84,
    "ttft": 124.84,
    "tempoFim": 130.8,
+=======
+   "velocidade": 58,
+   "ttft": 77.77,
+   "tempoFim": 138.06,
+>>>>>>> Stashed changes
    "precoCache": 0.2,
    "custoTarefa": 7.76,
    "custoIndice": 8239.69,
@@ -689,20 +743,34 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 86.4,
     "aa_inteligencia": 96.7,
     "arena_texto": 100,
     "arena_webdev": 90.5,
+=======
+    "lb_geral": 85.7,
+    "aa_inteligencia": 96.7,
+    "arena_texto": 100,
+    "arena_webdev": 91.1,
+>>>>>>> Stashed changes
     "aa_financas": 97.8,
     "aa_estrategia": 96.2,
     "aa_juridico": 97.8,
     "aa_saude": 95.4,
     "aa_engenharia": 96.7,
     "aa_economia": 97.3,
+<<<<<<< Updated upstream
     "lb_agentico": 88.6,
     "lb_raciocinio": 71.6,
     "lb_codigo": 97.7,
     "lb_navegador": 70.5,
+=======
+    "lb_agentico": 88.1,
+    "lb_raciocinio": 70.2,
+    "lb_codigo": 97.6,
+    "lb_navegador": 69,
+>>>>>>> Stashed changes
     "lb_dados": 100,
     "lb_pesquisa": 93.2,
     "lb_design": 86.4
@@ -757,9 +825,15 @@
    "contexto": 1000000,
    "precoEntrada": 10,
    "precoSaida": 50,
+<<<<<<< Updated upstream
    "velocidade": 63,
    "ttft": 99.38,
    "tempoFim": 107.38,
+=======
+   "velocidade": 82,
+   "ttft": 54.73,
+   "tempoFim": 112.36,
+>>>>>>> Stashed changes
    "precoCache": 0.25,
    "custoTarefa": 10.85,
    "custoIndice": 10096.62,
@@ -791,7 +865,11 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 90.9,
+=======
+    "lb_geral": 90.5,
+>>>>>>> Stashed changes
     "aa_inteligencia": 86.4,
     "arena_texto": 92.2,
     "arena_webdev": 82.8,
@@ -802,6 +880,7 @@
     "aa_saude": 80.8,
     "aa_engenharia": 88.6,
     "aa_economia": 91.8,
+<<<<<<< Updated upstream
     "lb_agentico": 93.2,
     "lb_raciocinio": 88.6,
     "lb_codigo": 94.3,
@@ -811,6 +890,17 @@
     "lb_design": 93.2
    },
    "nota": 85.6,
+=======
+    "lb_agentico": 92.9,
+    "lb_raciocinio": 88.1,
+    "lb_codigo": 94,
+    "lb_navegador": 88.1,
+    "lb_dados": 70.2,
+    "lb_pesquisa": 72.6,
+    "lb_design": 92.9
+   },
+   "nota": 85.4,
+>>>>>>> Stashed changes
    "cobertura": 1,
    "categorias": {
     "agentico": 71.6,
@@ -862,9 +952,15 @@
    "contexto": 1048576,
    "precoEntrada": 4,
    "precoSaida": 20,
+<<<<<<< Updated upstream
    "velocidade": 91,
    "ttft": 55.24,
    "tempoFim": 60.73,
+=======
+   "velocidade": 69,
+   "ttft": 45.63,
+   "tempoFim": 72.14,
+>>>>>>> Stashed changes
    "precoCache": 0.2,
    "custoTarefa": 7.06,
    "custoIndice": 5686.6,
@@ -895,17 +991,28 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 77.3,
     "aa_inteligencia": 88.6,
     "arena_texto": 98,
     "arena_webdev": 71.6,
+=======
+    "lb_geral": 76.2,
+    "aa_inteligencia": 88.6,
+    "arena_texto": 98,
+    "arena_webdev": 71.4,
+>>>>>>> Stashed changes
     "aa_financas": 90.2,
     "aa_estrategia": 86.4,
     "aa_juridico": 91.8,
     "aa_saude": 80.8,
     "aa_engenharia": 88.6,
     "aa_economia": 87,
+<<<<<<< Updated upstream
     "lb_agentico": 75,
+=======
+    "lb_agentico": 73.8,
+>>>>>>> Stashed changes
     "lb_raciocinio": 100,
     "lb_codigo": 84.1,
     "lb_navegador": 77.3,
@@ -913,7 +1020,11 @@
     "lb_pesquisa": 65.9,
     "lb_design": 18.2
    },
+<<<<<<< Updated upstream
    "nota": 81.5,
+=======
+   "nota": 81.2,
+>>>>>>> Stashed changes
    "cobertura": 0.95,
    "categorias": {
     "agentico": 62.5,
@@ -963,9 +1074,15 @@
    "contexto": 1000000,
    "precoEntrada": 5,
    "precoSaida": 25,
+<<<<<<< Updated upstream
    "velocidade": 52,
    "ttft": 80.2,
    "tempoFim": 89.86,
+=======
+   "velocidade": 76,
+   "ttft": 55.29,
+   "tempoFim": 87.8,
+>>>>>>> Stashed changes
    "precoCache": 0.5,
    "custoTarefa": 11.82,
    "custoIndice": 9009.82,
@@ -999,7 +1116,7 @@
     "aa_engenharia": 83.7,
     "aa_economia": 83.2
    },
-   "nota": 79.9,
+   "nota": 79.8,
    "cobertura": 0.68,
    "categorias": {
     "codigo": 63.8,
@@ -1041,9 +1158,15 @@
    "contexto": 1048576,
    "precoEntrada": 1.5,
    "precoSaida": 7.5,
+<<<<<<< Updated upstream
    "velocidade": 215,
    "ttft": 71.89,
    "tempoFim": 74.22,
+=======
+   "velocidade": 171,
+   "ttft": 44.26,
+   "tempoFim": 75.15,
+>>>>>>> Stashed changes
    "precoCache": 0.075,
    "custoTarefa": 3.16,
    "custoIndice": 4085.72,
@@ -1074,16 +1197,24 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 75,
     "aa_inteligencia": 90.2,
     "arena_texto": 86.3,
     "arena_webdev": 79.3,
+=======
+    "lb_geral": 73.8,
+    "aa_inteligencia": 90.2,
+    "arena_texto": 86.3,
+    "arena_webdev": 78.6,
+>>>>>>> Stashed changes
     "aa_financas": 94.6,
     "aa_estrategia": 90.8,
     "aa_juridico": 95.1,
     "aa_saude": 88.5,
     "aa_engenharia": 92.4,
     "aa_economia": 90.2,
+<<<<<<< Updated upstream
     "lb_agentico": 77.3,
     "lb_raciocinio": 52.3,
     "lb_codigo": 59.1,
@@ -1093,6 +1224,17 @@
     "lb_design": 67
    },
    "nota": 79.8,
+=======
+    "lb_agentico": 76.2,
+    "lb_raciocinio": 50,
+    "lb_codigo": 59.5,
+    "lb_navegador": 64.3,
+    "lb_dados": 88.1,
+    "lb_pesquisa": 65.5,
+    "lb_design": 66.7
+   },
+   "nota": 79.3,
+>>>>>>> Stashed changes
    "cobertura": 0.95,
    "categorias": {
     "agentico": 63.6,
@@ -1142,9 +1284,15 @@
    "contexto": 1050000,
    "precoEntrada": 10,
    "precoSaida": 50,
+<<<<<<< Updated upstream
    "velocidade": 62,
    "ttft": 312.34,
    "tempoFim": 320.42,
+=======
+   "velocidade": 46,
+   "ttft": 168.35,
+   "tempoFim": 319.7,
+>>>>>>> Stashed changes
    "precoCache": 1,
    "custoTarefa": 6.24,
    "custoIndice": 5661.18,
@@ -1176,7 +1324,11 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 93.2,
+=======
+    "lb_geral": 92.9,
+>>>>>>> Stashed changes
     "aa_inteligencia": 94,
     "arena_texto": 47.1,
     "arena_webdev": 93.1,
@@ -1187,6 +1339,7 @@
     "aa_saude": 91.5,
     "aa_engenharia": 94.6,
     "aa_economia": 94,
+<<<<<<< Updated upstream
     "lb_agentico": 95.5,
     "lb_raciocinio": 97.7,
     "lb_codigo": 88.6,
@@ -1194,6 +1347,15 @@
     "lb_dados": 86.4,
     "lb_pesquisa": 88.6,
     "lb_design": 83
+=======
+    "lb_agentico": 95.2,
+    "lb_raciocinio": 97.6,
+    "lb_codigo": 88.1,
+    "lb_navegador": 90.5,
+    "lb_dados": 85.7,
+    "lb_pesquisa": 88.1,
+    "lb_design": 82.1
+>>>>>>> Stashed changes
    },
    "nota": 79.1,
    "cobertura": 1,
@@ -1270,7 +1432,11 @@
    "parcial": false,
    "percentis": {
     "aa_inteligencia": 86.4,
+<<<<<<< Updated upstream
     "arena_webdev": 81,
+=======
+    "arena_webdev": 80.4,
+>>>>>>> Stashed changes
     "aa_financas": 88,
     "aa_estrategia": 90.8,
     "aa_juridico": 86.4,
@@ -1278,11 +1444,19 @@
     "aa_engenharia": 86.4,
     "aa_economia": 88.6
    },
+<<<<<<< Updated upstream
    "nota": 78,
    "cobertura": 0.42,
    "categorias": {
     "codigo": 65.5,
     "design": 65.5,
+=======
+   "nota": 77.9,
+   "cobertura": 0.42,
+   "categorias": {
+    "codigo": 65.2,
+    "design": 65.2,
+>>>>>>> Stashed changes
     "financas": 69,
     "estrategia": 70.4,
     "juridico": 68.2,
@@ -1316,9 +1490,15 @@
    "contexto": 1000000,
    "precoEntrada": 2,
    "precoSaida": 10,
+<<<<<<< Updated upstream
    "velocidade": 135,
    "ttft": 500.66,
    "tempoFim": 504.37,
+=======
+   "velocidade": 142,
+   "ttft": 256.06,
+   "tempoFim": 456.72,
+>>>>>>> Stashed changes
    "precoCache": 0.1,
    "custoTarefa": 10.02,
    "custoIndice": 7980.63,
@@ -1350,7 +1530,11 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 72.7,
+=======
+    "lb_geral": 71.4,
+>>>>>>> Stashed changes
     "aa_inteligencia": 91.8,
     "arena_texto": 68.6,
     "arena_webdev": 96.6,
@@ -1361,6 +1545,7 @@
     "aa_saude": 91.5,
     "aa_engenharia": 90.8,
     "aa_economia": 88.6,
+<<<<<<< Updated upstream
     "lb_agentico": 79.5,
     "lb_raciocinio": 85.2,
     "lb_codigo": 52.3,
@@ -1368,6 +1553,15 @@
     "lb_dados": 6.8,
     "lb_pesquisa": 70.5,
     "lb_design": 88.6
+=======
+    "lb_agentico": 78.6,
+    "lb_raciocinio": 84.5,
+    "lb_codigo": 54.8,
+    "lb_navegador": 85.7,
+    "lb_dados": 7.1,
+    "lb_pesquisa": 69,
+    "lb_design": 88.1
+>>>>>>> Stashed changes
    },
    "nota": 77.6,
    "cobertura": 1,
@@ -1421,9 +1615,15 @@
    "contexto": 1050000,
    "precoEntrada": 2,
    "precoSaida": 10,
+<<<<<<< Updated upstream
    "velocidade": 68,
    "ttft": 278.09,
    "tempoFim": 285.49,
+=======
+   "velocidade": 52,
+   "ttft": 154.27,
+   "tempoFim": 280.44,
+>>>>>>> Stashed changes
    "precoCache": 0.1,
    "custoTarefa": 1.27,
    "custoIndice": 1123.97,
@@ -1455,7 +1655,11 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 84.1,
+=======
+    "lb_geral": 83.3,
+>>>>>>> Stashed changes
     "aa_inteligencia": 91.8,
     "arena_texto": 55.9,
     "arena_webdev": 84.5,
@@ -1466,6 +1670,7 @@
     "aa_saude": 84.6,
     "aa_engenharia": 90.8,
     "aa_economia": 91.8,
+<<<<<<< Updated upstream
     "lb_agentico": 84.1,
     "lb_raciocinio": 95.5,
     "lb_codigo": 72.7,
@@ -1475,6 +1680,17 @@
     "lb_design": 75
    },
    "nota": 77.2,
+=======
+    "lb_agentico": 83.3,
+    "lb_raciocinio": 95.2,
+    "lb_codigo": 71.4,
+    "lb_navegador": 97.6,
+    "lb_dados": 83.3,
+    "lb_pesquisa": 83.3,
+    "lb_design": 73.8
+   },
+   "nota": 76.9,
+>>>>>>> Stashed changes
    "cobertura": 1,
    "categorias": {
     "agentico": 67,
@@ -1526,9 +1742,15 @@
    "contexto": 1050000,
    "precoEntrada": 8,
    "precoSaida": 40,
+<<<<<<< Updated upstream
    "velocidade": 43,
    "ttft": 112.1,
    "tempoFim": 123.62,
+=======
+   "velocidade": 38,
+   "ttft": 61.79,
+   "tempoFim": 123.89,
+>>>>>>> Stashed changes
    "precoCache": 0.4,
    "custoTarefa": 2.52,
    "custoIndice": 2483.62,
@@ -1559,25 +1781,41 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 95.5,
     "aa_inteligencia": 98.4,
     "arena_texto": 21.6,
     "arena_webdev": 94.8,
+=======
+    "lb_geral": 95.2,
+    "aa_inteligencia": 98.4,
+    "arena_texto": 21.6,
+    "arena_webdev": 94.6,
+>>>>>>> Stashed changes
     "aa_financas": 96.7,
     "aa_estrategia": 97.8,
     "aa_juridico": 95.1,
     "aa_saude": 93.8,
     "aa_engenharia": 96.7,
     "aa_economia": 95.7,
+<<<<<<< Updated upstream
     "lb_agentico": 86.4,
     "lb_raciocinio": 85.2,
+=======
+    "lb_agentico": 85.7,
+    "lb_raciocinio": 84.5,
+>>>>>>> Stashed changes
     "lb_codigo": 100,
     "lb_navegador": 93.2,
     "lb_dados": 93.2,
     "lb_pesquisa": 90.9,
     "lb_design": 95.5
    },
+<<<<<<< Updated upstream
    "nota": 77,
+=======
+   "nota": 76.9,
+>>>>>>> Stashed changes
    "cobertura": 0.95,
    "categorias": {
     "agentico": 68.2,
@@ -1615,6 +1853,7 @@
    "pareto": false
   },
   {
+<<<<<<< Updated upstream
    "chave": "qwen4",
    "slug": "qwen4",
    "familia": "qwen",
@@ -1707,6 +1946,66 @@
     "saude": 16,
     "engenharia": 18,
     "economia": 14
+=======
+   "chave": "minimax-m4",
+   "slug": "minimax-m4",
+   "familia": "minimax-m",
+   "versao": 4,
+   "nome": "MiniMax M4",
+   "empresa": "MiniMax",
+   "aberto": false,
+   "hf": null,
+   "lancamento": "2026-12-03",
+   "contexto": 1000000,
+   "precoEntrada": 0.8,
+   "precoSaida": 3.1,
+   "velocidade": 140,
+   "ttft": 1.21,
+   "tempoFim": 18.74,
+   "precoCache": 0.05,
+   "custoTarefa": 1.74,
+   "custoIndice": 1271.94,
+   "metricas": {
+    "aa_inteligencia": 47,
+    "aa_financas": 53,
+    "aa_estrategia": 55,
+    "aa_juridico": 46,
+    "aa_saude": 47,
+    "aa_engenharia": 51,
+    "aa_economia": 50
+   },
+   "origens": {
+    "artificialanalysis": "minimax-m4",
+    "openrouter": "minimax/minimax-m4"
+   },
+   "parcial": false,
+   "percentis": {
+    "aa_inteligencia": 84.2,
+    "aa_financas": 84.2,
+    "aa_estrategia": 83.7,
+    "aa_juridico": 78.3,
+    "aa_saude": 73.8,
+    "aa_engenharia": 83.7,
+    "aa_economia": 83.2
+   },
+   "nota": 75.7,
+   "cobertura": 0.32,
+   "categorias": {
+    "financas": 67.1,
+    "estrategia": 66.8,
+    "juridico": 64.2,
+    "saude": 61.9,
+    "engenharia": 66.8,
+    "economia": 66.6
+   },
+   "posCategorias": {
+    "financas": 15,
+    "estrategia": 16,
+    "juridico": 20,
+    "saude": 18,
+    "engenharia": 16,
+    "economia": 16
+>>>>>>> Stashed changes
    },
    "posicao": 14,
    "pareto": true
@@ -1724,9 +2023,15 @@
    "contexto": 1048576,
    "precoEntrada": 4,
    "precoSaida": 20,
+<<<<<<< Updated upstream
    "velocidade": 94,
    "ttft": 39.98,
    "tempoFim": 66.56,
+=======
+   "velocidade": 83,
+   "ttft": 29.21,
+   "tempoFim": 64.58,
+>>>>>>> Stashed changes
    "precoCache": 0.2,
    "custoTarefa": 6.95,
    "custoIndice": 5414.45,
@@ -1757,16 +2062,24 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 65.9,
     "aa_inteligencia": 81.5,
     "arena_texto": 88.2,
     "arena_webdev": 60.3,
+=======
+    "lb_geral": 66.7,
+    "aa_inteligencia": 81.5,
+    "arena_texto": 88.2,
+    "arena_webdev": 58.9,
+>>>>>>> Stashed changes
     "aa_financas": 80.4,
     "aa_estrategia": 82.1,
     "aa_juridico": 81.5,
     "aa_saude": 78.5,
     "aa_engenharia": 81,
     "aa_economia": 83.2,
+<<<<<<< Updated upstream
     "lb_agentico": 61.4,
     "lb_raciocinio": 71.6,
     "lb_codigo": 47.7,
@@ -1776,6 +2089,17 @@
     "lb_design": 28.4
    },
    "nota": 72.9,
+=======
+    "lb_agentico": 61.9,
+    "lb_raciocinio": 70.2,
+    "lb_codigo": 50,
+    "lb_navegador": 45.2,
+    "lb_dados": 78.6,
+    "lb_pesquisa": 95.2,
+    "lb_design": 29.8
+   },
+   "nota": 73,
+>>>>>>> Stashed changes
    "cobertura": 0.95,
    "categorias": {
     "agentico": 55.7,
@@ -1806,8 +2130,13 @@
     "estrategia": 18,
     "juridico": 17,
     "saude": 15,
+<<<<<<< Updated upstream
     "engenharia": 19,
     "economia": 16
+=======
+    "engenharia": 18,
+    "economia": 17
+>>>>>>> Stashed changes
    },
    "posicao": 15,
    "pareto": false
@@ -1823,6 +2152,7 @@
    "hf": null,
    "lancamento": "2026-12-03",
    "contexto": 1000000,
+<<<<<<< Updated upstream
    "precoEntrada": 0.8,
    "precoSaida": 3.1,
    "velocidade": 145,
@@ -1831,6 +2161,16 @@
    "precoCache": 0.05,
    "custoTarefa": 1.74,
    "custoIndice": 1271.94,
+=======
+   "precoEntrada": 1.425,
+   "precoSaida": 4.275,
+   "velocidade": 94,
+   "ttft": 3.59,
+   "tempoFim": 30.93,
+   "precoCache": 0.075,
+   "custoTarefa": 3.27,
+   "custoIndice": 2394.31,
+>>>>>>> Stashed changes
    "metricas": {
     "lb_geral": 72.96,
     "lb_agentico": 50.9,
@@ -1855,6 +2195,7 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 68.2,
     "aa_inteligencia": 84.2,
     "aa_financas": 84.2,
@@ -1905,6 +2246,59 @@
    },
    "posicao": 16,
    "pareto": true
+=======
+    "lb_geral": 69,
+    "aa_inteligencia": 79.3,
+    "arena_webdev": 85.7,
+    "aa_financas": 86.4,
+    "aa_estrategia": 86.4,
+    "aa_juridico": 84.8,
+    "aa_saude": 76.9,
+    "aa_engenharia": 81,
+    "aa_economia": 85.9,
+    "lb_agentico": 64.3,
+    "lb_raciocinio": 91.7,
+    "lb_codigo": 35.7,
+    "lb_navegador": 73.8,
+    "lb_dados": 90.5,
+    "lb_pesquisa": 57.1,
+    "lb_design": 69
+   },
+   "nota": 72.6,
+   "cobertura": 0.74,
+   "categorias": {
+    "agentico": 57.1,
+    "codigo": 57.1,
+    "raciocinio": 70.8,
+    "dados": 70.3,
+    "pesquisa": 53.5,
+    "design": 68.2,
+    "navegador": 61.9,
+    "financas": 68.2,
+    "estrategia": 68.2,
+    "juridico": 67.4,
+    "saude": 63.5,
+    "engenharia": 65.5,
+    "economia": 68
+   },
+   "posCategorias": {
+    "agentico": 16,
+    "codigo": 22,
+    "raciocinio": 5,
+    "dados": 5,
+    "pesquisa": 19,
+    "design": 11,
+    "navegador": 12,
+    "financas": 14,
+    "estrategia": 14,
+    "juridico": 15,
+    "saude": 16,
+    "engenharia": 19,
+    "economia": 14
+   },
+   "posicao": 16,
+   "pareto": false
+>>>>>>> Stashed changes
   },
   {
    "chave": "gpt-6.2-sol",
@@ -1919,9 +2313,15 @@
    "contexto": 1050000,
    "precoEntrada": 2,
    "precoSaida": 10,
+<<<<<<< Updated upstream
    "velocidade": 79,
    "ttft": 208.23,
    "tempoFim": 214.53,
+=======
+   "velocidade": 61,
+   "ttft": 119.12,
+   "tempoFim": 210.87,
+>>>>>>> Stashed changes
    "precoCache": 0.1,
    "custoTarefa": 1.01,
    "custoIndice": 1108.28,
@@ -1952,16 +2352,24 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 81.8,
     "aa_inteligencia": 94,
     "arena_texto": 25.5,
     "arena_webdev": 87.9,
+=======
+    "lb_geral": 81,
+    "aa_inteligencia": 94,
+    "arena_texto": 25.5,
+    "arena_webdev": 87.5,
+>>>>>>> Stashed changes
     "aa_financas": 92.9,
     "aa_estrategia": 94.6,
     "aa_juridico": 91.8,
     "aa_saude": 88.5,
     "aa_engenharia": 93.5,
     "aa_economia": 94,
+<<<<<<< Updated upstream
     "lb_agentico": 81.8,
     "lb_raciocinio": 71.6,
     "lb_codigo": 75,
@@ -1969,6 +2377,15 @@
     "lb_dados": 75,
     "lb_pesquisa": 86.4,
     "lb_design": 83
+=======
+    "lb_agentico": 81,
+    "lb_raciocinio": 70.2,
+    "lb_codigo": 73.8,
+    "lb_navegador": 81,
+    "lb_dados": 73.8,
+    "lb_pesquisa": 85.7,
+    "lb_design": 82.1
+>>>>>>> Stashed changes
    },
    "nota": 71.6,
    "cobertura": 0.95,
@@ -2020,9 +2437,15 @@
    "contexto": null,
    "precoEntrada": 1,
    "precoSaida": 3,
+<<<<<<< Updated upstream
    "velocidade": 434,
    "ttft": 22.25,
    "tempoFim": 23.4,
+=======
+   "velocidade": 336,
+   "ttft": 15.99,
+   "tempoFim": 21.66,
+>>>>>>> Stashed changes
    "precoCache": 0.03,
    "custoTarefa": 1.67,
    "custoIndice": 1417,
@@ -2081,10 +2504,17 @@
    "lancamento": "2026-10-23",
    "contexto": 1048576,
    "precoEntrada": 0.253,
+<<<<<<< Updated upstream
    "precoSaida": 8.1,
    "velocidade": 32,
    "ttft": 2.5,
    "tempoFim": 79.62,
+=======
+   "precoSaida": 8.8,
+   "velocidade": 33,
+   "ttft": 4.8,
+   "tempoFim": 78.54,
+>>>>>>> Stashed changes
    "precoCache": 0.2,
    "custoTarefa": 3.68,
    "custoIndice": 3152.8,
@@ -2115,10 +2545,17 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 59.1,
     "aa_inteligencia": 84.2,
     "arena_texto": 64.7,
     "arena_webdev": 71.6,
+=======
+    "lb_geral": 59.5,
+    "aa_inteligencia": 84.2,
+    "arena_texto": 64.7,
+    "arena_webdev": 69.6,
+>>>>>>> Stashed changes
     "aa_financas": 84.2,
     "aa_estrategia": 90.8,
     "aa_juridico": 83.7,
@@ -2183,9 +2620,15 @@
    "contexto": 1050000,
    "precoEntrada": 1,
    "precoSaida": 5,
+<<<<<<< Updated upstream
    "velocidade": 89,
    "ttft": 360.61,
    "tempoFim": 366.22,
+=======
+   "velocidade": 60,
+   "ttft": 208.47,
+   "tempoFim": 347.78,
+>>>>>>> Stashed changes
    "precoCache": 0.05,
    "custoTarefa": 0.96,
    "custoIndice": 972.34,
@@ -2199,7 +2642,11 @@
     "lb_pesquisa": 79.1,
     "lb_design": 79.7,
     "arena_texto": 1426,
+<<<<<<< Updated upstream
     "arena_webdev": 1691,
+=======
+    "arena_webdev": 1690,
+>>>>>>> Stashed changes
     "arena_visao": 1249,
     "aa_inteligencia": 51,
     "aa_financas": 49,
@@ -2217,10 +2664,17 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 79.5,
     "aa_inteligencia": 88.6,
     "arena_texto": 34.3,
     "arena_webdev": 75,
+=======
+    "lb_geral": 78.6,
+    "aa_inteligencia": 88.6,
+    "arena_texto": 34.3,
+    "arena_webdev": 74.1,
+>>>>>>> Stashed changes
     "arena_visao": 33.3,
     "aa_financas": 76.6,
     "aa_estrategia": 72.3,
@@ -2228,6 +2682,7 @@
     "aa_saude": 66.9,
     "aa_engenharia": 86.4,
     "aa_economia": 79.3,
+<<<<<<< Updated upstream
     "lb_agentico": 72.7,
     "lb_raciocinio": 54.5,
     "lb_codigo": 90.9,
@@ -2340,10 +2795,20 @@
     "lb_dados": 68.2,
     "lb_pesquisa": 50,
     "lb_design": 52.3
+=======
+    "lb_agentico": 71.4,
+    "lb_raciocinio": 52.4,
+    "lb_codigo": 90.5,
+    "lb_navegador": 95.2,
+    "lb_dados": 81,
+    "lb_pesquisa": 33.3,
+    "lb_design": 76.2
+>>>>>>> Stashed changes
    },
-   "nota": 67.6,
+   "nota": 67.7,
    "cobertura": 1,
    "categorias": {
+<<<<<<< Updated upstream
     "agentico": 58.5,
     "codigo": 64.3,
     "raciocinio": 58,
@@ -2376,6 +2841,145 @@
     "saude": 24,
     "engenharia": 23,
     "economia": 22
+=======
+    "agentico": 60.7,
+    "codigo": 71.5,
+    "raciocinio": 51.2,
+    "dados": 65.5,
+    "pesquisa": 41.6,
+    "design": 66.8,
+    "navegador": 72.6,
+    "conversa": 42.1,
+    "visao": 41.6,
+    "financas": 63.3,
+    "estrategia": 61.1,
+    "juridico": 64.2,
+    "saude": 58.5,
+    "engenharia": 68.2,
+    "economia": 64.7
+   },
+   "posCategorias": {
+    "agentico": 13,
+    "codigo": 7,
+    "raciocinio": 21,
+    "dados": 9,
+    "pesquisa": 29,
+    "design": 12,
+    "navegador": 3,
+    "conversa": 34,
+    "visao": 23,
+    "financas": 22,
+    "estrategia": 26,
+    "juridico": 21,
+    "saude": 22,
+    "engenharia": 14,
+    "economia": 19
+>>>>>>> Stashed changes
+   },
+   "posicao": 21,
+   "pareto": false
+  },
+  {
+   "chave": "muse-spark-1.3",
+   "slug": "muse-spark-1.3",
+   "familia": "muse-spark",
+   "versao": 1.3,
+   "nome": "Muse Spark 1.3",
+   "empresa": "Meta",
+   "aberto": false,
+   "hf": null,
+   "lancamento": "2026-09-02",
+   "contexto": 1048576,
+   "precoEntrada": 1.25,
+   "precoSaida": 4.25,
+   "velocidade": 109,
+   "ttft": 31.07,
+   "tempoFim": 55.71,
+   "precoCache": 0.15,
+   "custoTarefa": 2.39,
+   "custoIndice": 1905.84,
+   "metricas": {
+    "lb_geral": 68.59,
+    "lb_agentico": 47.9,
+    "lb_raciocinio": 89.7,
+    "lb_codigo": 84.4,
+    "lb_navegador": 30.9,
+    "lb_dados": 79.6,
+    "lb_pesquisa": 82.5,
+    "lb_design": 74.8,
+    "arena_texto": 1493,
+    "arena_webdev": 1651,
+    "arena_visao": 1305,
+    "aa_inteligencia": 37,
+    "aa_financas": 49,
+    "aa_estrategia": 50,
+    "aa_juridico": 45,
+    "aa_saude": 44,
+    "aa_engenharia": 44,
+    "aa_economia": 47
+   },
+   "origens": {
+    "livebench": "muse-spark-1.3",
+    "lmarena": "Muse Spark 1.3 (Max)",
+    "artificialanalysis": "muse-spark-1-3",
+    "openrouter": "meta/muse-spark-1.3"
+   },
+   "parcial": false,
+   "percentis": {
+    "lb_geral": 57.1,
+    "aa_inteligencia": 74.5,
+    "arena_texto": 81.4,
+    "arena_webdev": 60.7,
+    "arena_visao": 81.8,
+    "aa_financas": 76.6,
+    "aa_estrategia": 72.3,
+    "aa_juridico": 76.1,
+    "aa_saude": 63.8,
+    "aa_engenharia": 76.1,
+    "aa_economia": 76.6,
+    "lb_agentico": 67.9,
+    "lb_raciocinio": 64.3,
+    "lb_codigo": 79.8,
+    "lb_navegador": 26.2,
+    "lb_dados": 66.7,
+    "lb_pesquisa": 50,
+    "lb_design": 52.4
+   },
+   "nota": 67.5,
+   "cobertura": 1,
+   "categorias": {
+    "agentico": 59,
+    "codigo": 63.5,
+    "raciocinio": 57.1,
+    "dados": 58.4,
+    "pesquisa": 50,
+    "design": 54.4,
+    "navegador": 38.1,
+    "conversa": 65.7,
+    "visao": 65.9,
+    "financas": 63.3,
+    "estrategia": 61.1,
+    "juridico": 63,
+    "saude": 56.9,
+    "engenharia": 63,
+    "economia": 63.3
+   },
+   "posCategorias": {
+    "agentico": 14,
+    "codigo": 15,
+    "raciocinio": 16,
+    "dados": 15,
+    "pesquisa": 22,
+    "design": 23,
+    "navegador": 32,
+    "conversa": 10,
+    "visao": 7,
+    "financas": 23,
+    "estrategia": 27,
+    "juridico": 23,
+    "saude": 24,
+    "engenharia": 23,
+    "economia": 22
    },
    "posicao": 21,
    "pareto": false
@@ -2393,9 +2997,15 @@
    "contexto": null,
    "precoEntrada": 0.83,
    "precoSaida": 2.5,
+<<<<<<< Updated upstream
    "velocidade": 99,
    "ttft": 2.37,
    "tempoFim": 27.53,
+=======
+   "velocidade": 98,
+   "ttft": 2.7,
+   "tempoFim": 27.69,
+>>>>>>> Stashed changes
    "precoCache": 0.042,
    "custoTarefa": 1.03,
    "custoIndice": 1021.46,
@@ -2455,9 +3065,15 @@
    "contexto": 1048576,
    "precoEntrada": 1.4,
    "precoSaida": 4.4,
+<<<<<<< Updated upstream
    "velocidade": 117,
    "ttft": 1.54,
    "tempoFim": 22.88,
+=======
+   "velocidade": 97,
+   "ttft": 2.46,
+   "tempoFim": 23.29,
+>>>>>>> Stashed changes
    "precoCache": 0.26,
    "custoTarefa": 5.08,
    "custoIndice": 3497.15,
@@ -2470,7 +3086,11 @@
     "lb_dados": 72.2,
     "lb_pesquisa": 86,
     "lb_design": 74.2,
+<<<<<<< Updated upstream
     "arena_webdev": 1691,
+=======
+    "arena_webdev": 1690,
+>>>>>>> Stashed changes
     "aa_inteligencia": 42,
     "aa_financas": 51,
     "aa_estrategia": 52,
@@ -2486,14 +3106,21 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 54.5,
     "aa_inteligencia": 78.3,
     "arena_webdev": 75,
+=======
+    "lb_geral": 54.8,
+    "aa_inteligencia": 78.3,
+    "arena_webdev": 74.1,
+>>>>>>> Stashed changes
     "aa_financas": 80.4,
     "aa_estrategia": 76.1,
     "aa_juridico": 74.5,
     "aa_engenharia": 77.7,
     "aa_economia": 76.6,
+<<<<<<< Updated upstream
     "lb_agentico": 54.5,
     "lb_raciocinio": 39.8,
     "lb_codigo": 45.5,
@@ -2501,10 +3128,20 @@
     "lb_dados": 25,
     "lb_pesquisa": 61.4,
     "lb_design": 47.7
+=======
+    "lb_agentico": 54.8,
+    "lb_raciocinio": 39.3,
+    "lb_codigo": 47.6,
+    "lb_navegador": 47.6,
+    "lb_dados": 26.2,
+    "lb_pesquisa": 61.9,
+    "lb_design": 47.6
+>>>>>>> Stashed changes
    },
    "nota": 65.4,
    "cobertura": 0.74,
    "categorias": {
+<<<<<<< Updated upstream
     "agentico": 52.3,
     "codigo": 56.8,
     "raciocinio": 44.9,
@@ -2512,6 +3149,15 @@
     "pesquisa": 55.7,
     "design": 57.6,
     "navegador": 48.9,
+=======
+    "agentico": 52.4,
+    "codigo": 57.2,
+    "raciocinio": 44.6,
+    "dados": 38.1,
+    "pesquisa": 56,
+    "design": 57.2,
+    "navegador": 48.8,
+>>>>>>> Stashed changes
     "financas": 65.2,
     "estrategia": 63,
     "juridico": 62.3,
@@ -2519,6 +3165,7 @@
     "economia": 63.3
    },
    "posCategorias": {
+<<<<<<< Updated upstream
     "agentico": 21,
     "codigo": 23,
     "raciocinio": 27,
@@ -2526,6 +3173,15 @@
     "pesquisa": 18,
     "design": 20,
     "navegador": 24,
+=======
+    "agentico": 20,
+    "codigo": 21,
+    "raciocinio": 26,
+    "dados": 32,
+    "pesquisa": 17,
+    "design": 19,
+    "navegador": 23,
+>>>>>>> Stashed changes
     "financas": 19,
     "estrategia": 23,
     "juridico": 24,
@@ -2548,9 +3204,15 @@
    "contexto": 1048576,
    "precoEntrada": 0.02,
    "precoSaida": 0.2,
+<<<<<<< Updated upstream
    "velocidade": 214,
    "ttft": 0.76,
    "tempoFim": 12.46,
+=======
+   "velocidade": 202,
+   "ttft": 0.88,
+   "tempoFim": 11.97,
+>>>>>>> Stashed changes
    "precoCache": 0.006,
    "custoTarefa": 0.6,
    "custoIndice": 520.63,
@@ -2582,7 +3244,11 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 63.6,
+=======
+    "lb_geral": 64.3,
+>>>>>>> Stashed changes
     "aa_inteligencia": 66.3,
     "arena_texto": 66.7,
     "arena_webdev": 64.7,
@@ -2593,15 +3259,25 @@
     "aa_saude": 57.7,
     "aa_engenharia": 63.6,
     "aa_economia": 63.6,
+<<<<<<< Updated upstream
     "lb_agentico": 52.3,
     "lb_raciocinio": 59.1,
     "lb_codigo": 70.5,
+=======
+    "lb_agentico": 52.4,
+    "lb_raciocinio": 57.1,
+    "lb_codigo": 69,
+>>>>>>> Stashed changes
     "lb_navegador": 50,
     "lb_dados": 65.9,
     "lb_pesquisa": 31.8,
     "lb_design": 79.5
    },
+<<<<<<< Updated upstream
    "nota": 63.9,
+=======
+   "nota": 64,
+>>>>>>> Stashed changes
    "cobertura": 1,
    "categorias": {
     "agentico": 51.1,
@@ -2715,9 +3391,15 @@
    "contexto": 1048576,
    "precoEntrada": 0.0697,
    "precoSaida": 1.4,
+<<<<<<< Updated upstream
    "velocidade": 93,
    "ttft": 1.18,
    "tempoFim": 27.98,
+=======
+   "velocidade": 83,
+   "ttft": 1.51,
+   "tempoFim": 28.4,
+>>>>>>> Stashed changes
    "precoCache": 0.26,
    "custoTarefa": 5.01,
    "custoIndice": 3495.62,
@@ -2741,7 +3423,11 @@
    "percentis": {
     "aa_inteligencia": 66.3,
     "arena_texto": 73.5,
+<<<<<<< Updated upstream
     "arena_webdev": 50,
+=======
+    "arena_webdev": 48.2,
+>>>>>>> Stashed changes
     "aa_financas": 62.5,
     "aa_estrategia": 62.5,
     "aa_juridico": 60.9,
@@ -2749,7 +3435,11 @@
     "aa_engenharia": 66.3,
     "aa_economia": 60.9
    },
+<<<<<<< Updated upstream
    "nota": 63.7,
+=======
+   "nota": 63.4,
+>>>>>>> Stashed changes
    "cobertura": 0.63,
    "categorias": {
     "codigo": 50,
@@ -2789,9 +3479,15 @@
    "contexto": 1048576,
    "precoEntrada": 0.1,
    "precoSaida": 0.5,
+<<<<<<< Updated upstream
    "velocidade": 458,
    "ttft": 11.16,
    "tempoFim": 16.61,
+=======
+   "velocidade": 336,
+   "ttft": 7.72,
+   "tempoFim": 15.1,
+>>>>>>> Stashed changes
    "precoCache": 0.004,
    "custoTarefa": 0.14,
    "custoIndice": 117.12,
@@ -2813,7 +3509,11 @@
    "parcial": false,
    "percentis": {
     "aa_inteligencia": 72.8,
+<<<<<<< Updated upstream
     "arena_webdev": 37.9,
+=======
+    "arena_webdev": 38.4,
+>>>>>>> Stashed changes
     "aa_financas": 70.7,
     "aa_estrategia": 68.5,
     "aa_juridico": 64.7,
@@ -2821,11 +3521,19 @@
     "aa_engenharia": 72.3,
     "aa_economia": 68.5
    },
+<<<<<<< Updated upstream
    "nota": 61.3,
    "cobertura": 0.42,
    "categorias": {
     "codigo": 44,
     "design": 44,
+=======
+   "nota": 61.4,
+   "cobertura": 0.42,
+   "categorias": {
+    "codigo": 44.2,
+    "design": 44.2,
+>>>>>>> Stashed changes
     "financas": 60.4,
     "estrategia": 59.3,
     "juridico": 57.4,
@@ -2834,8 +3542,13 @@
     "economia": 59.3
    },
    "posCategorias": {
+<<<<<<< Updated upstream
     "codigo": 38,
     "design": 37,
+=======
+    "codigo": 35,
+    "design": 35,
+>>>>>>> Stashed changes
     "financas": 28,
     "estrategia": 31,
     "juridico": 34,
@@ -2859,9 +3572,15 @@
    "contexto": 1000000,
    "precoEntrada": 2,
    "precoSaida": 6,
+<<<<<<< Updated upstream
    "velocidade": 40,
    "ttft": 3.07,
    "tempoFim": 65.13,
+=======
+   "velocidade": 59,
+   "ttft": 3.92,
+   "tempoFim": 64.79,
+>>>>>>> Stashed changes
    "precoCache": 0.25,
    "custoTarefa": 10.03,
    "custoIndice": 6357.86,
@@ -2893,7 +3612,11 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 31.8,
+=======
+    "lb_geral": 33.3,
+>>>>>>> Stashed changes
     "aa_inteligencia": 69.6,
     "arena_texto": 78.4,
     "arena_webdev": 67.2,
@@ -2904,6 +3627,7 @@
     "aa_saude": 57.7,
     "aa_engenharia": 68.5,
     "aa_economia": 72.8,
+<<<<<<< Updated upstream
     "lb_agentico": 40.9,
     "lb_raciocinio": 50,
     "lb_codigo": 20.5,
@@ -2913,6 +3637,17 @@
     "lb_design": 63.6
    },
    "nota": 59.1,
+=======
+    "lb_agentico": 40.5,
+    "lb_raciocinio": 47.6,
+    "lb_codigo": 21.4,
+    "lb_navegador": 39.3,
+    "lb_dados": 52.4,
+    "lb_pesquisa": 21.4,
+    "lb_design": 64.3
+   },
+   "nota": 59.4,
+>>>>>>> Stashed changes
    "cobertura": 1,
    "categorias": {
     "agentico": 45.5,
@@ -2949,6 +3684,71 @@
     "economia": 25
    },
    "posicao": 28,
+<<<<<<< Updated upstream
+=======
+   "pareto": false
+  },
+  {
+   "chave": "ernie-5.5-flash",
+   "slug": "ernie-5.5-flash",
+   "familia": "ernie-flash",
+   "versao": 5.5,
+   "nome": "ERNIE 5.5 Flash Preview",
+   "empresa": "Baidu",
+   "aberto": null,
+   "hf": null,
+   "lancamento": "2026-11-23",
+   "contexto": null,
+   "precoEntrada": 0.28,
+   "precoSaida": 1.13,
+   "velocidade": 165,
+   "ttft": 6.7,
+   "tempoFim": 13.86,
+   "precoCache": 0.028,
+   "custoTarefa": 1.14,
+   "custoIndice": 773.11,
+   "metricas": {
+    "aa_inteligencia": 31,
+    "aa_financas": 43,
+    "aa_estrategia": 49,
+    "aa_juridico": 38,
+    "aa_saude": 39,
+    "aa_engenharia": 36,
+    "aa_economia": 37
+   },
+   "origens": {
+    "artificialanalysis": "ernie-5-5-flash"
+   },
+   "parcial": false,
+   "percentis": {
+    "aa_inteligencia": 62.5,
+    "aa_financas": 65.8,
+    "aa_estrategia": 68.5,
+    "aa_juridico": 64.7,
+    "aa_saude": 51.5,
+    "aa_engenharia": 60.3,
+    "aa_economia": 60.9
+   },
+   "nota": 59.4,
+   "cobertura": 0.32,
+   "categorias": {
+    "financas": 57.9,
+    "estrategia": 59.3,
+    "juridico": 57.4,
+    "saude": 50.8,
+    "engenharia": 55.1,
+    "economia": 55.5
+   },
+   "posCategorias": {
+    "financas": 32,
+    "estrategia": 32,
+    "juridico": 35,
+    "saude": 33,
+    "engenharia": 37,
+    "economia": 37
+   },
+   "posicao": 29,
+>>>>>>> Stashed changes
    "pareto": false
   },
   {
@@ -2964,9 +3764,15 @@
    "contexto": 1048576,
    "precoEntrada": 0.435,
    "precoSaida": 0.87,
+<<<<<<< Updated upstream
    "velocidade": 62,
    "ttft": 2.38,
    "tempoFim": 42.88,
+=======
+   "velocidade": 55,
+   "ttft": 4.09,
+   "tempoFim": 51.02,
+>>>>>>> Stashed changes
    "precoCache": 0.0036,
    "custoTarefa": 0.26,
    "custoIndice": 220.73,
@@ -2998,7 +3804,11 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 47.7,
+=======
+    "lb_geral": 47.6,
+>>>>>>> Stashed changes
     "aa_inteligencia": 59.2,
     "arena_texto": 81.4,
     "arena_webdev": 51.7,
@@ -3009,6 +3819,7 @@
     "aa_saude": 36.2,
     "aa_engenharia": 56,
     "aa_economia": 56,
+<<<<<<< Updated upstream
     "lb_agentico": 47.7,
     "lb_raciocinio": 20.5,
     "lb_codigo": 22.7,
@@ -3018,6 +3829,17 @@
     "lb_design": 50
    },
    "nota": 58.2,
+=======
+    "lb_agentico": 47.6,
+    "lb_raciocinio": 19,
+    "lb_codigo": 23.8,
+    "lb_navegador": 66.7,
+    "lb_dados": 28.6,
+    "lb_pesquisa": 59.5,
+    "lb_design": 50
+   },
+   "nota": 58,
+>>>>>>> Stashed changes
    "cobertura": 1,
    "categorias": {
     "agentico": 48.9,
@@ -3053,7 +3875,11 @@
     "engenharia": 40,
     "economia": 39
    },
+<<<<<<< Updated upstream
    "posicao": 29,
+=======
+   "posicao": 30,
+>>>>>>> Stashed changes
    "pareto": false
   },
   {
@@ -3109,6 +3935,7 @@
     "economia": 53
    },
    "posCategorias": {
+<<<<<<< Updated upstream
     "financas": 32,
     "estrategia": 33,
     "juridico": 37,
@@ -3185,6 +4012,15 @@
     "engenharia": 38,
     "economia": 37
    },
+=======
+    "financas": 33,
+    "estrategia": 33,
+    "juridico": 37,
+    "saude": 35,
+    "engenharia": 38,
+    "economia": 40
+   },
+>>>>>>> Stashed changes
    "posicao": 31,
    "pareto": false
   },
@@ -3201,9 +4037,15 @@
    "contexto": 1050000,
    "precoEntrada": 2,
    "precoSaida": 12,
+<<<<<<< Updated upstream
    "velocidade": 129,
    "ttft": 154.31,
    "tempoFim": 158.2,
+=======
+   "velocidade": 98,
+   "ttft": 70.63,
+   "tempoFim": 155.4,
+>>>>>>> Stashed changes
    "precoCache": 0.2,
    "custoTarefa": 3.73,
    "custoIndice": 3250.14,
@@ -3246,6 +4088,7 @@
     "aa_saude": 41.5,
     "aa_engenharia": 63.6,
     "aa_economia": 56,
+<<<<<<< Updated upstream
     "lb_agentico": 38.6,
     "lb_raciocinio": 71.6,
     "lb_codigo": 77.3,
@@ -3255,6 +4098,17 @@
     "lb_design": 28.4
    },
    "nota": 54,
+=======
+    "lb_agentico": 38.1,
+    "lb_raciocinio": 70.2,
+    "lb_codigo": 76.2,
+    "lb_navegador": 56,
+    "lb_dados": 61.9,
+    "lb_pesquisa": 38.1,
+    "lb_design": 29.8
+   },
+   "nota": 54.1,
+>>>>>>> Stashed changes
    "cobertura": 1,
    "categorias": {
     "agentico": 44.3,
@@ -3291,6 +4145,7 @@
     "economia": 41
    },
    "posicao": 32,
+<<<<<<< Updated upstream
    "pareto": false
   },
   {
@@ -3369,6 +4224,8 @@
     "economia": 52
    },
    "posicao": 33,
+=======
+>>>>>>> Stashed changes
    "pareto": false
   },
   {
@@ -3426,6 +4283,7 @@
     "engenharia": 41,
     "economia": 42
    },
+<<<<<<< Updated upstream
    "posicao": 34,
    "pareto": false
   },
@@ -3495,6 +4353,155 @@
     "engenharia": 44,
     "economia": 43
    },
+=======
+   "posicao": 33,
+   "pareto": false
+  },
+  {
+   "chave": "mimo-v2.6-flash",
+   "slug": "mimo-v2.6-flash",
+   "familia": "mimo-flash",
+   "versao": 2.6,
+   "nome": "MiMo-V2.6-Flash",
+   "empresa": "Xiaomi",
+   "aberto": true,
+   "hf": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+   "lancamento": "2026-09-21",
+   "contexto": 1048576,
+   "precoEntrada": 0.14,
+   "precoSaida": 0.28,
+   "velocidade": 35,
+   "ttft": 4.22,
+   "tempoFim": 66.77,
+   "precoCache": 0.0028,
+   "custoTarefa": 0.13,
+   "custoIndice": 106.14,
+   "metricas": {
+    "arena_texto": 1450,
+    "arena_webdev": 1638,
+    "arena_visao": 1258,
+    "aa_inteligencia": 27,
+    "aa_financas": 37,
+    "aa_estrategia": 46,
+    "aa_juridico": 34,
+    "aa_saude": 35,
+    "aa_engenharia": 31,
+    "aa_economia": 32
+   },
+   "origens": {
+    "lmarena": "MiMo-V2.6-Flash",
+    "artificialanalysis": "mimo-v2-6-flash",
+    "openrouter": "xiaomi/mimo-v2.6-flash"
+   },
+   "parcial": false,
+   "percentis": {
+    "aa_inteligencia": 52.2,
+    "arena_texto": 60.8,
+    "arena_webdev": 53.6,
+    "arena_visao": 39.4,
+    "aa_financas": 50.5,
+    "aa_estrategia": 59.8,
+    "aa_juridico": 52.2,
+    "aa_saude": 32.3,
+    "aa_engenharia": 48.4,
+    "aa_economia": 44
+   },
+   "nota": 53.5,
+   "cobertura": 0.68,
+   "categorias": {
+    "codigo": 51.8,
+    "design": 51.8,
+    "conversa": 55.4,
+    "visao": 44.7,
+    "financas": 50.3,
+    "estrategia": 54.9,
+    "juridico": 51.1,
+    "saude": 41.1,
+    "engenharia": 49.2,
+    "economia": 47
+   },
+   "posCategorias": {
+    "codigo": 25,
+    "design": 26,
+    "conversa": 21,
+    "visao": 21,
+    "financas": 46,
+    "estrategia": 38,
+    "juridico": 45,
+    "saude": 44,
+    "engenharia": 48,
+    "economia": 52
+   },
+   "posicao": 34,
+   "pareto": false
+  },
+  {
+   "chave": "qwen3.8-flash-next",
+   "slug": "qwen3.8-flash-next",
+   "familia": "qwen-flash-next",
+   "versao": 3.8,
+   "nome": "Qwen3.8-Flash-Next",
+   "empresa": "Alibaba",
+   "aberto": true,
+   "hf": null,
+   "lancamento": "2026-08-26",
+   "contexto": null,
+   "precoEntrada": 0.15,
+   "precoSaida": 0.47,
+   "velocidade": 97,
+   "ttft": 2.86,
+   "tempoFim": 29.98,
+   "precoCache": 0.016,
+   "custoTarefa": 0.57,
+   "custoIndice": 391.7,
+   "metricas": {
+    "arena_webdev": 1625,
+    "aa_inteligencia": 28,
+    "aa_financas": 39,
+    "aa_estrategia": 44,
+    "aa_juridico": 35,
+    "aa_saude": 36,
+    "aa_engenharia": 33,
+    "aa_economia": 36
+   },
+   "origens": {
+    "lmarena": "Qwen3.8-Flash-Next",
+    "artificialanalysis": "qwen3-8-flash-next"
+   },
+   "parcial": false,
+   "percentis": {
+    "aa_inteligencia": 54.9,
+    "arena_webdev": 51.8,
+    "aa_financas": 56,
+    "aa_estrategia": 54.9,
+    "aa_juridico": 56,
+    "aa_saude": 36.2,
+    "aa_engenharia": 52.2,
+    "aa_economia": 56
+   },
+   "nota": 53.3,
+   "cobertura": 0.42,
+   "categorias": {
+    "codigo": 50.9,
+    "design": 50.9,
+    "financas": 53,
+    "estrategia": 52.5,
+    "juridico": 53,
+    "saude": 43.1,
+    "engenharia": 51.1,
+    "economia": 53
+   },
+   "posCategorias": {
+    "codigo": 26,
+    "design": 27,
+    "financas": 41,
+    "estrategia": 42,
+    "juridico": 41,
+    "saude": 43,
+    "engenharia": 44,
+    "economia": 43
+   },
+>>>>>>> Stashed changes
    "posicao": 35,
    "pareto": false
   },
@@ -3511,9 +4518,15 @@
    "contexto": 1048576,
    "precoEntrada": 0.825,
    "precoSaida": 4.125,
+<<<<<<< Updated upstream
    "velocidade": 127,
    "ttft": 26.28,
    "tempoFim": 30.23,
+=======
+   "velocidade": 114,
+   "ttft": 13.82,
+   "tempoFim": 30.56,
+>>>>>>> Stashed changes
    "precoCache": 0.075,
    "custoTarefa": 3.02,
    "custoIndice": 2389.73,
@@ -3545,7 +4558,11 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 22.7,
+=======
+    "lb_geral": 23.8,
+>>>>>>> Stashed changes
     "aa_inteligencia": 62.5,
     "arena_texto": 84.3,
     "arena_webdev": 37.9,
@@ -3556,6 +4573,7 @@
     "aa_saude": 46.9,
     "aa_engenharia": 68.5,
     "aa_economia": 65.8,
+<<<<<<< Updated upstream
     "lb_agentico": 18.2,
     "lb_raciocinio": 61.4,
     "lb_codigo": 43.2,
@@ -3582,12 +4600,143 @@
     "saude": 48.5,
     "engenharia": 59.3,
     "economia": 57.9
+=======
+    "lb_agentico": 19,
+    "lb_raciocinio": 59.5,
+    "lb_codigo": 45.2,
+    "lb_navegador": 33.3,
+    "lb_dados": 4.8,
+    "lb_pesquisa": 35.7,
+    "lb_design": 21.4
+   },
+   "nota": 53.2,
+   "cobertura": 1,
+   "categorias": {
+    "agentico": 34.5,
+    "codigo": 43.6,
+    "raciocinio": 54.8,
+    "dados": 27.4,
+    "pesquisa": 42.9,
+    "design": 35.7,
+    "navegador": 41.6,
+    "conversa": 67.2,
+    "visao": 70.5,
+    "financas": 56.3,
+    "estrategia": 56.3,
+    "juridico": 60.9,
+    "saude": 48.5,
+    "engenharia": 59.3,
+    "economia": 57.9
+   },
+   "posCategorias": {
+    "agentico": 35,
+    "codigo": 36,
+    "raciocinio": 18,
+    "dados": 41,
+    "pesquisa": 28,
+    "design": 42,
+    "navegador": 29,
+    "conversa": 9,
+    "visao": 4,
+    "financas": 36,
+    "estrategia": 37,
+    "juridico": 27,
+    "saude": 36,
+    "engenharia": 30,
+    "economia": 32
+   },
+   "posicao": 36,
+   "pareto": false
+  },
+  {
+   "chave": "claude-haiku-5.5",
+   "slug": "claude-haiku-5.5",
+   "familia": "claude-haiku",
+   "versao": 5.5,
+   "nome": "Claude Haiku 5.5",
+   "empresa": "Anthropic",
+   "aberto": false,
+   "hf": null,
+   "lancamento": "2026-10-07",
+   "contexto": 1000000,
+   "precoEntrada": 0.1,
+   "precoSaida": 0.5,
+   "velocidade": 254,
+   "ttft": 181.16,
+   "tempoFim": 317.18,
+   "precoCache": 0.01,
+   "custoTarefa": 0.41,
+   "custoIndice": 339.47,
+   "metricas": {
+    "lb_geral": 68.94,
+    "lb_agentico": 47.9,
+    "lb_raciocinio": 82.4,
+    "lb_codigo": 77.6,
+    "lb_navegador": 69.5,
+    "lb_dados": 53.1,
+    "lb_pesquisa": 84.3,
+    "lb_design": 79.3,
+    "arena_texto": 1398,
+    "arena_webdev": 1594,
+    "aa_inteligencia": 37,
+    "aa_financas": 44,
+    "aa_estrategia": 39,
+    "aa_juridico": 39,
+    "aa_saude": 37,
+    "aa_engenharia": 43,
+    "aa_economia": 43
+   },
+   "origens": {
+    "livebench": "claude-haiku-5.5",
+    "lmarena": "Claude Haiku 5.5 (High)",
+    "artificialanalysis": "claude-haiku-5-5",
+    "openrouter": "anthropic/claude-haiku-5.5"
+   },
+   "parcial": false,
+   "percentis": {
+    "lb_geral": 61.9,
+    "aa_inteligencia": 74.5,
+    "arena_texto": 12.7,
+    "arena_webdev": 42.9,
+    "aa_financas": 67.9,
+    "aa_estrategia": 42.4,
+    "aa_juridico": 67.4,
+    "aa_saude": 41.5,
+    "aa_engenharia": 74.5,
+    "aa_economia": 72.8,
+    "lb_agentico": 67.9,
+    "lb_raciocinio": 26.2,
+    "lb_codigo": 57.1,
+    "lb_navegador": 52.4,
+    "lb_dados": 0,
+    "lb_pesquisa": 54.8,
+    "lb_design": 71.4
+   },
+   "nota": 52.8,
+   "cobertura": 0.95,
+   "categorias": {
+    "agentico": 59,
+    "codigo": 50,
+    "raciocinio": 38.1,
+    "dados": 25,
+    "pesquisa": 52.4,
+    "design": 54.8,
+    "navegador": 51.2,
+    "conversa": 31.4,
+    "financas": 59,
+    "estrategia": 46.2,
+    "juridico": 58.7,
+    "saude": 45.8,
+    "engenharia": 62.3,
+    "economia": 61.4
+>>>>>>> Stashed changes
    },
    "posCategorias": {
     "agentico": 37,
     "codigo": 39,
     "raciocinio": 18,
     "dados": 43,
+<<<<<<< Updated upstream
     "pesquisa": 29,
     "design": 45,
     "navegador": 31,
@@ -3601,6 +4750,20 @@
     "economia": 32
    },
    "posicao": 36,
+=======
+    "pesquisa": 20,
+    "design": 21,
+    "navegador": 21,
+    "conversa": 45,
+    "financas": 30,
+    "estrategia": 53,
+    "juridico": 31,
+    "saude": 38,
+    "engenharia": 25,
+    "economia": 26
+   },
+   "posicao": 37,
+>>>>>>> Stashed changes
    "pareto": false
   },
   {
@@ -3616,9 +4779,15 @@
    "contexto": 1050000,
    "precoEntrada": 2,
    "precoSaida": 10,
+<<<<<<< Updated upstream
    "velocidade": 154,
    "ttft": 80.24,
    "tempoFim": 83.48,
+=======
+   "velocidade": 121,
+   "ttft": 40.9,
+   "tempoFim": 75.93,
+>>>>>>> Stashed changes
    "precoCache": 0.2,
    "custoTarefa": 2.47,
    "custoIndice": 1930.4,
@@ -3652,7 +4821,11 @@
     "aa_engenharia": 79.3,
     "aa_economia": 79.3
    },
+<<<<<<< Updated upstream
    "nota": 52.9,
+=======
+   "nota": 52.7,
+>>>>>>> Stashed changes
    "cobertura": 0.68,
    "categorias": {
     "codigo": 59.5,
@@ -3678,6 +4851,7 @@
     "engenharia": 20,
     "economia": 20
    },
+<<<<<<< Updated upstream
    "posicao": 37,
    "pareto": false
   },
@@ -3779,6 +4953,8 @@
     "engenharia": 25,
     "economia": 26
    },
+=======
+>>>>>>> Stashed changes
    "posicao": 38,
    "pareto": false
   },
@@ -3795,9 +4971,15 @@
    "contexto": 1048576,
    "precoEntrada": 0.15,
    "precoSaida": 0.5,
+<<<<<<< Updated upstream
    "velocidade": 64,
    "ttft": 1.44,
    "tempoFim": 40.53,
+=======
+   "velocidade": 57,
+   "ttft": 1.99,
+   "tempoFim": 40.41,
+>>>>>>> Stashed changes
    "precoCache": 0.03,
    "custoTarefa": 0.58,
    "custoIndice": 377.94,
@@ -3829,7 +5011,11 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 29.5,
+=======
+    "lb_geral": 31,
+>>>>>>> Stashed changes
     "aa_inteligencia": 54.9,
     "arena_texto": 70.6,
     "arena_webdev": 45.7,
@@ -3840,6 +5026,7 @@
     "aa_saude": 41.5,
     "aa_engenharia": 56,
     "aa_economia": 51.1,
+<<<<<<< Updated upstream
     "lb_agentico": 27.3,
     "lb_raciocinio": 13.6,
     "lb_codigo": 38.6,
@@ -3849,6 +5036,17 @@
     "lb_design": 44.3
    },
    "nota": 50.4,
+=======
+    "lb_agentico": 28.6,
+    "lb_raciocinio": 11.9,
+    "lb_codigo": 40.5,
+    "lb_navegador": 42.9,
+    "lb_dados": 38.1,
+    "lb_pesquisa": 23.8,
+    "lb_design": 44
+   },
+   "nota": 50.8,
+>>>>>>> Stashed changes
    "cobertura": 1,
    "categorias": {
     "agentico": 38.6,
@@ -3899,10 +5097,17 @@
    "lancamento": "2026-07-16",
    "contexto": 1048576,
    "precoEntrada": 0.192,
+<<<<<<< Updated upstream
    "precoSaida": 15.9,
    "velocidade": 47,
    "ttft": 3.05,
    "tempoFim": 56.6,
+=======
+   "precoSaida": 16,
+   "velocidade": 37,
+   "ttft": 4.39,
+   "tempoFim": 57.21,
+>>>>>>> Stashed changes
    "precoCache": 0.3,
    "custoTarefa": 2.37,
    "custoIndice": 1763.52,
@@ -3933,16 +5138,24 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 45.5,
     "aa_inteligencia": 33.7,
     "arena_texto": 73.5,
     "arena_webdev": 64.7,
+=======
+    "lb_geral": 45.2,
+    "aa_inteligencia": 33.7,
+    "arena_texto": 73.5,
+    "arena_webdev": 63.4,
+>>>>>>> Stashed changes
     "aa_financas": 32.1,
     "aa_estrategia": 40.2,
     "aa_juridico": 39.7,
     "aa_saude": 23.8,
     "aa_engenharia": 29.9,
     "aa_economia": 37,
+<<<<<<< Updated upstream
     "lb_agentico": 45.5,
     "lb_raciocinio": 77.3,
     "lb_codigo": 11.4,
@@ -3952,6 +5165,17 @@
     "lb_design": 38.6
    },
    "nota": 49.9,
+=======
+    "lb_agentico": 45.2,
+    "lb_raciocinio": 76.2,
+    "lb_codigo": 11.9,
+    "lb_navegador": 59.5,
+    "lb_dados": 54.8,
+    "lb_pesquisa": 40.5,
+    "lb_design": 38.1
+   },
+   "nota": 49.7,
+>>>>>>> Stashed changes
    "cobertura": 0.95,
    "categorias": {
     "agentico": 47.8,
@@ -3986,6 +5210,71 @@
     "economia": 58
    },
    "posicao": 40,
+<<<<<<< Updated upstream
+=======
+   "pareto": false
+  },
+  {
+   "chave": "qwen4-35b-a3b",
+   "slug": "qwen4-35b-a3b",
+   "familia": "qwen-35b-a3b",
+   "versao": 4,
+   "nome": "Qwen4 35B A3B",
+   "empresa": "Alibaba",
+   "aberto": null,
+   "hf": null,
+   "lancamento": "2026-12-04",
+   "contexto": null,
+   "precoEntrada": 0.06,
+   "precoSaida": 0.36,
+   "velocidade": 220,
+   "ttft": 2.65,
+   "tempoFim": 11.92,
+   "precoCache": 0.003,
+   "custoTarefa": 0.55,
+   "custoIndice": 356.09,
+   "metricas": {
+    "aa_inteligencia": 25,
+    "aa_financas": 40,
+    "aa_estrategia": 44,
+    "aa_juridico": 35,
+    "aa_saude": 34,
+    "aa_engenharia": 32,
+    "aa_economia": 35
+   },
+   "origens": {
+    "artificialanalysis": "qwen4-35b-a3b"
+   },
+   "parcial": false,
+   "percentis": {
+    "aa_inteligencia": 49.5,
+    "aa_financas": 59.8,
+    "aa_estrategia": 54.9,
+    "aa_juridico": 56,
+    "aa_saude": 29.2,
+    "aa_engenharia": 50,
+    "aa_economia": 51.1
+   },
+   "nota": 49.6,
+   "cobertura": 0.32,
+   "categorias": {
+    "financas": 54.9,
+    "estrategia": 52.5,
+    "juridico": 53,
+    "saude": 39.6,
+    "engenharia": 50,
+    "economia": 50.5
+   },
+   "posCategorias": {
+    "financas": 38,
+    "estrategia": 43,
+    "juridico": 43,
+    "saude": 47,
+    "engenharia": 47,
+    "economia": 46
+   },
+   "posicao": 41,
+>>>>>>> Stashed changes
    "pareto": false
   },
   {
@@ -4001,9 +5290,15 @@
    "contexto": 500000,
    "precoEntrada": 2,
    "precoSaida": 6,
+<<<<<<< Updated upstream
    "velocidade": 104,
    "ttft": 31.1,
    "tempoFim": 35.91,
+=======
+   "velocidade": 88,
+   "ttft": 34.58,
+   "tempoFim": 36.47,
+>>>>>>> Stashed changes
    "precoCache": 0.5,
    "custoTarefa": 6.18,
    "custoIndice": 4721.61,
@@ -4035,7 +5330,11 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 52.3,
+=======
+    "lb_geral": 52.4,
+>>>>>>> Stashed changes
     "aa_inteligencia": 71.2,
     "arena_texto": 15.7,
     "arena_webdev": 58.6,
@@ -4046,6 +5345,7 @@
     "aa_saude": 70,
     "aa_engenharia": 72.3,
     "aa_economia": 75,
+<<<<<<< Updated upstream
     "lb_agentico": 59.1,
     "lb_raciocinio": 29.5,
     "lb_codigo": 40.9,
@@ -4055,6 +5355,17 @@
     "lb_design": 54.5
    },
    "nota": 49.2,
+=======
+    "lb_agentico": 59.5,
+    "lb_raciocinio": 28.6,
+    "lb_codigo": 42.9,
+    "lb_navegador": 35.7,
+    "lb_dados": 47.6,
+    "lb_pesquisa": 81,
+    "lb_design": 54.8
+   },
+   "nota": 49,
+>>>>>>> Stashed changes
    "cobertura": 1,
    "categorias": {
     "agentico": 54.5,
@@ -4090,7 +5401,11 @@
     "engenharia": 27,
     "economia": 24
    },
+<<<<<<< Updated upstream
    "posicao": 41,
+=======
+   "posicao": 42,
+>>>>>>> Stashed changes
    "pareto": false
   },
   {
@@ -4106,9 +5421,15 @@
    "contexto": 1048576,
    "precoEntrada": 0.075,
    "precoSaida": 0.3,
+<<<<<<< Updated upstream
    "velocidade": 157,
    "ttft": 0.87,
    "tempoFim": 16.83,
+=======
+   "velocidade": 142,
+   "ttft": 1.48,
+   "tempoFim": 18.54,
+>>>>>>> Stashed changes
    "precoCache": 0.015,
    "custoTarefa": 0.49,
    "custoIndice": 358.99,
@@ -4138,15 +5459,22 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 43.2,
     "aa_inteligencia": 57.6,
     "arena_webdev": 37.9,
+=======
+    "lb_geral": 42.9,
+    "aa_inteligencia": 57.6,
+    "arena_webdev": 38.4,
+>>>>>>> Stashed changes
     "aa_financas": 56,
     "aa_estrategia": 73.9,
     "aa_juridico": 50,
     "aa_saude": 41.5,
     "aa_engenharia": 56,
     "aa_economia": 60.9,
+<<<<<<< Updated upstream
     "lb_agentico": 36.4,
     "lb_raciocinio": 31.8,
     "lb_codigo": 29.5,
@@ -4165,6 +5493,26 @@
     "pesquisa": 38.6,
     "design": 40.7,
     "navegador": 61.4,
+=======
+    "lb_agentico": 35.7,
+    "lb_raciocinio": 31,
+    "lb_codigo": 31,
+    "lb_navegador": 71.4,
+    "lb_dados": 21.4,
+    "lb_pesquisa": 28.6,
+    "lb_design": 33.3
+   },
+   "nota": 48.7,
+   "cobertura": 0.74,
+   "categorias": {
+    "agentico": 42.9,
+    "codigo": 39.8,
+    "raciocinio": 40.5,
+    "dados": 35.7,
+    "pesquisa": 39.3,
+    "design": 40.6,
+    "navegador": 60.7,
+>>>>>>> Stashed changes
     "financas": 53,
     "estrategia": 62,
     "juridico": 50,
@@ -4187,7 +5535,11 @@
     "engenharia": 43,
     "economia": 38
    },
+<<<<<<< Updated upstream
    "posicao": 42,
+=======
+   "posicao": 43,
+>>>>>>> Stashed changes
    "pareto": false
   },
   {
@@ -4201,17 +5553,29 @@
    "hf": "deepseek-ai/DeepSeek-V4-Pro-0813",
    "lancamento": "2026-08-12",
    "contexto": 1048576,
+<<<<<<< Updated upstream
    "precoEntrada": 0.1307,
    "precoSaida": 4.4,
    "velocidade": 99,
    "ttft": 1.78,
    "tempoFim": 27.05,
+=======
+   "precoEntrada": 0.3,
+   "precoSaida": 4.4,
+   "velocidade": 91,
+   "ttft": 2.09,
+   "tempoFim": 25.84,
+>>>>>>> Stashed changes
    "precoCache": 0.044,
    "custoTarefa": 1.77,
    "custoIndice": 1401.88,
    "metricas": {
     "arena_texto": 1451,
+<<<<<<< Updated upstream
     "arena_webdev": 1581,
+=======
+    "arena_webdev": 1582,
+>>>>>>> Stashed changes
     "aa_inteligencia": 23,
     "aa_financas": 30,
     "aa_estrategia": 41,
@@ -4228,18 +5592,30 @@
    "percentis": {
     "aa_inteligencia": 43.5,
     "arena_texto": 62.7,
+<<<<<<< Updated upstream
     "arena_webdev": 34.5,
+=======
+    "arena_webdev": 33.9,
+>>>>>>> Stashed changes
     "aa_financas": 37,
     "aa_estrategia": 46.2,
     "aa_juridico": 39.7,
     "aa_engenharia": 46.2,
     "aa_economia": 39.7
    },
+<<<<<<< Updated upstream
    "nota": 48.6,
    "cobertura": 0.63,
    "categorias": {
     "codigo": 42.3,
     "design": 42.3,
+=======
+   "nota": 48.5,
+   "cobertura": 0.63,
+   "categorias": {
+    "codigo": 42,
+    "design": 42,
+>>>>>>> Stashed changes
     "conversa": 56.4,
     "financas": 43.5,
     "estrategia": 48.1,
@@ -4248,8 +5624,13 @@
     "economia": 44.9
    },
    "posCategorias": {
+<<<<<<< Updated upstream
     "codigo": 40,
     "design": 39,
+=======
+    "codigo": 37,
+    "design": 37,
+>>>>>>> Stashed changes
     "conversa": 20,
     "financas": 58,
     "estrategia": 50,
@@ -4257,7 +5638,7 @@
     "engenharia": 50,
     "economia": 56
    },
-   "posicao": 43,
+   "posicao": 44,
    "pareto": false
   },
   {
@@ -4273,9 +5654,15 @@
    "contexto": 500000,
    "precoEntrada": 2,
    "precoSaida": 6,
+<<<<<<< Updated upstream
    "velocidade": 76,
    "ttft": 32.61,
    "tempoFim": 39.2,
+=======
+   "velocidade": 79,
+   "ttft": 26.89,
+   "tempoFim": 35.81,
+>>>>>>> Stashed changes
    "precoCache": 0.5,
    "custoTarefa": 4.68,
    "custoIndice": 3391.75,
@@ -4307,7 +5694,11 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 40.9,
+=======
+    "lb_geral": 40.5,
+>>>>>>> Stashed changes
     "aa_inteligencia": 62.5,
     "arena_texto": 37.3,
     "arena_webdev": 48.3,
@@ -4318,6 +5709,7 @@
     "aa_saude": 63.8,
     "aa_engenharia": 63.6,
     "aa_economia": 70.7,
+<<<<<<< Updated upstream
     "lb_agentico": 20.5,
     "lb_raciocinio": 81.8,
     "lb_codigo": 50,
@@ -4327,6 +5719,17 @@
     "lb_design": 60.2
    },
    "nota": 48.2,
+=======
+    "lb_agentico": 21.4,
+    "lb_raciocinio": 81,
+    "lb_codigo": 52.4,
+    "lb_navegador": 39.3,
+    "lb_dados": 35.7,
+    "lb_pesquisa": 76.2,
+    "lb_design": 60.7
+   },
+   "nota": 48,
+>>>>>>> Stashed changes
    "cobertura": 1,
    "categorias": {
     "agentico": 35.3,
@@ -4362,7 +5765,123 @@
     "engenharia": 36,
     "economia": 28
    },
-   "posicao": 44,
+   "posicao": 45,
+   "pareto": false
+  },
+  {
+   "chave": "agnes-2.5-pro-theta",
+   "slug": "agnes-2.5-pro-theta",
+   "familia": "agnes-pro-theta",
+   "versao": 2.5,
+   "nome": "Agnes 2.5 Pro Theta",
+   "empresa": "Sapiens AI",
+   "aberto": null,
+   "hf": null,
+   "lancamento": "2026-11-07",
+   "contexto": null,
+   "precoEntrada": 0.1,
+   "precoSaida": 0.3,
+   "velocidade": 164,
+   "ttft": 3.23,
+   "tempoFim": 14.95,
+   "precoCache": 0.01,
+   "custoTarefa": 0.45,
+   "custoIndice": 317.48,
+   "metricas": {
+    "aa_inteligencia": 24,
+    "aa_financas": 36,
+    "aa_estrategia": 40,
+    "aa_juridico": 33,
+    "aa_engenharia": 31,
+    "aa_economia": 34
+   },
+   "origens": {
+    "artificialanalysis": "agnes-2-5-pro-theta"
+   },
+   "parcial": false,
+   "percentis": {
+    "aa_inteligencia": 46.7,
+    "aa_financas": 48.4,
+    "aa_estrategia": 44.6,
+    "aa_juridico": 50,
+    "aa_engenharia": 48.4,
+    "aa_economia": 48.4
+   },
+   "nota": 47.5,
+   "cobertura": 0.32,
+   "categorias": {
+    "financas": 49.2,
+    "estrategia": 47.3,
+    "juridico": 50,
+    "engenharia": 49.2,
+    "economia": 49.2
+   },
+   "posCategorias": {
+    "financas": 48,
+    "estrategia": 52,
+    "juridico": 47,
+    "engenharia": 49,
+    "economia": 48
+   },
+   "posicao": 46,
+   "pareto": false
+  },
+  {
+   "chave": "tencent-hy4-flash",
+   "slug": "tencent-hy4-flash",
+   "familia": "tencent-hy-flash",
+   "versao": 4,
+   "nome": "Tencent Hy4 Flash",
+   "empresa": "Tencent",
+   "aberto": null,
+   "hf": null,
+   "lancamento": "2026-11-16",
+   "contexto": null,
+   "precoEntrada": 0.07,
+   "precoSaida": 0.28,
+   "velocidade": 153,
+   "ttft": 4.07,
+   "tempoFim": 17.24,
+   "precoCache": 0.003,
+   "custoTarefa": 0.0562,
+   "custoIndice": 52.21,
+   "metricas": {
+    "aa_inteligencia": 24,
+    "aa_financas": 30,
+    "aa_estrategia": 42,
+    "aa_juridico": 25,
+    "aa_engenharia": 30,
+    "aa_economia": 29
+   },
+   "origens": {
+    "artificialanalysis": "tencent-hy4-flash"
+   },
+   "parcial": false,
+   "percentis": {
+    "aa_inteligencia": 46.7,
+    "aa_financas": 37,
+    "aa_estrategia": 48.4,
+    "aa_juridico": 33.7,
+    "aa_engenharia": 46.2,
+    "aa_economia": 39.7
+   },
+   "nota": 47.5,
+   "cobertura": 0.32,
+   "categorias": {
+    "financas": 43.5,
+    "estrategia": 49.2,
+    "juridico": 41.9,
+    "engenharia": 48.1,
+    "economia": 44.9
+   },
+   "posCategorias": {
+    "financas": 59,
+    "estrategia": 48,
+    "juridico": 61,
+    "engenharia": 51,
+    "economia": 57
+   },
+   "posicao": 47,
    "pareto": false
   },
   {
@@ -4494,9 +6013,15 @@
    "contexto": 1048576,
    "precoEntrada": 1,
    "precoSaida": 2.7,
+<<<<<<< Updated upstream
    "velocidade": 132,
    "ttft": 1.42,
    "tempoFim": 20.36,
+=======
+   "velocidade": 116,
+   "ttft": 1.99,
+   "tempoFim": 19.9,
+>>>>>>> Stashed changes
    "precoCache": 0.1,
    "custoTarefa": 1.48,
    "custoIndice": 1096.84,
@@ -4528,7 +6053,11 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 18.2,
+=======
+    "lb_geral": 19,
+>>>>>>> Stashed changes
     "aa_inteligencia": 77.2,
     "arena_texto": 52,
     "arena_webdev": 31,
@@ -4539,6 +6068,7 @@
     "aa_saude": 73.8,
     "aa_engenharia": 77.7,
     "aa_economia": 79.3,
+<<<<<<< Updated upstream
     "lb_agentico": 25,
     "lb_raciocinio": 34.1,
     "lb_codigo": 25,
@@ -4548,6 +6078,17 @@
     "lb_design": 25
    },
    "nota": 47.1,
+=======
+    "lb_agentico": 26.2,
+    "lb_raciocinio": 33.3,
+    "lb_codigo": 26.2,
+    "lb_navegador": 19,
+    "lb_dados": 11.9,
+    "lb_pesquisa": 26.2,
+    "lb_design": 26.2
+   },
+   "nota": 47.2,
+>>>>>>> Stashed changes
    "cobertura": 1,
    "categorias": {
     "agentico": 37.5,
@@ -4583,7 +6124,11 @@
     "engenharia": 22,
     "economia": 21
    },
+<<<<<<< Updated upstream
    "posicao": 47,
+=======
+   "posicao": 48,
+>>>>>>> Stashed changes
    "pareto": false
   },
   {
@@ -4642,7 +6187,11 @@
     "engenharia": 52,
     "economia": 53
    },
+<<<<<<< Updated upstream
    "posicao": 48,
+=======
+   "posicao": 49,
+>>>>>>> Stashed changes
    "pareto": false
   },
   {
@@ -4659,8 +6208,13 @@
    "precoEntrada": 0.11,
    "precoSaida": 0.33,
    "velocidade": 127,
+<<<<<<< Updated upstream
    "ttft": 1.88,
    "tempoFim": 21.58,
+=======
+   "ttft": 3.74,
+   "tempoFim": 25.45,
+>>>>>>> Stashed changes
    "precoCache": 0.006,
    "custoTarefa": 0.13,
    "custoIndice": 123.81,
@@ -4700,6 +6254,7 @@
     "engenharia": 54,
     "economia": 59
    },
+<<<<<<< Updated upstream
    "posicao": 49,
    "pareto": false
   },
@@ -4805,6 +6360,8 @@
     "engenharia": 31,
     "economia": 27
    },
+=======
+>>>>>>> Stashed changes
    "posicao": 50,
    "pareto": false
   },
@@ -4862,8 +6419,194 @@
     "juridico": 59,
     "engenharia": 57,
     "economia": 60
+<<<<<<< Updated upstream
+=======
    },
    "posicao": 51,
+   "pareto": false
+  },
+  {
+   "chave": "inkling-2-small",
+   "slug": "inkling-2-small",
+   "familia": "inkling-small",
+   "versao": 2,
+   "nome": "Inkling 2 Small",
+   "empresa": "Thinking Machines",
+   "aberto": true,
+   "hf": "thinkingmachines/Inkling-2-Small",
+   "lancamento": "2026-11-09",
+   "contexto": 1048576,
+   "precoEntrada": 0.15,
+   "precoSaida": 0.5,
+   "velocidade": 116,
+   "ttft": 0.99,
+   "tempoFim": 25.44,
+   "precoCache": 0.03,
+   "custoTarefa": 1.18,
+   "custoIndice": 791.81,
+   "metricas": {
+    "lb_geral": 62.82,
+    "lb_agentico": 28.8,
+    "lb_raciocinio": 87.1,
+    "lb_codigo": 78.9,
+    "lb_navegador": 37.1,
+    "lb_dados": 78.2,
+    "lb_pesquisa": 88.5,
+    "lb_design": 65.7,
+    "arena_texto": 1403,
+    "arena_webdev": 1640,
+    "arena_visao": 1239,
+    "aa_inteligencia": 31,
+    "aa_financas": 44,
+    "aa_estrategia": 43,
+    "aa_juridico": 42,
+    "aa_saude": 41,
+    "aa_engenharia": 39,
+    "aa_economia": 43
+   },
+   "origens": {
+    "livebench": "inkling-2-small",
+    "lmarena": "Inkling 2 Small",
+    "artificialanalysis": "inkling-2-small",
+    "openrouter": "thinkingmachines/inkling-2-small"
+   },
+   "parcial": false,
+   "percentis": {
+    "lb_geral": 35.7,
+    "aa_inteligencia": 62.5,
+    "arena_texto": 17.6,
+    "arena_webdev": 56.3,
+    "arena_visao": 21.2,
+    "aa_financas": 67.9,
+    "aa_estrategia": 51.6,
+    "aa_juridico": 71.7,
+    "aa_saude": 57.7,
+    "aa_engenharia": 68.5,
+    "aa_economia": 72.8,
+    "lb_agentico": 42.9,
+    "lb_raciocinio": 42.9,
+    "lb_codigo": 61.9,
+    "lb_navegador": 31,
+    "lb_dados": 50,
+    "lb_pesquisa": 72.6,
+    "lb_design": 16.7
+   },
+   "nota": 42.5,
+   "cobertura": 1,
+   "categorias": {
+    "agentico": 46.5,
+    "codigo": 56.1,
+    "raciocinio": 46.5,
+    "dados": 50,
+    "pesquisa": 61.3,
+    "design": 41,
+    "navegador": 40.5,
+    "conversa": 33.8,
+    "visao": 35.6,
+    "financas": 59,
+    "estrategia": 50.8,
+    "juridico": 60.9,
+    "saude": 53.9,
+    "engenharia": 59.3,
+    "economia": 61.4
+   },
+   "posCategorias": {
+    "agentico": 25,
+    "codigo": 23,
+    "raciocinio": 25,
+    "dados": 22,
+    "pesquisa": 13,
+    "design": 38,
+    "navegador": 30,
+    "conversa": 43,
+    "visao": 27,
+    "financas": 31,
+    "estrategia": 44,
+    "juridico": 28,
+    "saude": 30,
+    "engenharia": 31,
+    "economia": 27
+   },
+   "posicao": 52,
+   "pareto": false
+  },
+  {
+   "chave": "gpt-5.6-luna",
+   "slug": "gpt-5.6-luna",
+   "familia": "gpt-luna",
+   "versao": 5.6,
+   "nome": "GPT-5.6 Luna",
+   "empresa": "OpenAI",
+   "aberto": false,
+   "hf": null,
+   "lancamento": "2026-07-09",
+   "contexto": 1050000,
+   "precoEntrada": 0.2,
+   "precoSaida": 1.2,
+   "velocidade": 108,
+   "ttft": 58.4,
+   "tempoFim": 93.3,
+   "precoCache": 0.02,
+   "custoTarefa": 0.33,
+   "custoIndice": 334.35,
+   "metricas": {
+    "arena_texto": 1431,
+    "arena_webdev": 1519,
+    "arena_visao": 1256,
+    "aa_inteligencia": 24,
+    "aa_financas": 32,
+    "aa_estrategia": 41,
+    "aa_juridico": 28,
+    "aa_saude": 32,
+    "aa_engenharia": 29,
+    "aa_economia": 33
+   },
+   "origens": {
+    "lmarena": "GPT-5.6 Luna (xHigh)",
+    "artificialanalysis": "gpt-5-6-luna",
+    "openrouter": "openai/gpt-5.6-luna"
+   },
+   "parcial": false,
+   "percentis": {
+    "aa_inteligencia": 46.7,
+    "arena_texto": 39.2,
+    "arena_webdev": 21.4,
+    "arena_visao": 36.4,
+    "aa_financas": 40.8,
+    "aa_estrategia": 46.2,
+    "aa_juridico": 39.7,
+    "aa_saude": 27.7,
+    "aa_engenharia": 44,
+    "aa_economia": 46.2
+   },
+   "nota": 41.1,
+   "cobertura": 0.68,
+   "categorias": {
+    "codigo": 35.7,
+    "design": 35.7,
+    "conversa": 44.6,
+    "visao": 43.2,
+    "financas": 45.4,
+    "estrategia": 48.1,
+    "juridico": 44.9,
+    "saude": 38.9,
+    "engenharia": 47,
+    "economia": 48.1
+   },
+   "posCategorias": {
+    "codigo": 43,
+    "design": 43,
+    "conversa": 32,
+    "visao": 22,
+    "financas": 55,
+    "estrategia": 51,
+    "juridico": 57,
+    "saude": 48,
+    "engenharia": 53,
+    "economia": 50
+>>>>>>> Stashed changes
+   },
+   "posicao": 53,
    "pareto": false
   },
   {
@@ -4930,10 +6673,11 @@
     "design": 44,
     "navegador": 44
    },
-   "posicao": 52,
+   "posicao": 54,
    "pareto": false
   },
   {
+<<<<<<< Updated upstream
    "chave": "gpt-5.6-luna",
    "slug": "gpt-5.6-luna",
    "familia": "gpt-luna",
@@ -5104,8 +6848,63 @@
     "saude": 47,
     "engenharia": 47,
     "economia": 46
+=======
+   "chave": "jt-4.1-flash-236b-a21b",
+   "slug": "jt-4.1-flash-236b-a21b",
+   "familia": "jt-flash-236b-a21b",
+   "versao": 4.1,
+   "nome": "JT-4.1 Flash 236B A21B",
+   "empresa": "China Mobile",
+   "aberto": null,
+   "hf": null,
+   "lancamento": "2026-11-11",
+   "contexto": null,
+   "precoEntrada": null,
+   "precoSaida": null,
+   "velocidade": null,
+   "ttft": null,
+   "tempoFim": null,
+   "precoCache": null,
+   "custoTarefa": null,
+   "custoIndice": null,
+   "metricas": {
+    "aa_inteligencia": 19,
+    "aa_financas": 35,
+    "aa_estrategia": 32,
+    "aa_juridico": 31,
+    "aa_engenharia": 26,
+    "aa_economia": 30
    },
-   "posicao": 54,
+   "origens": {
+    "artificialanalysis": "jt-4-1-flash-236b-a21b"
+   },
+   "parcial": false,
+   "percentis": {
+    "aa_inteligencia": 37.5,
+    "aa_financas": 45.7,
+    "aa_estrategia": 34.8,
+    "aa_juridico": 45.1,
+    "aa_engenharia": 36.4,
+    "aa_economia": 41.8
+   },
+   "nota": 40.6,
+   "cobertura": 0.32,
+   "categorias": {
+    "financas": 47.9,
+    "estrategia": 42.4,
+    "juridico": 47.5,
+    "engenharia": 43.2,
+    "economia": 45.9
+   },
+   "posCategorias": {
+    "financas": 51,
+    "estrategia": 61,
+    "juridico": 51,
+    "engenharia": 59,
+    "economia": 54
+>>>>>>> Stashed changes
+   },
+   "posicao": 55,
    "pareto": false
   },
   {
@@ -5179,9 +6978,15 @@
    "contexto": 262144,
    "precoEntrada": 0.5,
    "precoSaida": 2.15,
+<<<<<<< Updated upstream
    "velocidade": 277,
    "ttft": 1.14,
    "tempoFim": 11.16,
+=======
+   "velocidade": 179,
+   "ttft": 1.17,
+   "tempoFim": 10.93,
+>>>>>>> Stashed changes
    "precoCache": 0.11,
    "custoTarefa": 2.5,
    "custoIndice": 1712.56,
@@ -5247,9 +7052,15 @@
    "contexto": null,
    "precoEntrada": 0.4,
    "precoSaida": 1.2,
+<<<<<<< Updated upstream
    "velocidade": 390,
    "ttft": 0.48,
    "tempoFim": 6.88,
+=======
+   "velocidade": 367,
+   "ttft": 0.68,
+   "tempoFim": 6.79,
+>>>>>>> Stashed changes
    "precoCache": 0.04,
    "custoTarefa": 0.28,
    "custoIndice": 249.83,
@@ -5309,9 +7120,15 @@
    "contexto": null,
    "precoEntrada": 0,
    "precoSaida": 0,
+<<<<<<< Updated upstream
    "velocidade": 928,
    "ttft": 2.47,
    "tempoFim": 5.16,
+=======
+   "velocidade": 279,
+   "ttft": 9.31,
+   "tempoFim": 5.1,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": 0,
    "custoIndice": 0,
@@ -5371,9 +7188,15 @@
    "contexto": 1024000,
    "precoEntrada": 0.06,
    "precoSaida": 1.96,
+<<<<<<< Updated upstream
    "velocidade": 63,
    "ttft": 3.15,
    "tempoFim": 42.82,
+=======
+   "velocidade": 64,
+   "ttft": 5.12,
+   "tempoFim": 40.14,
+>>>>>>> Stashed changes
    "precoCache": 0.1,
    "custoTarefa": 3.53,
    "custoIndice": 2391.84,
@@ -5405,7 +7228,11 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 15.9,
+=======
+    "lb_geral": 16.7,
+>>>>>>> Stashed changes
     "aa_inteligencia": 40.2,
     "arena_texto": 45.1,
     "arena_webdev": 41.4,
@@ -5416,6 +7243,7 @@
     "aa_saude": 32.3,
     "aa_engenharia": 41.3,
     "aa_economia": 48.4,
+<<<<<<< Updated upstream
     "lb_agentico": 15.9,
     "lb_raciocinio": 22.7,
     "lb_codigo": 31.8,
@@ -5425,6 +7253,17 @@
     "lb_design": 36.4
    },
    "nota": 36.2,
+=======
+    "lb_agentico": 16.7,
+    "lb_raciocinio": 21.4,
+    "lb_codigo": 33.3,
+    "lb_navegador": 16.7,
+    "lb_dados": 44,
+    "lb_pesquisa": 9.5,
+    "lb_design": 35.7
+   },
+   "nota": 36.4,
+>>>>>>> Stashed changes
    "cobertura": 1,
    "categorias": {
     "agentico": 33,
@@ -5476,9 +7315,15 @@
    "contexto": 1048576,
    "precoEntrada": 0.3,
    "precoSaida": 1.2,
+<<<<<<< Updated upstream
    "velocidade": 138,
    "ttft": 0.93,
    "tempoFim": 19,
+=======
+   "velocidade": 122,
+   "ttft": 1.52,
+   "tempoFim": 21.67,
+>>>>>>> Stashed changes
    "precoCache": 0.06,
    "custoTarefa": 1.29,
    "custoIndice": 883.19,
@@ -5503,7 +7348,11 @@
    "percentis": {
     "aa_inteligencia": 37.5,
     "arena_texto": 34.3,
+<<<<<<< Updated upstream
     "arena_webdev": 19,
+=======
+    "arena_webdev": 19.6,
+>>>>>>> Stashed changes
     "arena_visao": 30.3,
     "aa_financas": 28.3,
     "aa_estrategia": 33.2,
@@ -5515,8 +7364,13 @@
    "nota": 35.4,
    "cobertura": 0.68,
    "categorias": {
+<<<<<<< Updated upstream
     "codigo": 34.5,
     "design": 34.5,
+=======
+    "codigo": 34.8,
+    "design": 34.8,
+>>>>>>> Stashed changes
     "conversa": 42.1,
     "visao": 40.1,
     "financas": 39.1,
@@ -5527,8 +7381,13 @@
     "economia": 41.3
    },
    "posCategorias": {
+<<<<<<< Updated upstream
     "codigo": 48,
     "design": 48,
+=======
+    "codigo": 45,
+    "design": 45,
+>>>>>>> Stashed changes
     "conversa": 35,
     "visao": 24,
     "financas": 66,
@@ -5554,9 +7413,15 @@
    "contexto": null,
    "precoEntrada": 0.3,
    "precoSaida": 3,
+<<<<<<< Updated upstream
    "velocidade": 167,
    "ttft": 1.33,
    "tempoFim": 16.3,
+=======
+   "velocidade": 142,
+   "ttft": 2,
+   "tempoFim": 15.56,
+>>>>>>> Stashed changes
    "precoCache": 0.03,
    "custoTarefa": 0.76,
    "custoIndice": 801.72,
@@ -5728,9 +7593,15 @@
    "contexto": 1048576,
    "precoEntrada": 0.3,
    "precoSaida": 2.5,
+<<<<<<< Updated upstream
    "velocidade": 443,
    "ttft": 6.09,
    "tempoFim": 7.21,
+=======
+   "velocidade": 340,
+   "ttft": 5.01,
+   "tempoFim": 7.75,
+>>>>>>> Stashed changes
    "precoCache": 0.03,
    "custoTarefa": 0.69,
    "custoIndice": 653.82,
@@ -5764,11 +7635,19 @@
     "aa_engenharia": 23.4,
     "aa_economia": 21.7
    },
+<<<<<<< Updated upstream
    "nota": 33.9,
    "cobertura": 0.68,
    "categorias": {
     "codigo": 33.6,
     "design": 33.6,
+=======
+   "nota": 34,
+   "cobertura": 0.68,
+   "categorias": {
+    "codigo": 34,
+    "design": 34,
+>>>>>>> Stashed changes
     "conversa": 46.5,
     "visao": 52.3,
     "financas": 36.4,
@@ -5779,8 +7658,13 @@
     "economia": 35.9
    },
    "posCategorias": {
+<<<<<<< Updated upstream
     "codigo": 49,
     "design": 49,
+=======
+    "codigo": 46,
+    "design": 47,
+>>>>>>> Stashed changes
     "conversa": 30,
     "visao": 16,
     "financas": 71,
@@ -5806,9 +7690,15 @@
    "contexto": 1050000,
    "precoEntrada": 0.1,
    "precoSaida": 0.5,
+<<<<<<< Updated upstream
    "velocidade": 174,
    "ttft": 79.45,
    "tempoFim": 82.33,
+=======
+   "velocidade": 154,
+   "ttft": 47.04,
+   "tempoFim": 64.63,
+>>>>>>> Stashed changes
    "precoCache": 0.01,
    "custoTarefa": 0.15,
    "custoIndice": 136.06,
@@ -5840,7 +7730,11 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 27.3,
+=======
+    "lb_geral": 28.6,
+>>>>>>> Stashed changes
     "aa_inteligencia": 54.9,
     "arena_texto": 7.8,
     "arena_webdev": 32.8,
@@ -5851,6 +7745,7 @@
     "aa_saude": 32.3,
     "aa_engenharia": 52.2,
     "aa_economia": 51.1,
+<<<<<<< Updated upstream
     "lb_agentico": 31.8,
     "lb_raciocinio": 25,
     "lb_codigo": 36.4,
@@ -5860,6 +7755,17 @@
     "lb_design": 56.8
    },
    "nota": 33,
+=======
+    "lb_agentico": 32.1,
+    "lb_raciocinio": 23.8,
+    "lb_codigo": 38.1,
+    "lb_navegador": 56,
+    "lb_dados": 33.3,
+    "lb_pesquisa": 4.8,
+    "lb_design": 57.1
+   },
+   "nota": 33.3,
+>>>>>>> Stashed changes
    "cobertura": 1,
    "categorias": {
     "agentico": 40.9,
@@ -5911,9 +7817,15 @@
    "contexto": 1048576,
    "precoEntrada": 1.25,
    "precoSaida": 4.25,
+<<<<<<< Updated upstream
    "velocidade": 214,
    "ttft": 0.58,
    "tempoFim": 12.24,
+=======
+   "velocidade": 203,
+   "ttft": 1.09,
+   "tempoFim": 12.41,
+>>>>>>> Stashed changes
    "precoCache": 0.15,
    "custoTarefa": 1.77,
    "custoIndice": 1514.13,
@@ -5943,15 +7855,22 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 13.6,
     "aa_inteligencia": 49.5,
     "arena_webdev": 24.1,
+=======
+    "lb_geral": 14.3,
+    "aa_inteligencia": 49.5,
+    "arena_webdev": 25,
+>>>>>>> Stashed changes
     "aa_financas": 62.5,
     "aa_estrategia": 51.6,
     "aa_juridico": 68.5,
     "aa_saude": 51.5,
     "aa_engenharia": 58.7,
     "aa_economia": 65.8,
+<<<<<<< Updated upstream
     "lb_agentico": 13.6,
     "lb_raciocinio": 4.5,
     "lb_codigo": 15.9,
@@ -5970,6 +7889,26 @@
     "pesquisa": 51.1,
     "design": 27,
     "navegador": 36.4,
+=======
+    "lb_agentico": 14.3,
+    "lb_raciocinio": 4.8,
+    "lb_codigo": 16.7,
+    "lb_navegador": 23.8,
+    "lb_dados": 9.5,
+    "lb_pesquisa": 52.4,
+    "lb_design": 7.1
+   },
+   "nota": 33.3,
+   "cobertura": 0.74,
+   "categorias": {
+    "agentico": 32.1,
+    "codigo": 30.6,
+    "raciocinio": 27.4,
+    "dados": 29.8,
+    "pesquisa": 51.2,
+    "design": 27.4,
+    "navegador": 36.9,
+>>>>>>> Stashed changes
     "financas": 56.3,
     "estrategia": 50.8,
     "juridico": 59.3,
@@ -5978,6 +7917,7 @@
     "economia": 57.9
    },
    "posCategorias": {
+<<<<<<< Updated upstream
     "agentico": 39,
     "codigo": 52,
     "raciocinio": 43,
@@ -5985,6 +7925,15 @@
     "pesquisa": 22,
     "design": 57,
     "navegador": 35,
+=======
+    "agentico": 37,
+    "codigo": 49,
+    "raciocinio": 41,
+    "dados": 39,
+    "pesquisa": 21,
+    "design": 54,
+    "navegador": 33,
+>>>>>>> Stashed changes
     "financas": 37,
     "estrategia": 46,
     "juridico": 30,
@@ -6075,9 +8024,15 @@
    "contexto": null,
    "precoEntrada": 0.7,
    "precoSaida": 2.1,
+<<<<<<< Updated upstream
    "velocidade": 117,
    "ttft": 1.79,
    "tempoFim": 23.22,
+=======
+   "velocidade": 109,
+   "ttft": 3.47,
+   "tempoFim": 21.98,
+>>>>>>> Stashed changes
    "precoCache": 0.07,
    "custoTarefa": 2.06,
    "custoIndice": 1359.61,
@@ -6091,7 +8046,11 @@
     "lb_pesquisa": 30.8,
     "lb_design": 60.7,
     "arena_texto": 1414,
+<<<<<<< Updated upstream
     "arena_webdev": 1570,
+=======
+    "arena_webdev": 1571,
+>>>>>>> Stashed changes
     "arena_visao": 1245,
     "aa_inteligencia": 26,
     "aa_financas": 39,
@@ -6108,10 +8067,17 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 2.3,
     "aa_inteligencia": 51.1,
     "arena_texto": 25.5,
     "arena_webdev": 29.3,
+=======
+    "lb_geral": 2.4,
+    "aa_inteligencia": 51.1,
+    "arena_texto": 25.5,
+    "arena_webdev": 29.5,
+>>>>>>> Stashed changes
     "arena_visao": 27.3,
     "aa_financas": 56,
     "aa_estrategia": 51.6,
@@ -6119,6 +8085,7 @@
     "aa_saude": 41.5,
     "aa_engenharia": 52.2,
     "aa_economia": 56,
+<<<<<<< Updated upstream
     "lb_agentico": 2.3,
     "lb_raciocinio": 36.4,
     "lb_codigo": 4.5,
@@ -6126,10 +8093,20 @@
     "lb_dados": 40.9,
     "lb_pesquisa": 0,
     "lb_design": 13.6
+=======
+    "lb_agentico": 2.4,
+    "lb_raciocinio": 35.7,
+    "lb_codigo": 4.8,
+    "lb_navegador": 4.8,
+    "lb_dados": 40.5,
+    "lb_pesquisa": 0,
+    "lb_design": 14.3
+>>>>>>> Stashed changes
    },
    "nota": 29,
    "cobertura": 1,
    "categorias": {
+<<<<<<< Updated upstream
     "agentico": 26.1,
     "codigo": 27.9,
     "raciocinio": 43.2,
@@ -6137,6 +8114,15 @@
     "pesquisa": 25,
     "design": 31,
     "navegador": 27.3,
+=======
+    "agentico": 26.2,
+    "codigo": 28.1,
+    "raciocinio": 42.9,
+    "dados": 45.3,
+    "pesquisa": 25,
+    "design": 31.3,
+    "navegador": 27.4,
+>>>>>>> Stashed changes
     "conversa": 37.8,
     "visao": 38.6,
     "financas": 53,
@@ -6147,6 +8133,7 @@
     "economia": 53
    },
    "posCategorias": {
+<<<<<<< Updated upstream
     "agentico": 44,
     "codigo": 56,
     "raciocinio": 29,
@@ -6154,6 +8141,15 @@
     "pesquisa": 45,
     "design": 52,
     "navegador": 43,
+=======
+    "agentico": 42,
+    "codigo": 53,
+    "raciocinio": 28,
+    "dados": 26,
+    "pesquisa": 43,
+    "design": 49,
+    "navegador": 41,
+>>>>>>> Stashed changes
     "conversa": 39,
     "visao": 25,
     "financas": 44,
@@ -6296,9 +8292,15 @@
    "contexto": null,
    "precoEntrada": 0,
    "precoSaida": 0,
+<<<<<<< Updated upstream
    "velocidade": 167,
    "ttft": 2.26,
    "tempoFim": 17.23,
+=======
+   "velocidade": 123,
+   "ttft": 5.76,
+   "tempoFim": 17.17,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": 0,
    "custoIndice": 0,
@@ -6358,9 +8360,15 @@
    "contexto": 524288,
    "precoEntrada": 0.45,
    "precoSaida": 1.2,
+<<<<<<< Updated upstream
    "velocidade": 190,
    "ttft": 2.27,
    "tempoFim": 15.42,
+=======
+   "velocidade": 162,
+   "ttft": 1.35,
+   "tempoFim": 15.46,
+>>>>>>> Stashed changes
    "precoCache": 0.06,
    "custoTarefa": 0.2,
    "custoIndice": 224.77,
@@ -6385,7 +8393,11 @@
    "percentis": {
     "aa_inteligencia": 26.6,
     "arena_texto": 25.5,
+<<<<<<< Updated upstream
     "arena_webdev": 13.8,
+=======
+    "arena_webdev": 14.3,
+>>>>>>> Stashed changes
     "arena_visao": 18.2,
     "aa_financas": 25.5,
     "aa_estrategia": 21.7,
@@ -6397,8 +8409,13 @@
    "nota": 27.2,
    "cobertura": 0.68,
    "categorias": {
+<<<<<<< Updated upstream
     "codigo": 31.9,
     "design": 31.9,
+=======
+    "codigo": 32.1,
+    "design": 32.1,
+>>>>>>> Stashed changes
     "conversa": 37.8,
     "visao": 34.1,
     "financas": 37.8,
@@ -6409,8 +8426,13 @@
     "economia": 38.9
    },
    "posCategorias": {
+<<<<<<< Updated upstream
     "codigo": 50,
     "design": 51,
+=======
+    "codigo": 47,
+    "design": 48,
+>>>>>>> Stashed changes
     "conversa": 40,
     "visao": 28,
     "financas": 70,
@@ -6494,9 +8516,15 @@
    "contexto": 1048576,
    "precoEntrada": 1,
    "precoSaida": 4.05,
+<<<<<<< Updated upstream
    "velocidade": 142,
    "ttft": 2.57,
    "tempoFim": 20.12,
+=======
+   "velocidade": 91,
+   "ttft": 1.88,
+   "tempoFim": 20.68,
+>>>>>>> Stashed changes
    "precoCache": 0.17,
    "custoTarefa": 1.35,
    "custoIndice": 1236.66,
@@ -6527,16 +8555,24 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 6.8,
     "aa_inteligencia": 26.6,
     "arena_texto": 52,
     "arena_webdev": 15.5,
+=======
+    "lb_geral": 7.1,
+    "aa_inteligencia": 26.6,
+    "arena_texto": 52,
+    "arena_webdev": 16.1,
+>>>>>>> Stashed changes
     "aa_financas": 22.8,
     "aa_estrategia": 23.4,
     "aa_juridico": 26.6,
     "aa_saude": 13.1,
     "aa_engenharia": 25.5,
     "aa_economia": 27.7,
+<<<<<<< Updated upstream
     "lb_agentico": 4.5,
     "lb_raciocinio": 15.9,
     "lb_codigo": 6.8,
@@ -6546,6 +8582,17 @@
     "lb_design": 0
    },
    "nota": 27,
+=======
+    "lb_agentico": 4.8,
+    "lb_raciocinio": 14.3,
+    "lb_codigo": 7.1,
+    "lb_navegador": 7.1,
+    "lb_dados": 31,
+    "lb_pesquisa": 7.1,
+    "lb_design": 0
+   },
+   "nota": 27.1,
+>>>>>>> Stashed changes
    "cobertura": 0.95,
    "categorias": {
     "agentico": 27.3,
@@ -6711,9 +8758,15 @@
    "contexto": 1048576,
    "precoEntrada": 0.06,
    "precoSaida": 0.24,
+<<<<<<< Updated upstream
    "velocidade": 184,
    "ttft": 2.14,
    "tempoFim": 15.71,
+=======
+   "velocidade": 175,
+   "ttft": 1.94,
+   "tempoFim": 17.09,
+>>>>>>> Stashed changes
    "precoCache": 0.015,
    "custoTarefa": 0.59,
    "custoIndice": 405.84,
@@ -6744,7 +8797,11 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 20.5,
+=======
+    "lb_geral": 21.4,
+>>>>>>> Stashed changes
     "aa_inteligencia": 40.2,
     "arena_texto": 0,
     "arena_webdev": 25.9,
@@ -6754,6 +8811,7 @@
     "aa_juridico": 45.1,
     "aa_engenharia": 41.3,
     "aa_economia": 46.2,
+<<<<<<< Updated upstream
     "lb_agentico": 22.7,
     "lb_raciocinio": 18.2,
     "lb_codigo": 18.2,
@@ -6763,6 +8821,17 @@
     "lb_design": 40.9
    },
    "nota": 24.6,
+=======
+    "lb_agentico": 23.8,
+    "lb_raciocinio": 16.7,
+    "lb_codigo": 19,
+    "lb_navegador": 28.6,
+    "lb_dados": 23.8,
+    "lb_pesquisa": 19,
+    "lb_design": 40.5
+   },
+   "nota": 24.9,
+>>>>>>> Stashed changes
    "cobertura": 1,
    "categorias": {
     "agentico": 36.4,
@@ -6810,11 +8879,19 @@
    "hf": "google/gemma-4-26B-A4B-it",
    "lancamento": "2026-04-03",
    "contexto": 262144,
+<<<<<<< Updated upstream
    "precoEntrada": 0.0675,
    "precoSaida": 0.225,
    "velocidade": 123,
    "ttft": 0.76,
    "tempoFim": 21.17,
+=======
+   "precoEntrada": 0.0765,
+   "precoSaida": 0.255,
+   "velocidade": 124,
+   "ttft": 0.95,
+   "tempoFim": 21.24,
+>>>>>>> Stashed changes
    "precoCache": 0.05,
    "custoTarefa": 0.16,
    "custoIndice": 162.69,
@@ -6886,9 +8963,15 @@
    "contexto": null,
    "precoEntrada": 0.3,
    "precoSaida": 1.2,
+<<<<<<< Updated upstream
    "velocidade": 155,
    "ttft": 2,
    "tempoFim": 18.14,
+=======
+   "velocidade": 132,
+   "ttft": 2.52,
+   "tempoFim": 15.77,
+>>>>>>> Stashed changes
    "precoCache": 0.06,
    "custoTarefa": 1.33,
    "custoIndice": 1039.04,
@@ -6910,14 +8993,22 @@
    "percentis": {
     "aa_inteligencia": 30.4,
     "arena_texto": 3.9,
+<<<<<<< Updated upstream
     "arena_webdev": 8.6,
+=======
+    "arena_webdev": 8.9,
+>>>>>>> Stashed changes
     "aa_financas": 32.1,
     "aa_estrategia": 27.2,
     "aa_juridico": 33.7,
     "aa_engenharia": 33.7,
     "aa_economia": 32.6
    },
+<<<<<<< Updated upstream
    "nota": 22.5,
+=======
+   "nota": 22.6,
+>>>>>>> Stashed changes
    "cobertura": 0.63,
    "categorias": {
     "codigo": 29.3,
@@ -6955,9 +9046,15 @@
    "contexto": null,
    "precoEntrada": 0,
    "precoSaida": 0,
+<<<<<<< Updated upstream
    "velocidade": 183,
    "ttft": 0.48,
    "tempoFim": 14.14,
+=======
+   "velocidade": 178,
+   "ttft": 0.97,
+   "tempoFim": 15.2,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": 0,
    "custoIndice": 0,
@@ -7017,9 +9114,15 @@
    "contexto": null,
    "precoEntrada": 0.08,
    "precoSaida": 0.2,
+<<<<<<< Updated upstream
    "velocidade": 432,
    "ttft": 0.26,
    "tempoFim": 6.04,
+=======
+   "velocidade": 329,
+   "ttft": 0.51,
+   "tempoFim": 6,
+>>>>>>> Stashed changes
    "precoCache": 0.02,
    "custoTarefa": 0.17,
    "custoIndice": 169.36,
@@ -7075,9 +9178,15 @@
    "contexto": 262144,
    "precoEntrada": 0.06,
    "precoSaida": 0.16,
+<<<<<<< Updated upstream
    "velocidade": 315,
    "ttft": 0.67,
    "tempoFim": 8.6,
+=======
+   "velocidade": 243,
+   "ttft": 0.8,
+   "tempoFim": 8.46,
+>>>>>>> Stashed changes
    "precoCache": 0.035,
    "custoTarefa": 0.24,
    "custoIndice": 187.29,
@@ -7123,6 +9232,7 @@
     "economia": 81
    },
    "posicao": 82,
+<<<<<<< Updated upstream
    "pareto": false
   },
   {
@@ -7201,6 +9311,8 @@
     "economia": 82
    },
    "posicao": 83,
+=======
+>>>>>>> Stashed changes
    "pareto": false
   },
   {
@@ -7216,9 +9328,15 @@
    "contexto": 1048576,
    "precoEntrada": 0.15,
    "precoSaida": 0.47,
+<<<<<<< Updated upstream
    "velocidade": 418,
    "ttft": 0.62,
    "tempoFim": 6.6,
+=======
+   "velocidade": 338,
+   "ttft": 0.89,
+   "tempoFim": 6.45,
+>>>>>>> Stashed changes
    "precoCache": 0.04,
    "custoTarefa": 0.51,
    "custoIndice": 437.63,
@@ -7250,7 +9368,11 @@
    },
    "parcial": false,
    "percentis": {
+<<<<<<< Updated upstream
     "lb_geral": 9.1,
+=======
+    "lb_geral": 9.5,
+>>>>>>> Stashed changes
     "aa_inteligencia": 30.4,
     "arena_texto": 19.6,
     "arena_webdev": 12.1,
@@ -7261,6 +9383,7 @@
     "aa_saude": 20,
     "aa_engenharia": 29.9,
     "aa_economia": 29.3,
+<<<<<<< Updated upstream
     "lb_agentico": 11.4,
     "lb_raciocinio": 6.8,
     "lb_codigo": 13.6,
@@ -7270,6 +9393,17 @@
     "lb_design": 9.1
    },
    "nota": 21.2,
+=======
+    "lb_agentico": 11.9,
+    "lb_raciocinio": 7.1,
+    "lb_codigo": 14.3,
+    "lb_navegador": 14.3,
+    "lb_dados": 14.3,
+    "lb_pesquisa": 14.3,
+    "lb_design": 9.5
+   },
+   "nota": 21.4,
+>>>>>>> Stashed changes
    "cobertura": 1,
    "categorias": {
     "agentico": 30.7,
@@ -7305,7 +9439,11 @@
     "engenharia": 68,
     "economia": 66
    },
+<<<<<<< Updated upstream
    "posicao": 84,
+=======
+   "posicao": 83,
+>>>>>>> Stashed changes
    "pareto": false
   },
   {
@@ -7371,6 +9509,87 @@
     "design": 53,
     "navegador": 36
    },
+<<<<<<< Updated upstream
+=======
+   "posicao": 84,
+   "pareto": false
+  },
+  {
+   "chave": "gemini-3.1-flash-lite",
+   "slug": "gemini-3.1-flash-lite",
+   "familia": "gemini-flash-lite",
+   "versao": 3.1,
+   "nome": "Gemini 3.1 Flash Lite",
+   "empresa": "Google",
+   "aberto": false,
+   "hf": null,
+   "lancamento": "2026-05-07",
+   "contexto": 1048576,
+   "precoEntrada": 0.25,
+   "precoSaida": 1.5,
+   "velocidade": 335,
+   "ttft": 10.11,
+   "tempoFim": 5.99,
+   "precoCache": 0.025,
+   "custoTarefa": 0.21,
+   "custoIndice": 236.52,
+   "metricas": {
+    "arena_texto": 1416,
+    "arena_webdev": 1256,
+    "arena_visao": 1240,
+    "aa_inteligencia": 6,
+    "aa_financas": 12,
+    "aa_estrategia": 10,
+    "aa_juridico": 15,
+    "aa_saude": 11,
+    "aa_engenharia": 15,
+    "aa_economia": 14
+   },
+   "origens": {
+    "lmarena": "Gemini 3.1 Flash-Lite Preview",
+    "artificialanalysis": "gemini-3-1-flash-lite-preview",
+    "openrouter": "google/gemini-3.1-flash-lite"
+   },
+   "parcial": false,
+   "percentis": {
+    "aa_inteligencia": 13,
+    "arena_texto": 29.4,
+    "arena_webdev": 0,
+    "arena_visao": 24.2,
+    "aa_financas": 10.3,
+    "aa_estrategia": 14.7,
+    "aa_juridico": 13,
+    "aa_saude": 7.7,
+    "aa_engenharia": 12,
+    "aa_economia": 11.4
+   },
+   "nota": 21.3,
+   "cobertura": 0.68,
+   "categorias": {
+    "codigo": 25,
+    "design": 25,
+    "conversa": 39.7,
+    "visao": 37.1,
+    "financas": 30.1,
+    "estrategia": 32.4,
+    "juridico": 31.5,
+    "saude": 28.9,
+    "engenharia": 31,
+    "economia": 30.7
+   },
+   "posCategorias": {
+    "codigo": 59,
+    "design": 58,
+    "conversa": 37,
+    "visao": 26,
+    "financas": 83,
+    "estrategia": 79,
+    "juridico": 81,
+    "saude": 61,
+    "engenharia": 82,
+    "economia": 82
+   },
+>>>>>>> Stashed changes
    "posicao": 85,
    "pareto": false
   },
@@ -7387,9 +9606,15 @@
    "contexto": 262144,
    "precoEntrada": 0.2,
    "precoSaida": 0.4,
+<<<<<<< Updated upstream
    "velocidade": 36,
    "ttft": 1.08,
    "tempoFim": 63.94,
+=======
+   "velocidade": 30,
+   "ttft": 0.94,
+   "tempoFim": 64.04,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -7488,9 +9713,15 @@
    "contexto": null,
    "precoEntrada": 1.5,
    "precoSaida": 7.5,
+<<<<<<< Updated upstream
    "velocidade": 172,
    "ttft": 2.49,
    "tempoFim": 17,
+=======
+   "velocidade": 141,
+   "ttft": 8.83,
+   "tempoFim": 16.66,
+>>>>>>> Stashed changes
    "precoCache": 0.15,
    "custoTarefa": 1.04,
    "custoIndice": 1103.02,
@@ -7623,9 +9854,15 @@
    "contexto": 200000,
    "precoEntrada": 1,
    "precoSaida": 5,
+<<<<<<< Updated upstream
    "velocidade": 89,
    "ttft": 21.25,
    "tempoFim": 26.86,
+=======
+   "velocidade": 90,
+   "ttft": 30.51,
+   "tempoFim": 24.29,
+>>>>>>> Stashed changes
    "precoCache": 0.1,
    "custoTarefa": 0.53,
    "custoIndice": 541.07,
@@ -7649,7 +9886,11 @@
    "percentis": {
     "aa_inteligencia": 16.3,
     "arena_texto": 9.8,
+<<<<<<< Updated upstream
     "arena_webdev": 3.4,
+=======
+    "arena_webdev": 3.6,
+>>>>>>> Stashed changes
     "aa_financas": 16.8,
     "aa_estrategia": 16.8,
     "aa_juridico": 18.5,
@@ -7697,9 +9938,15 @@
    "contexto": null,
    "precoEntrada": 0.15,
    "precoSaida": 0.6,
+<<<<<<< Updated upstream
    "velocidade": 166,
    "ttft": 0.98,
    "tempoFim": 16,
+=======
+   "velocidade": 141,
+   "ttft": 1.79,
+   "tempoFim": 15.23,
+>>>>>>> Stashed changes
    "precoCache": 0.015,
    "custoTarefa": 0.0399,
    "custoIndice": 43.43,
@@ -7825,9 +10072,15 @@
    "contexto": null,
    "precoEntrada": 0.3,
    "precoSaida": 1.2,
+<<<<<<< Updated upstream
    "velocidade": 108,
    "ttft": 0.78,
    "tempoFim": 23.84,
+=======
+   "velocidade": 97,
+   "ttft": 1.34,
+   "tempoFim": 23.75,
+>>>>>>> Stashed changes
    "precoCache": 0.04,
    "custoTarefa": 0.15,
    "custoIndice": 170.33,
@@ -7849,14 +10102,22 @@
    "percentis": {
     "aa_inteligencia": 13,
     "arena_texto": 5.9,
+<<<<<<< Updated upstream
     "arena_webdev": 5.2,
+=======
+    "arena_webdev": 5.4,
+>>>>>>> Stashed changes
     "aa_financas": 7.6,
     "aa_estrategia": 14.7,
     "aa_juridico": 10.3,
     "aa_engenharia": 12,
     "aa_economia": 8.7
    },
+<<<<<<< Updated upstream
    "nota": 15.1,
+=======
+   "nota": 15.2,
+>>>>>>> Stashed changes
    "cobertura": 0.63,
    "categorias": {
     "codigo": 27.6,
@@ -7952,9 +10213,15 @@
    "contexto": null,
    "precoEntrada": 0,
    "precoSaida": 0,
+<<<<<<< Updated upstream
    "velocidade": 322,
    "ttft": 0.35,
    "tempoFim": 8.1,
+=======
+   "velocidade": 274,
+   "ttft": 0.57,
+   "tempoFim": 7.96,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": 0,
    "custoIndice": 0,
@@ -8014,9 +10281,15 @@
    "contexto": null,
    "precoEntrada": 0.1,
    "precoSaida": 0.5,
+<<<<<<< Updated upstream
    "velocidade": 423,
    "ttft": 0.28,
    "tempoFim": 6.19,
+=======
+   "velocidade": 328,
+   "ttft": 0.74,
+   "tempoFim": 6.09,
+>>>>>>> Stashed changes
    "precoCache": 0.02,
    "custoTarefa": 0.12,
    "custoIndice": 108.92,
@@ -8128,11 +10401,19 @@
    "hf": "openai/gpt-oss-120b",
    "lancamento": "2025-08-05",
    "contexto": 131072,
+<<<<<<< Updated upstream
    "precoEntrada": 0.09,
    "precoSaida": 0.36,
    "velocidade": 247,
    "ttft": 0.68,
    "tempoFim": 10.82,
+=======
+   "precoEntrada": 0.03,
+   "precoSaida": 0.187,
+   "velocidade": 200,
+   "ttft": 1.14,
+   "tempoFim": 10.7,
+>>>>>>> Stashed changes
    "precoCache": 0.15,
    "custoTarefa": 0.35,
    "custoIndice": 264.99,
@@ -8198,9 +10479,15 @@
    "contexto": 1000000,
    "precoEntrada": 5,
    "precoSaida": 25,
+<<<<<<< Updated upstream
    "velocidade": 38,
    "ttft": 1.73,
    "tempoFim": 14.72,
+=======
+   "velocidade": 53,
+   "ttft": 1.96,
+   "tempoFim": 15.16,
+>>>>>>> Stashed changes
    "precoCache": 0.5,
    "custoTarefa": null,
    "custoIndice": null,
@@ -8239,9 +10526,15 @@
    "contexto": 1000000,
    "precoEntrada": 10,
    "precoSaida": 50,
+<<<<<<< Updated upstream
    "velocidade": 66,
    "ttft": 97.25,
    "tempoFim": 104.79,
+=======
+   "velocidade": 83,
+   "ttft": 83.3,
+   "tempoFim": 117.63,
+>>>>>>> Stashed changes
    "precoCache": 1,
    "custoTarefa": null,
    "custoIndice": null,
@@ -8280,9 +10573,15 @@
    "contexto": 1000000,
    "precoEntrada": 5,
    "precoSaida": 25,
+<<<<<<< Updated upstream
    "velocidade": 44,
    "ttft": 0.98,
    "tempoFim": 12.34,
+=======
+   "velocidade": 76,
+   "ttft": 1.33,
+   "tempoFim": 12.47,
+>>>>>>> Stashed changes
    "precoCache": 0.5,
    "custoTarefa": null,
    "custoIndice": null,
@@ -8362,9 +10661,15 @@
    "contexto": 1048576,
    "precoEntrada": 1.25,
    "precoSaida": 4.25,
+<<<<<<< Updated upstream
    "velocidade": 338,
    "ttft": 8.04,
    "tempoFim": 15.44,
+=======
+   "velocidade": 248,
+   "ttft": 6.19,
+   "tempoFim": 15.84,
+>>>>>>> Stashed changes
    "precoCache": 0.15,
    "custoTarefa": null,
    "custoIndice": null,
@@ -8403,9 +10708,15 @@
    "contexto": 1048576,
    "precoEntrada": 1.5,
    "precoSaida": 9,
+<<<<<<< Updated upstream
    "velocidade": 191,
    "ttft": 14.74,
    "tempoFim": 17.36,
+=======
+   "velocidade": 178,
+   "ttft": 9.28,
+   "tempoFim": 18.54,
+>>>>>>> Stashed changes
    "precoCache": 0.15,
    "custoTarefa": null,
    "custoIndice": null,
@@ -8484,9 +10795,15 @@
    "contexto": 1048576,
    "precoEntrada": 2,
    "precoSaida": 12,
+<<<<<<< Updated upstream
    "velocidade": 153,
    "ttft": 16.96,
    "tempoFim": 20.23,
+=======
+   "velocidade": 122,
+   "ttft": 14.76,
+   "tempoFim": 20.35,
+>>>>>>> Stashed changes
    "precoCache": 0.2,
    "custoTarefa": null,
    "custoIndice": null,
@@ -8525,9 +10842,15 @@
    "contexto": 1048576,
    "precoEntrada": 0.75,
    "precoSaida": 3.75,
+<<<<<<< Updated upstream
    "velocidade": 201,
    "ttft": 14.64,
    "tempoFim": 17.13,
+=======
+   "velocidade": 192,
+   "ttft": 9.92,
+   "tempoFim": 16.82,
+>>>>>>> Stashed changes
    "precoCache": 0.15,
    "custoTarefa": null,
    "custoIndice": null,
@@ -8566,9 +10889,15 @@
    "contexto": 1048576,
    "precoEntrada": 1.25,
    "precoSaida": 4.25,
+<<<<<<< Updated upstream
    "velocidade": 288,
    "ttft": 9.57,
    "tempoFim": 18.26,
+=======
+   "velocidade": 235,
+   "ttft": 9.71,
+   "tempoFim": 18.13,
+>>>>>>> Stashed changes
    "precoCache": 0.15,
    "custoTarefa": null,
    "custoIndice": null,
@@ -8607,9 +10936,15 @@
    "contexto": 1000000,
    "precoEntrada": 1.475,
    "precoSaida": 4.425,
+<<<<<<< Updated upstream
    "velocidade": 197,
    "ttft": 2.17,
    "tempoFim": 16.91,
+=======
+   "velocidade": 153,
+   "ttft": 2.62,
+   "tempoFim": 17,
+>>>>>>> Stashed changes
    "precoCache": 0.5,
    "custoTarefa": null,
    "custoIndice": null,
@@ -8684,9 +11019,15 @@
    "contexto": 1050000,
    "precoEntrada": 5,
    "precoSaida": 30,
+<<<<<<< Updated upstream
    "velocidade": 87,
    "ttft": 45.39,
    "tempoFim": 51.11,
+=======
+   "velocidade": 78,
+   "ttft": 29.16,
+   "tempoFim": 58.94,
+>>>>>>> Stashed changes
    "precoCache": 0.5,
    "custoTarefa": null,
    "custoIndice": null,
@@ -8760,9 +11101,15 @@
    "contexto": 1048576,
    "precoEntrada": 0.007,
    "precoSaida": 5.8,
+<<<<<<< Updated upstream
    "velocidade": 213,
    "ttft": 1.05,
    "tempoFim": 3.4,
+=======
+   "velocidade": 171,
+   "ttft": 1.42,
+   "tempoFim": 3.44,
+>>>>>>> Stashed changes
    "precoCache": 0.23,
    "custoTarefa": null,
    "custoIndice": null,
@@ -8799,9 +11146,15 @@
    "contexto": 1050000,
    "precoEntrada": 2.5,
    "precoSaida": 15,
+<<<<<<< Updated upstream
    "velocidade": 68,
    "ttft": 1.59,
    "tempoFim": 8.99,
+=======
+   "velocidade": 75,
+   "ttft": 1.33,
+   "tempoFim": 9.06,
+>>>>>>> Stashed changes
    "precoCache": 0.25,
    "custoTarefa": null,
    "custoIndice": null,
@@ -8875,9 +11228,15 @@
    "contexto": 1048576,
    "precoEntrada": 0.5,
    "precoSaida": 3,
+<<<<<<< Updated upstream
    "velocidade": 206,
    "ttft": 0.8,
    "tempoFim": 3.23,
+=======
+   "velocidade": 169,
+   "ttft": 1.41,
+   "tempoFim": 3.27,
+>>>>>>> Stashed changes
    "precoCache": 0.05,
    "custoTarefa": null,
    "custoIndice": null,
@@ -8954,9 +11313,15 @@
    "contexto": 1000000,
    "precoEntrada": 5,
    "precoSaida": 25,
+<<<<<<< Updated upstream
    "velocidade": 58,
    "ttft": 30.26,
    "tempoFim": 38.83,
+=======
+   "velocidade": 82,
+   "ttft": 48.97,
+   "tempoFim": 39.27,
+>>>>>>> Stashed changes
    "precoCache": 0.5,
    "custoTarefa": null,
    "custoIndice": null,
@@ -8995,9 +11360,15 @@
    "contexto": 204800,
    "precoEntrada": 1.4,
    "precoSaida": 4.4,
+<<<<<<< Updated upstream
    "velocidade": 83,
    "ttft": 1.26,
    "tempoFim": 53.11,
+=======
+   "velocidade": 84,
+   "ttft": 1.61,
+   "tempoFim": 54.92,
+>>>>>>> Stashed changes
    "precoCache": 0.26,
    "custoTarefa": null,
    "custoIndice": null,
@@ -9034,9 +11405,15 @@
    "contexto": 1000000,
    "precoEntrada": 3,
    "precoSaida": 15,
+<<<<<<< Updated upstream
    "velocidade": 44,
    "ttft": 0.83,
    "tempoFim": 12.28,
+=======
+   "velocidade": 55,
+   "ttft": 1.34,
+   "tempoFim": 12.43,
+>>>>>>> Stashed changes
    "precoCache": 0.3,
    "custoTarefa": null,
    "custoIndice": null,
@@ -9116,9 +11493,15 @@
    "contexto": 1050000,
    "precoEntrada": 5,
    "precoSaida": 30,
+<<<<<<< Updated upstream
    "velocidade": 113,
    "ttft": 2.78,
    "tempoFim": 7.19,
+=======
+   "velocidade": 97,
+   "ttft": 3.22,
+   "tempoFim": 7.02,
+>>>>>>> Stashed changes
    "precoCache": 0.5,
    "custoTarefa": null,
    "custoIndice": null,
@@ -9155,11 +11538,19 @@
    "hf": "moonshotai/Kimi-K2.6",
    "lancamento": "2026-04-20",
    "contexto": 262144,
+<<<<<<< Updated upstream
    "precoEntrada": 0.95,
    "precoSaida": 4,
    "velocidade": 39,
    "ttft": 2.81,
    "tempoFim": 130.69,
+=======
+   "precoEntrada": 0.65,
+   "precoSaida": 3.41,
+   "velocidade": 38,
+   "ttft": 6.1,
+   "tempoFim": 133.8,
+>>>>>>> Stashed changes
    "precoCache": 0.16,
    "custoTarefa": null,
    "custoIndice": null,
@@ -9198,9 +11589,15 @@
    "contexto": 1000000,
    "precoEntrada": 0.32,
    "precoSaida": 1.28,
+<<<<<<< Updated upstream
    "velocidade": 57,
    "ttft": 2.2,
    "tempoFim": 45.72,
+=======
+   "velocidade": 58,
+   "ttft": 2.66,
+   "tempoFim": 45.76,
+>>>>>>> Stashed changes
    "precoCache": 0.08,
    "custoTarefa": null,
    "custoIndice": null,
@@ -9237,9 +11634,15 @@
    "contexto": 200000,
    "precoEntrada": 5,
    "precoSaida": 25,
+<<<<<<< Updated upstream
    "velocidade": 51,
    "ttft": 14.74,
    "tempoFim": 24.56,
+=======
+   "velocidade": 59,
+   "ttft": 12.72,
+   "tempoFim": 25.37,
+>>>>>>> Stashed changes
    "precoCache": 0.5,
    "custoTarefa": null,
    "custoIndice": null,
@@ -9427,9 +11830,15 @@
    "contexto": 500000,
    "precoEntrada": 2,
    "precoSaida": 6,
+<<<<<<< Updated upstream
    "velocidade": 68,
    "ttft": 6.67,
    "tempoFim": 13.98,
+=======
+   "velocidade": 71,
+   "ttft": 7.29,
+   "tempoFim": 14.21,
+>>>>>>> Stashed changes
    "precoCache": 0.3,
    "custoTarefa": null,
    "custoIndice": null,
@@ -9468,9 +11877,15 @@
    "contexto": 204800,
    "precoEntrada": 1,
    "precoSaida": 3.2,
+<<<<<<< Updated upstream
    "velocidade": 72,
    "ttft": 1.28,
    "tempoFim": 51.66,
+=======
+   "velocidade": 77,
+   "ttft": 1.54,
+   "tempoFim": 50.67,
+>>>>>>> Stashed changes
    "precoCache": 0.2,
    "custoTarefa": null,
    "custoIndice": null,
@@ -9580,9 +11995,15 @@
    "contexto": 262144,
    "precoEntrada": 0.5,
    "precoSaida": 2.5,
+<<<<<<< Updated upstream
    "velocidade": 76,
    "ttft": 1.32,
    "tempoFim": 46.74,
+=======
+   "velocidade": 54,
+   "ttft": 2.65,
+   "tempoFim": 47.47,
+>>>>>>> Stashed changes
    "precoCache": 0.33,
    "custoTarefa": null,
    "custoIndice": null,
@@ -9659,9 +12080,15 @@
    "contexto": 1000000,
    "precoEntrada": 2,
    "precoSaida": 10,
+<<<<<<< Updated upstream
    "velocidade": 62,
    "ttft": 1.71,
    "tempoFim": 9.75,
+=======
+   "velocidade": 95,
+   "ttft": 5.79,
+   "tempoFim": 9.65,
+>>>>>>> Stashed changes
    "precoCache": 0.2,
    "custoTarefa": null,
    "custoIndice": null,
@@ -9700,9 +12127,15 @@
    "contexto": 400000,
    "precoEntrada": 1.25,
    "precoSaida": 10,
+<<<<<<< Updated upstream
    "velocidade": 121,
    "ttft": 33.48,
    "tempoFim": 37.6,
+=======
+   "velocidade": 103,
+   "ttft": 55.83,
+   "tempoFim": 36.1,
+>>>>>>> Stashed changes
    "precoCache": 0.13,
    "custoTarefa": null,
    "custoIndice": null,
@@ -9741,9 +12174,15 @@
    "contexto": 202752,
    "precoEntrada": 0.5,
    "precoSaida": 2,
+<<<<<<< Updated upstream
    "velocidade": 67,
    "ttft": 1.27,
    "tempoFim": 38.64,
+=======
+   "velocidade": 51,
+   "ttft": 2.05,
+   "tempoFim": 38.81,
+>>>>>>> Stashed changes
    "precoCache": 0.11,
    "custoTarefa": null,
    "custoIndice": null,
@@ -9855,9 +12294,15 @@
    "contexto": 1000000,
    "precoEntrada": 3,
    "precoSaida": 15,
+<<<<<<< Updated upstream
    "velocidade": 66,
    "ttft": 10.13,
    "tempoFim": 17.67,
+=======
+   "velocidade": 70,
+   "ttft": 20.94,
+   "tempoFim": 19.64,
+>>>>>>> Stashed changes
    "precoCache": 0.3,
    "custoTarefa": null,
    "custoIndice": null,
@@ -9932,9 +12377,15 @@
    "contexto": 262144,
    "precoEntrada": 0.5,
    "precoSaida": 3.6,
+<<<<<<< Updated upstream
    "velocidade": 59,
    "ttft": 2.22,
    "tempoFim": 65,
+=======
+   "velocidade": 55,
+   "ttft": 2.64,
+   "tempoFim": 64.89,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -10048,9 +12499,15 @@
    "contexto": 1000000,
    "precoEntrada": 0.325,
    "precoSaida": 1.95,
+<<<<<<< Updated upstream
    "velocidade": 56,
    "ttft": 2.02,
    "tempoFim": 109.97,
+=======
+   "velocidade": 55,
+   "ttft": 2.47,
+   "tempoFim": 109.95,
+>>>>>>> Stashed changes
    "precoCache": 0.05,
    "custoTarefa": null,
    "custoIndice": null,
@@ -10087,9 +12544,15 @@
    "contexto": 202752,
    "precoEntrada": 0.4,
    "precoSaida": 1.75,
+<<<<<<< Updated upstream
    "velocidade": 104,
    "ttft": 1.23,
    "tempoFim": 25.34,
+=======
+   "velocidade": 88,
+   "ttft": 2.65,
+   "tempoFim": 26.06,
+>>>>>>> Stashed changes
    "precoCache": 0.28,
    "custoTarefa": null,
    "custoIndice": null,
@@ -10202,9 +12665,15 @@
    "contexto": null,
    "precoEntrada": 0.5,
    "precoSaida": 1.5,
+<<<<<<< Updated upstream
    "velocidade": 93,
    "ttft": 1.21,
    "tempoFim": 6.56,
+=======
+   "velocidade": 79,
+   "ttft": 2.84,
+   "tempoFim": 6.6,
+>>>>>>> Stashed changes
    "precoCache": 0.05,
    "custoTarefa": null,
    "custoIndice": null,
@@ -10319,9 +12788,15 @@
    "contexto": 163840,
    "precoEntrada": 0.5,
    "precoSaida": 2.15,
+<<<<<<< Updated upstream
    "velocidade": 149,
    "ttft": 1.06,
    "tempoFim": 20.2,
+=======
+   "velocidade": 134,
+   "ttft": 2.62,
+   "tempoFim": 19.26,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -10580,9 +13055,15 @@
    "contexto": null,
    "precoEntrada": 0.42,
    "precoSaida": 1.34,
+<<<<<<< Updated upstream
    "velocidade": 135,
    "ttft": 1.33,
    "tempoFim": 19.88,
+=======
+   "velocidade": 98,
+   "ttft": 2.82,
+   "tempoFim": 16.37,
+>>>>>>> Stashed changes
    "precoCache": 0.36,
    "custoTarefa": null,
    "custoIndice": null,
@@ -10731,9 +13212,15 @@
    "contexto": null,
    "precoEntrada": 5,
    "precoSaida": 30,
+<<<<<<< Updated upstream
    "velocidade": 176,
    "ttft": 1.56,
    "tempoFim": 15.74,
+=======
+   "velocidade": 150,
+   "ttft": 1.37,
+   "tempoFim": 15.89,
+>>>>>>> Stashed changes
    "precoCache": 0.5,
    "custoTarefa": null,
    "custoIndice": null,
@@ -10769,9 +13256,15 @@
    "contexto": 262144,
    "precoEntrada": 0.14,
    "precoSaida": 0.8,
+<<<<<<< Updated upstream
    "velocidade": 66,
    "ttft": 1.26,
    "tempoFim": 8.89,
+=======
+   "velocidade": 46,
+   "ttft": 2.7,
+   "tempoFim": 9.75,
+>>>>>>> Stashed changes
    "precoCache": 0.22,
    "custoTarefa": null,
    "custoIndice": null,
@@ -10806,9 +13299,15 @@
    "contexto": 262144,
    "precoEntrada": 0.26,
    "precoSaida": 2.08,
+<<<<<<< Updated upstream
    "velocidade": 141,
    "ttft": 2.23,
    "tempoFim": 5.78,
+=======
+   "velocidade": 111,
+   "ttft": 4.42,
+   "tempoFim": 5.82,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -10847,9 +13346,15 @@
    "contexto": null,
    "precoEntrada": 0.3,
    "precoSaida": 2.5,
+<<<<<<< Updated upstream
    "velocidade": 402,
    "ttft": 5.22,
    "tempoFim": 6.46,
+=======
+   "velocidade": 316,
+   "ttft": 3.89,
+   "tempoFim": 7.35,
+>>>>>>> Stashed changes
    "precoCache": 0.03,
    "custoTarefa": null,
    "custoIndice": null,
@@ -10923,9 +13428,15 @@
    "contexto": 262144,
    "precoEntrada": 0.1,
    "precoSaida": 1.1,
+<<<<<<< Updated upstream
    "velocidade": 190,
    "ttft": 0.75,
    "tempoFim": 3.39,
+=======
+   "velocidade": 112,
+   "ttft": 1.1,
+   "tempoFim": 3.54,
+>>>>>>> Stashed changes
    "precoCache": 0.09,
    "custoTarefa": null,
    "custoIndice": null,
@@ -10960,9 +13471,15 @@
    "contexto": 400000,
    "precoEntrada": 1.75,
    "precoSaida": 14,
+<<<<<<< Updated upstream
    "velocidade": 83,
    "ttft": 122.28,
    "tempoFim": 128.31,
+=======
+   "velocidade": 78,
+   "ttft": 86.83,
+   "tempoFim": 126.82,
+>>>>>>> Stashed changes
    "precoCache": 0.17,
    "custoTarefa": null,
    "custoIndice": null,
@@ -11038,9 +13555,15 @@
    "contexto": 400000,
    "precoEntrada": 0.75,
    "precoSaida": 4.5,
+<<<<<<< Updated upstream
    "velocidade": 206,
    "ttft": 4.05,
    "tempoFim": 6.48,
+=======
+   "velocidade": 169,
+   "ttft": 12.47,
+   "tempoFim": 8.24,
+>>>>>>> Stashed changes
    "precoCache": 0.075,
    "custoTarefa": null,
    "custoIndice": null,
@@ -11079,9 +13602,15 @@
    "contexto": null,
    "precoEntrada": 3,
    "precoSaida": 15,
+<<<<<<< Updated upstream
    "velocidade": 76,
    "ttft": 7.26,
    "tempoFim": 13.85,
+=======
+   "velocidade": 68,
+   "ttft": 42.66,
+   "tempoFim": 15.06,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -11155,9 +13684,15 @@
    "contexto": 200000,
    "precoEntrada": 2,
    "precoSaida": 8,
+<<<<<<< Updated upstream
    "velocidade": 158,
    "ttft": 6.38,
    "tempoFim": 9.54,
+=======
+   "velocidade": 125,
+   "ttft": 5.51,
+   "tempoFim": 8.48,
+>>>>>>> Stashed changes
    "precoCache": 0.5,
    "custoTarefa": null,
    "custoIndice": null,
@@ -11194,9 +13729,15 @@
    "contexto": 262144,
    "precoEntrada": 0.26,
    "precoSaida": 2.6,
+<<<<<<< Updated upstream
    "velocidade": 23,
    "ttft": 5.49,
    "tempoFim": 111.92,
+=======
+   "velocidade": 22,
+   "ttft": 12.1,
+   "tempoFim": 111.58,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -11313,9 +13854,15 @@
    "contexto": 400000,
    "precoEntrada": 1.25,
    "precoSaida": 10,
+<<<<<<< Updated upstream
    "velocidade": 132,
    "ttft": 42.84,
    "tempoFim": 46.64,
+=======
+   "velocidade": 103,
+   "ttft": 45.72,
+   "tempoFim": 42.89,
+>>>>>>> Stashed changes
    "precoCache": 0.13,
    "custoTarefa": null,
    "custoIndice": null,
@@ -11391,9 +13938,15 @@
    "contexto": 196608,
    "precoEntrada": 0.6,
    "precoSaida": 1.8,
+<<<<<<< Updated upstream
    "velocidade": 59,
    "ttft": 2.55,
    "tempoFim": 52.88,
+=======
+   "velocidade": 52,
+   "ttft": 4.27,
+   "tempoFim": 55.03,
+>>>>>>> Stashed changes
    "precoCache": 0.06,
    "custoTarefa": null,
    "custoIndice": null,
@@ -11467,9 +14020,15 @@
    "contexto": null,
    "precoEntrada": 0.1,
    "precoSaida": 0.3,
+<<<<<<< Updated upstream
    "velocidade": 136,
    "ttft": 3.43,
    "tempoFim": 21.75,
+=======
+   "velocidade": 96,
+   "ttft": 3.64,
+   "tempoFim": 21.72,
+>>>>>>> Stashed changes
    "precoCache": 0.02,
    "custoTarefa": null,
    "custoIndice": null,
@@ -11538,9 +14097,15 @@
    "contexto": 1000000,
    "precoEntrada": 1.25,
    "precoSaida": 2.5,
+<<<<<<< Updated upstream
    "velocidade": 93,
    "ttft": 11.26,
    "tempoFim": 16.63,
+=======
+   "velocidade": 81,
+   "ttft": 22.24,
+   "tempoFim": 19.33,
+>>>>>>> Stashed changes
    "precoCache": 0.2,
    "custoTarefa": null,
    "custoIndice": null,
@@ -11616,9 +14181,15 @@
    "contexto": 262144,
    "precoEntrada": 0.14,
    "precoSaida": 1,
+<<<<<<< Updated upstream
    "velocidade": 154,
    "ttft": 1.94,
    "tempoFim": 18.23,
+=======
+   "velocidade": 126,
+   "ttft": 3.69,
+   "tempoFim": 18.37,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -11728,9 +14299,15 @@
    "contexto": 131072,
    "precoEntrada": 0.2,
    "precoSaida": 1.1,
+<<<<<<< Updated upstream
    "velocidade": 85,
    "ttft": 1.65,
    "tempoFim": 31.2,
+=======
+   "velocidade": 64,
+   "ttft": 0.93,
+   "tempoFim": 31.87,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -11765,9 +14342,15 @@
    "contexto": 262144,
    "precoEntrada": 0.1,
    "precoSaida": 0.3,
+<<<<<<< Updated upstream
    "velocidade": 94,
    "ttft": 0.57,
    "tempoFim": 27.1,
+=======
+   "velocidade": 107,
+   "ttft": 0.33,
+   "tempoFim": 33.53,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -11802,9 +14385,15 @@
    "contexto": 1047576,
    "precoEntrada": 2,
    "precoSaida": 8,
+<<<<<<< Updated upstream
    "velocidade": 184,
    "ttft": 1.75,
    "tempoFim": 4.47,
+=======
+   "velocidade": 102,
+   "ttft": 2.41,
+   "tempoFim": 4.38,
+>>>>>>> Stashed changes
    "precoCache": 0.5,
    "custoTarefa": null,
    "custoIndice": null,
@@ -11841,8 +14430,13 @@
    "contexto": null,
    "precoEntrada": 0.57,
    "precoSaida": 2.3,
+<<<<<<< Updated upstream
    "velocidade": 148,
    "ttft": 0.71,
+=======
+   "velocidade": 110,
+   "ttft": 1.04,
+>>>>>>> Stashed changes
    "tempoFim": 4.1,
    "precoCache": null,
    "custoTarefa": null,
@@ -11877,9 +14471,15 @@
    "contexto": 1048576,
    "precoEntrada": 0.1,
    "precoSaida": 0.4,
+<<<<<<< Updated upstream
    "velocidade": 277,
    "ttft": 0.29,
    "tempoFim": 2.1,
+=======
+   "velocidade": 292,
+   "ttft": 0.39,
+   "tempoFim": 2.15,
+>>>>>>> Stashed changes
    "precoCache": 0.01,
    "custoTarefa": null,
    "custoIndice": null,
@@ -11989,9 +14589,15 @@
    "contexto": 262144,
    "precoEntrada": 0.075,
    "precoSaida": 0.4,
+<<<<<<< Updated upstream
    "velocidade": 210,
    "ttft": 0.48,
    "tempoFim": 12.36,
+=======
+   "velocidade": 198,
+   "ttft": 0.85,
+   "tempoFim": 12.53,
+>>>>>>> Stashed changes
    "precoCache": 0.075,
    "custoTarefa": null,
    "custoIndice": null,
@@ -12065,9 +14671,15 @@
    "contexto": null,
    "precoEntrada": 0.29,
    "precoSaida": 0.57,
+<<<<<<< Updated upstream
    "velocidade": 28,
    "ttft": 0.73,
    "tempoFim": 18.86,
+=======
+   "velocidade": 26,
+   "ttft": 2.84,
+   "tempoFim": 15.45,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -12101,9 +14713,15 @@
    "contexto": 400000,
    "precoEntrada": 0.25,
    "precoSaida": 2,
+<<<<<<< Updated upstream
    "velocidade": 91,
    "ttft": 82.86,
    "tempoFim": 88.36,
+=======
+   "velocidade": 72,
+   "ttft": 68.22,
+   "tempoFim": 66.65,
+>>>>>>> Stashed changes
    "precoCache": 0.025,
    "custoTarefa": null,
    "custoIndice": null,
@@ -12140,9 +14758,15 @@
    "contexto": 400000,
    "precoEntrada": 0.2,
    "precoSaida": 1.25,
+<<<<<<< Updated upstream
    "velocidade": 165,
    "ttft": 6.34,
    "tempoFim": 9.36,
+=======
+   "velocidade": 137,
+   "ttft": 7.07,
+   "tempoFim": 8.44,
+>>>>>>> Stashed changes
    "precoCache": 0.02,
    "custoTarefa": null,
    "custoIndice": null,
@@ -12215,9 +14839,15 @@
    "contexto": null,
    "precoEntrada": 0.4,
    "precoSaida": 2,
+<<<<<<< Updated upstream
    "velocidade": 42,
    "ttft": 2.33,
    "tempoFim": 14.25,
+=======
+   "velocidade": 37,
+   "ttft": 5.95,
+   "tempoFim": 13.26,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -12406,9 +15036,15 @@
    "contexto": null,
    "precoEntrada": 0.14,
    "precoSaida": 0.57,
+<<<<<<< Updated upstream
    "velocidade": 56,
    "ttft": 1.7,
    "tempoFim": 10.56,
+=======
+   "velocidade": 38,
+   "ttft": 3.71,
+   "tempoFim": 10.55,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -12442,9 +15078,15 @@
    "contexto": 65536,
    "precoEntrada": 0.3,
    "precoSaida": 1.2,
+<<<<<<< Updated upstream
    "velocidade": 62,
    "ttft": 2.09,
    "tempoFim": 42.11,
+=======
+   "velocidade": 55,
+   "ttft": 4.07,
+   "tempoFim": 42,
+>>>>>>> Stashed changes
    "precoCache": 0.045,
    "custoTarefa": null,
    "custoIndice": null,
@@ -12481,8 +15123,8 @@
    "contexto": 131072,
    "precoEntrada": 0.08,
    "precoSaida": 0.45,
-   "velocidade": null,
-   "ttft": null,
+   "velocidade": 31,
+   "ttft": 7.39,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -12556,9 +15198,15 @@
    "contexto": null,
    "precoEntrada": 0.38,
    "precoSaida": 1.4,
+<<<<<<< Updated upstream
    "velocidade": 101,
    "ttft": 1.17,
    "tempoFim": 6.11,
+=======
+   "velocidade": 74,
+   "ttft": 1.94,
+   "tempoFim": 6.04,
+>>>>>>> Stashed changes
    "precoCache": 0.28,
    "custoTarefa": null,
    "custoIndice": null,
@@ -12594,9 +15242,15 @@
    "contexto": null,
    "precoEntrada": 0.25,
    "precoSaida": 0.75,
+<<<<<<< Updated upstream
    "velocidade": 500,
    "ttft": 6.95,
    "tempoFim": 7.95,
+=======
+   "velocidade": 315,
+   "ttft": 3.75,
+   "tempoFim": 7.33,
+>>>>>>> Stashed changes
    "precoCache": 0.025,
    "custoTarefa": null,
    "custoIndice": null,
@@ -12746,9 +15400,15 @@
    "contexto": 131072,
    "precoEntrada": 0.0605,
    "precoSaida": 0.4,
+<<<<<<< Updated upstream
    "velocidade": 123,
    "ttft": 1.09,
    "tempoFim": 21.41,
+=======
+   "velocidade": 110,
+   "ttft": 2.24,
+   "tempoFim": 22.49,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -12820,9 +15480,15 @@
    "contexto": 262144,
    "precoEntrada": 0.06,
    "precoSaida": 0.24,
+<<<<<<< Updated upstream
    "velocidade": 308,
    "ttft": 0.39,
    "tempoFim": 2.02,
+=======
+   "velocidade": 176,
+   "ttft": 0.82,
+   "tempoFim": 1.84,
+>>>>>>> Stashed changes
    "precoCache": 0.03,
    "custoTarefa": null,
    "custoIndice": null,
@@ -12892,9 +15558,15 @@
    "contexto": 1047576,
    "precoEntrada": 0.4,
    "precoSaida": 1.6,
+<<<<<<< Updated upstream
    "velocidade": 75,
    "ttft": 1.71,
    "tempoFim": 8.39,
+=======
+   "velocidade": 57,
+   "ttft": 1.9,
+   "tempoFim": 7.73,
+>>>>>>> Stashed changes
    "precoCache": 0.1,
    "custoTarefa": null,
    "custoIndice": null,
@@ -12931,9 +15603,15 @@
    "contexto": null,
    "precoEntrada": 0.3,
    "precoSaida": 1.2,
+<<<<<<< Updated upstream
    "velocidade": 127,
    "ttft": 1.01,
    "tempoFim": 20.63,
+=======
+   "velocidade": 104,
+   "ttft": 1.43,
+   "tempoFim": 20.61,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -12969,9 +15647,15 @@
    "contexto": 131072,
    "precoEntrada": 0.08,
    "precoSaida": 0.28,
+<<<<<<< Updated upstream
    "velocidade": 27,
    "ttft": 1.48,
    "tempoFim": 94.47,
+=======
+   "velocidade": 35,
+   "ttft": 0.7,
+   "tempoFim": 77.21,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -13079,9 +15763,15 @@
    "contexto": null,
    "precoEntrada": 0.075,
    "precoSaida": 0.2,
+<<<<<<< Updated upstream
    "velocidade": 35,
    "ttft": 0.89,
    "tempoFim": 15.26,
+=======
+   "velocidade": 29,
+   "ttft": 2.49,
+   "tempoFim": 14.65,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -13190,8 +15880,8 @@
    "contexto": 131072,
    "precoEntrada": 0.05,
    "precoSaida": 0.15,
-   "velocidade": null,
-   "ttft": null,
+   "velocidade": 78,
+   "ttft": 2.05,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -13302,9 +15992,15 @@
    "contexto": 256000,
    "precoEntrada": 2.5,
    "precoSaida": 10,
+<<<<<<< Updated upstream
    "velocidade": 65,
    "ttft": 1.74,
    "tempoFim": 9.42,
+=======
+   "velocidade": 54,
+   "ttft": 6.33,
+   "tempoFim": 9.51,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -13554,9 +16250,15 @@
    "contexto": 400000,
    "precoEntrada": 0.05,
    "precoSaida": 0.4,
+<<<<<<< Updated upstream
    "velocidade": 256,
    "ttft": 1.73,
    "tempoFim": 3.68,
+=======
+   "velocidade": 139,
+   "ttft": 1.51,
+   "tempoFim": 3.53,
+>>>>>>> Stashed changes
    "precoCache": 0.005,
    "custoTarefa": null,
    "custoIndice": null,
@@ -13631,9 +16333,15 @@
    "contexto": 131072,
    "precoEntrada": 0.06,
    "precoSaida": 0.15,
+<<<<<<< Updated upstream
    "velocidade": 21,
    "ttft": 0.86,
    "tempoFim": 121.63,
+=======
+   "velocidade": 38,
+   "ttft": 1.34,
+   "tempoFim": 106.83,
+>>>>>>> Stashed changes
    "precoCache": 0.015,
    "custoTarefa": null,
    "custoIndice": null,
@@ -14263,8 +16971,8 @@
    "contexto": 131072,
    "precoEntrada": 0.05,
    "precoSaida": 0.1,
-   "velocidade": null,
-   "ttft": null,
+   "velocidade": 115,
+   "ttft": 1,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -14336,11 +17044,19 @@
    "hf": "openai/gpt-oss-20b",
    "lancamento": "2025-08-05",
    "contexto": 131072,
+<<<<<<< Updated upstream
    "precoEntrada": 0.03,
    "precoSaida": 0.13,
    "velocidade": 196,
    "ttft": 0.77,
    "tempoFim": 13.55,
+=======
+   "precoEntrada": 0.17,
+   "precoSaida": 0.36,
+   "velocidade": 153,
+   "ttft": 1.15,
+   "tempoFim": 11.86,
+>>>>>>> Stashed changes
    "precoCache": 0.07,
    "custoTarefa": null,
    "custoIndice": null,
@@ -14522,9 +17238,15 @@
    "contexto": 128000,
    "precoEntrada": 0.15,
    "precoSaida": 0.6,
+<<<<<<< Updated upstream
    "velocidade": 88,
    "ttft": 1.78,
    "tempoFim": 7.46,
+=======
+   "velocidade": 69,
+   "ttft": 1.75,
+   "tempoFim": 7.32,
+>>>>>>> Stashed changes
    "precoCache": 0.075,
    "custoTarefa": null,
    "custoIndice": null,
@@ -14561,9 +17283,15 @@
    "contexto": 1047576,
    "precoEntrada": 0.1,
    "precoSaida": 0.4,
+<<<<<<< Updated upstream
    "velocidade": 335,
    "ttft": 0.94,
    "tempoFim": 2.43,
+=======
+   "velocidade": 188,
+   "ttft": 1.01,
+   "tempoFim": 2.5,
+>>>>>>> Stashed changes
    "precoCache": 0.025,
    "custoTarefa": null,
    "custoIndice": null,
@@ -14956,9 +17684,15 @@
    "contexto": null,
    "precoEntrada": 10,
    "precoSaida": 30,
+<<<<<<< Updated upstream
    "velocidade": 152,
    "ttft": 1.23,
    "tempoFim": 4.53,
+=======
+   "velocidade": 97,
+   "ttft": 1.21,
+   "tempoFim": 4.87,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -16074,9 +18808,15 @@
    "contexto": 16384,
    "precoEntrada": 0.07,
    "precoSaida": 0.14,
+<<<<<<< Updated upstream
    "velocidade": 42,
    "ttft": 2.41,
    "tempoFim": 14.18,
+=======
+   "velocidade": 39,
+   "ttft": 1.97,
+   "tempoFim": 14.26,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -18753,8 +21493,8 @@
    "contexto": null,
    "precoEntrada": 0.15,
    "precoSaida": 0.2,
-   "velocidade": null,
-   "ttft": null,
+   "velocidade": 102,
+   "ttft": 0.4,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -19526,9 +22266,15 @@
    "contexto": 400000,
    "precoEntrada": 1.25,
    "precoSaida": 10,
+<<<<<<< Updated upstream
    "velocidade": 127,
    "ttft": 5.86,
    "tempoFim": 9.79,
+=======
+   "velocidade": 102,
+   "ttft": 9.22,
+   "tempoFim": 11.03,
+>>>>>>> Stashed changes
    "precoCache": 0.13,
    "custoTarefa": null,
    "custoIndice": null,
@@ -19563,9 +22309,15 @@
    "contexto": 400000,
    "precoEntrada": 0.25,
    "precoSaida": 2,
+<<<<<<< Updated upstream
    "velocidade": 176,
    "ttft": 11.23,
    "tempoFim": 14.07,
+=======
+   "velocidade": 143,
+   "ttft": 9.92,
+   "tempoFim": 12.57,
+>>>>>>> Stashed changes
    "precoCache": 0.025,
    "custoTarefa": null,
    "custoIndice": null,
@@ -19600,9 +22352,15 @@
    "contexto": 400000,
    "precoEntrada": 1.75,
    "precoSaida": 14,
+<<<<<<< Updated upstream
    "velocidade": 127,
    "ttft": 67.51,
    "tempoFim": 71.45,
+=======
+   "velocidade": 71,
+   "ttft": 71.98,
+   "tempoFim": 66.07,
+>>>>>>> Stashed changes
    "precoCache": 0.17,
    "custoTarefa": null,
    "custoIndice": null,
@@ -19637,9 +22395,15 @@
    "contexto": 400000,
    "precoEntrada": 1.75,
    "precoSaida": 14,
+<<<<<<< Updated upstream
    "velocidade": 102,
    "ttft": 60.39,
    "tempoFim": 65.29,
+=======
+   "velocidade": 82,
+   "ttft": 44.98,
+   "tempoFim": 60.52,
+>>>>>>> Stashed changes
    "precoCache": 0.17,
    "custoTarefa": null,
    "custoIndice": null,
@@ -19887,9 +22651,15 @@
    "contexto": 262144,
    "precoEntrada": 0.63,
    "precoSaida": 3.5,
+<<<<<<< Updated upstream
    "velocidade": 106,
    "ttft": 2.65,
    "tempoFim": 28.31,
+=======
+   "velocidade": 80,
+   "ttft": 6.21,
+   "tempoFim": 28.41,
+>>>>>>> Stashed changes
    "precoCache": 0.19,
    "custoTarefa": null,
    "custoIndice": null,
@@ -19994,9 +22764,15 @@
    "contexto": null,
    "precoEntrada": 0,
    "precoSaida": 0,
+<<<<<<< Updated upstream
    "velocidade": 179,
    "ttft": 1.78,
    "tempoFim": 15.73,
+=======
+   "velocidade": 180,
+   "ttft": 2.73,
+   "tempoFim": 15.53,
+>>>>>>> Stashed changes
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
@@ -20629,8 +23405,13 @@
    "precoEntrada": 2,
    "precoSaida": 6,
    "velocidade": 42,
+<<<<<<< Updated upstream
    "ttft": 3.45,
    "tempoFim": 63.46,
+=======
+   "ttft": 5.7,
+   "tempoFim": 62.61,
+>>>>>>> Stashed changes
    "precoCache": 0.25,
    "custoTarefa": null,
    "custoIndice": null,
@@ -20742,9 +23523,15 @@
    "contexto": null,
    "precoEntrada": 0.1,
    "precoSaida": 0.4,
+<<<<<<< Updated upstream
    "velocidade": 244,
    "ttft": 1.76,
    "tempoFim": 12,
+=======
+   "velocidade": 233,
+   "ttft": 2.13,
+   "tempoFim": 11.44,
+>>>>>>> Stashed changes
    "precoCache": 0.01,
    "custoTarefa": null,
    "custoIndice": null,

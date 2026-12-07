@@ -1,5 +1,15 @@
 # Histórico
 
+## 0.13.2 — 07/12/2026
+
+Antecipa a mudança de campos da API da Artificial Analysis (aviso de "Deprecations" da documentação).
+
+- A AA passa a devolver `null` em `performance` (medianas) em **10/12/2026**; o campo novo é `performance_v3`. O endpoint grátis `/api/v2/language/models/free` já devolve os dois. Sem ajuste, velocidade e TTFT sumiriam do ranking e dos gráficos de velocidade.
+- `scripts/fontes/artificialanalysis.mjs` lê velocidade e TTFT de `performance_v3` (`mean_output_tokens_per_second`, `mean_time_to_first_token_seconds`) e usa o campo antigo só como reserva. São médias, não medianas, e a medição mudou: o TTFT do exemplo conferido caiu de 16,0 s para 9,3 s. Os números mudam de uma coleta para outra; não são erro.
+- O tempo de resposta total (cartão do modelo) não tem equivalente na v3: deixa de aparecer em 10/12 nos modelos que só tinham esse dado.
+- Também vale saber: a API v1 (`/api/data/v1/*`) devolve 410 em 16/12/2026; o projeto não a usa (já está na V2). `artificial_analysis_coding_index` e `agentic_index` vêm sempre nulos, e o projeto não os usa. Limite do plano grátis: 100 requisições por janela de 24 h (o projeto faz 2 por dia).
+- Teste novo: velocidade e TTFT vêm de `performance_v3`, com o campo antigo de reserva.
+
 ## 0.13.1 — 03/12/2026
 
 Tradução das notícias testada de verdade com a chave da NVIDIA NIM (`NVIDIA_API_KEY` no `.env`).
