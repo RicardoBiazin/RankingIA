@@ -1,7 +1,111 @@
 {
- "atualizadoEm": "2026-12-07",
+ "atualizadoEm": "2026-12-08",
  "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
  "itens": [
+  {
+   "id": "00e8920eed20",
+   "empresa": "Google",
+   "fonte": "Google DeepMind",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "data": "2026-12-08",
+   "titulo": "Nano Banana 3 brings precise creative control to your images",
+   "resumo": "",
+   "tituloPt": "Nano Banana 3 traz controle criativo preciso às suas imagens",
+   "resumoPt": "",
+   "traduzidoEm": "2026-12-08T21:05:01.777Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "2539737451c2",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "data": "2026-12-08",
+   "titulo": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "resumo": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+   "tituloPt": "Veja o que funcionou em 2026 antes de planejar 2027, com o Ask Advisor no Google Analytics",
+   "resumoPt": "Revise seus resultados de 2026 com o Ask Advisor no Google Analytics. Use insights conversacionais do Gemini para diagnosticar o desempenho. Obtenha os detalhes.",
+   "traduzidoEm": "2026-12-08T21:05:01.777Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "53c94efa1a6d",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+   "data": "2026-12-08",
+   "titulo": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+   "resumo": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the agent ever holding tool credentials.",
+   "tituloPt": "Implante agentes de IA com isolamento em camadas, governado por políticas, usando Strands Box no runtime do Amazon Bedrock AgentCore",
+   "resumoPt": "O Strands Box agora roda no Amazon Bedrock AgentCore, permitindo executar seu agente na mesma sandbox governada por políticas localmente e em produção. Este post explica como construir um agente com a CLI do AgentCore, testá-lo localmente, adicionar uma ferramenta do GitHub pelo gateway e implantá-lo no runtime do AgentCore — sem que o agente jamais detenha credenciais de ferramentas.",
+   "traduzidoEm": "2026-12-08T21:05:01.777Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "6beea8712156",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "data": "2026-12-08",
+   "titulo": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "resumo": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+   "tituloPt": "Crie e edite imagens na Busca com o Nano Banana 3, nosso melhor modelo de imagem até agora",
+   "resumoPt": "Crie e edite imagens na Busca do Google com o Nano Banana 3. Aproveite a edição precisa passo a passo e fundos transparentes. Veja as novidades.",
+   "traduzidoEm": "2026-12-08T21:05:01.777Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "9d8294588bf0",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "data": "2026-12-08",
+   "titulo": "Millennium expands access to OpenAI models and expertise",
+   "resumo": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "tituloPt": "Millennium amplia acesso a modelos e expertise da OpenAI",
+   "resumoPt": "A Millennium está ampliando o acesso ao ChatGPT e ao Codex sob um acordo de vários anos. Engenheiros da OpenAI continuarão trabalhando com as equipes da empresa de investimentos.",
+   "traduzidoEm": "2026-12-08T21:05:01.777Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "c53accaae750",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+   "data": "2026-12-08",
+   "titulo": "How CentralSquare builds and tests software with AI-driven development",
+   "resumo": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
+   "tituloPt": "Como a CentralSquare cria e testa software com desenvolvimento orientado por IA",
+   "resumoPt": "A CentralSquare Technologies aplicou o Ciclo de Vida de Desenvolvimento Orientado por IA em cinco workshops práticos da AWS, utilizando Kiro e Claude Code com modelos Claude da Anthropic no Amazon Bedrock. Conheça as práticas que suas equipes de engenharia usaram para levar a IA ao trabalho real e onde a abordagem não se encaixou.",
+   "traduzidoEm": "2026-12-08T21:05:01.777Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "cc87b25e8611",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "data": "2026-12-08",
+   "titulo": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "resumo": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "tituloPt": "Perplexity constrói e protege busca de IA com Codex e Daybreak",
+   "resumoPt": "Veja como os usuários da Perplexity realizam tarefas complexas com GPT-6 Astra e GPT-6 Sol, enquanto seus engenheiros desenvolvem software com Codex e Daybreak.",
+   "traduzidoEm": "2026-12-08T21:05:01.777Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "f86062a39cd2",
+   "empresa": "NVIDIA",
+   "fonte": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "data": "2026-12-08",
+   "titulo": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "resumo": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations…",
+   "tituloPt": "Perplexity Computer roda em Computação Acelerada da NVIDIA, acelerando a produtividade na NVIDIA",
+   "resumoPt": "A Perplexity está estendendo agentes da nuvem para as máquinas locais dos usuários com o Perplexity Computer, que roda em computação acelerada da NVIDIA e nos modelos abertos Nemotron da NVIDIA. Dentro da NVIDIA, a plataforma de agentes da Perplexity ajuda as equipes a trabalhar de forma mais rápida e precisa ao conectar conhecimento interno com pesquisas externas, desde operações de campo e estratégia executiva até conformidade de cookies e operações…",
+   "traduzidoEm": "2026-12-08T21:05:01.777Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
   {
    "id": "0dd02ee288d1",
    "empresa": "Amazon",
@@ -29,6 +133,19 @@
    "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
   },
   {
+   "id": "66544c793cf5",
+   "empresa": "Cohere",
+   "fonte": "Cohere",
+   "url": "https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers",
+   "data": "2026-12-07",
+   "titulo": "How Cohere’s open models help Lemy support frontline workers",
+   "resumo": "Discover how Lemmy pairs Cohere’s open models, Embed, and Rerank to help frontline caseworkers find trusted community resources in seconds.",
+   "tituloPt": "Como os modelos abertos da Cohere ajudam a Lemy a apoiar trabalhadores da linha de frente",
+   "resumoPt": "Descubra como a Lemmy combina os modelos abertos da Cohere, Embed e Rerank para ajudar assistentes sociais da linha de frente a encontrar recursos comunitários confiáveis em segundos.",
+   "traduzidoEm": "2026-12-08T21:05:01.777Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
    "id": "94c7aac9f8a0",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
@@ -39,6 +156,19 @@
    "tituloPt": "Apresentando recursos de treinamento, implantação de modelos e observabilidade para SageMaker HyperPod EKS no SageMaker Studio",
    "resumoPt": "O Amazon SageMaker HyperPod agora traz envio de jobs de treinamento, implantação de modelos e observabilidade para o Amazon SageMaker Studio. Cientistas de dados podem enviar jobs de treinamento PyTorch e Ray, implantar modelos e diagnosticar cargas de trabalho por meio de formulários de página única e métricas e logs incorporados, sem escrever manifestos do Kubernetes ou executar comandos kubectl.",
    "traduzidoEm": "2026-12-07T22:21:21.623Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "a309e17eedca",
+   "empresa": "Cohere",
+   "fonte": "Cohere",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "data": "2026-12-07",
+   "titulo": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "resumo": "Cohere Transcribe 2 has the lowest English word error rate of any open-weight model as of December 2026. It now comes with a 450M Nano model and word-level timestamps.",
+   "tituloPt": "Cohere Transcribe 2: Reconhecimento de Fala de Pesos Abertos",
+   "resumoPt": "O Cohere Transcribe 2 apresenta a menor taxa de erro de palavras em inglês de qualquer modelo de pesos abertos até dezembro de 2026. Agora vem com um modelo Nano de 450M e timestamps no nível de palavra.",
+   "traduzidoEm": "2026-12-08T21:05:01.777Z",
    "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
@@ -79,6 +209,19 @@
    "resumoPt": "O Commonwealth Bank of Australia e o AWS Generative AI Innovation Center construíram o CommDataIQ, um aplicativo de linhagem de dados agente no Amazon Bedrock AgentCore e Amazon Neptune Analytics. Ele responde a perguntas em linguagem natural sobre o patrimônio de dados do banco e simula impactos downstream em segundos, reduzindo o tempo de análise de impacto em mais de 50%.",
    "traduzidoEm": "2026-12-07T18:01:23.641Z",
    "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "f54128ca3bfc",
+   "empresa": "NVIDIA",
+   "fonte": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "data": "2026-12-07",
+   "titulo": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "resumo": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]",
+   "tituloPt": "Modelos Abertos da NVIDIA Convidam Pesquisadores a Inovar em Diversas Áreas",
+   "resumoPt": "Pesquisadores são os mais bem preparados para resolver problemas que há muito tempo desafiam suas áreas. Na NeurIPS, uma das principais conferências de aprendizado de máquina do mundo, a NVIDIA está fornecendo aos pesquisadores modelos abertos que eles podem possuir e adaptar para enfrentar esses desafios. A conferência ocorre até sábado, 12 de dezembro, em Sydney, com eventos satélite em Atlanta […]",
+   "traduzidoEm": "2026-12-08T21:05:01.777Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
    "id": "819f28e69b8a",
@@ -143,6 +286,19 @@
    "tituloPt": "Monitorar o uso e a adoção do AWS Quick e do Kiro em toda a organização",
    "resumoPt": "O AWS Quick fornece conjuntos de dados de uso nativos que registram quem usa o Quick e o Kiro, quanto e para onde vão as horas dos agentes. Esta postagem mostra como configurar os quatro conjuntos de dados de uso, fazer perguntas sobre eles em linguagem simples, controlar quem pode lê-los e estendê-los com o Kiro e dados organizacionais.",
    "traduzidoEm": "2026-12-04T17:36:15.311Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "f621337983d6",
+   "empresa": "Cohere",
+   "fonte": "Cohere",
+   "url": "https://cohere.com/blog/the-cohere-effect",
+   "data": "2026-12-04",
+   "titulo": "Cohere's Open Science Approach to Human-Centered AI",
+   "resumo": "Discover how Cohere's open science empowers researchers to build AI that understands human expression. Join the movement shaping AI's future.",
+   "tituloPt": "Abordagem de Ciência Aberta da Cohere para IA Centrada no Humano",
+   "resumoPt": "Descubra como a ciência aberta da Cohere capacita pesquisadores a construir IA que compreende a expressão humana. Junte-se ao movimento que molda o futuro da IA.",
+   "traduzidoEm": "2026-12-08T21:05:01.777Z",
    "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {

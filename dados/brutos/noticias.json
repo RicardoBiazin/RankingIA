@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-07T22:21:11.864Z",
+ "coletadoEm": "2026-12-08T21:03:53.266Z",
  "fontes": [
   {
    "id": "openai",
@@ -45,10 +45,28 @@
   {
    "id": "cohere",
    "ok": true,
-   "n": 1
+   "n": 3
   }
  ],
  "itens": [
+  {
+   "id": "cc87b25e8611",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "titulo": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "resumo": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "data": "2026-12-08"
+  },
+  {
+   "id": "9d8294588bf0",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "titulo": "Millennium expands access to OpenAI models and expertise",
+   "resumo": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "data": "2026-12-08"
+  },
   {
    "id": "819f28e69b8a",
    "empresa": "OpenAI",
@@ -122,24 +140,6 @@
    "data": "2026-12-02"
   },
   {
-   "id": "a7ba952ed867",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "titulo": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "resumo": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-   "data": "2026-12-02"
-  },
-  {
-   "id": "97eeb16efc6f",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-   "titulo": "Joint statement on transition to post-quantum cryptography",
-   "resumo": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-   "data": "2026-12-02"
-  },
-  {
    "id": "e60e38ec0b08",
    "empresa": "Anthropic",
    "fonte": "Anthropic",
@@ -183,6 +183,15 @@
    "titulo": "AI for Science expands to foundations and institutions",
    "resumo": "We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program.",
    "data": "2026-10-28"
+  },
+  {
+   "id": "00e8920eed20",
+   "empresa": "Google",
+   "fonte": "Google DeepMind",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "titulo": "Nano Banana 3 brings precise creative control to your images",
+   "resumo": "",
+   "data": "2026-12-08"
   },
   {
    "id": "5568840391b0",
@@ -230,13 +239,22 @@
    "data": "2026-11-18"
   },
   {
-   "id": "10efd2d033fa",
+   "id": "6beea8712156",
    "empresa": "Google",
-   "fonte": "Google DeepMind",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-   "titulo": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-   "resumo": "",
-   "data": "2026-11-18"
+   "fonte": "Google AI",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "titulo": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "resumo": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+   "data": "2026-12-08"
+  },
+  {
+   "id": "2539737451c2",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "titulo": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "resumo": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+   "data": "2026-12-08"
   },
   {
    "id": "be4a6b22ba43",
@@ -291,24 +309,6 @@
    "titulo": "We're rolling out a new model training control for Search Services History.",
    "resumo": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
    "data": "2026-11-30"
-  },
-  {
-   "id": "8d6c7c64bc85",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-   "titulo": "How Gemini is changing the game for Golden State's organization and fans.",
-   "resumo": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "c5903c8754bb",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-   "titulo": "A more tailored Google Search that’s uniquely yours",
-   "resumo": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-   "data": "2026-11-23"
   },
   {
    "id": "acaf4ff00d77",
@@ -383,6 +383,24 @@
    "data": "2026-10-22"
   },
   {
+   "id": "f86062a39cd2",
+   "empresa": "NVIDIA",
+   "fonte": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "titulo": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "resumo": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations…",
+   "data": "2026-12-08"
+  },
+  {
+   "id": "f54128ca3bfc",
+   "empresa": "NVIDIA",
+   "fonte": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "titulo": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "resumo": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]",
+   "data": "2026-12-07"
+  },
+  {
    "id": "2823d63cdd31",
    "empresa": "NVIDIA",
    "fonte": "NVIDIA",
@@ -416,24 +434,6 @@
    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
    "titulo": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
    "resumo": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
-   "data": "2026-12-01"
-  },
-  {
-   "id": "a61e7c3cf3ea",
-   "empresa": "NVIDIA",
-   "fonte": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-   "titulo": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-   "resumo": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
-   "data": "2026-12-01"
-  },
-  {
-   "id": "911b0a352e69",
-   "empresa": "NVIDIA",
-   "fonte": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-   "titulo": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-   "resumo": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]",
    "data": "2026-12-01"
   },
   {
@@ -482,6 +482,24 @@
    "data": "2026-11-09"
   },
   {
+   "id": "c53accaae750",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+   "titulo": "How CentralSquare builds and tests software with AI-driven development",
+   "resumo": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
+   "data": "2026-12-08"
+  },
+  {
+   "id": "53c94efa1a6d",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+   "titulo": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+   "resumo": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the agent ever holding tool credentials.",
+   "data": "2026-12-08"
+  },
+  {
    "id": "94c7aac9f8a0",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
@@ -500,31 +518,31 @@
    "data": "2026-12-07"
   },
   {
-   "id": "3d2a64adbcb0",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
-   "titulo": "Unify multi-service authentication for AI agents with AgentCore Gateway",
-   "resumo": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
-   "data": "2026-12-07"
-  },
-  {
-   "id": "dd1b91e8176a",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
-   "titulo": "How Commonwealth Bank of Australia built agentic data lineage",
-   "resumo": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%.",
-   "data": "2026-12-07"
-  },
-  {
-   "id": "074991d4c711",
+   "id": "a309e17eedca",
    "empresa": "Cohere",
    "fonte": "Cohere",
-   "url": "https://cohere.com/blog/video-intelligence-preview",
-   "titulo": "Introducing Video Intelligence in Compass",
-   "resumo": "Make recorded meetings, training videos, and media archives searchable with Video Intelligence in Compass, now available in Private Preview.",
-   "data": "2026-11-16"
+   "url": "https://cohere.com/blog/transcribe-2",
+   "titulo": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "resumo": "Cohere Transcribe 2 has the lowest English word error rate of any open-weight model as of December 2026. It now comes with a 450M Nano model and word-level timestamps.",
+   "data": "2026-12-07"
+  },
+  {
+   "id": "66544c793cf5",
+   "empresa": "Cohere",
+   "fonte": "Cohere",
+   "url": "https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers",
+   "titulo": "How Cohere’s open models help Lemy support frontline workers",
+   "resumo": "Discover how Lemmy pairs Cohere’s open models, Embed, and Rerank to help frontline caseworkers find trusted community resources in seconds.",
+   "data": "2026-12-07"
+  },
+  {
+   "id": "f621337983d6",
+   "empresa": "Cohere",
+   "fonte": "Cohere",
+   "url": "https://cohere.com/blog/the-cohere-effect",
+   "titulo": "Cohere's Open Science Approach to Human-Centered AI",
+   "resumo": "Discover how Cohere's open science empowers researchers to build AI that understands human expression. Join the movement shaping AI's future.",
+   "data": "2026-12-04"
   }
  ]
 }
