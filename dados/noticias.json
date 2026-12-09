@@ -1,7 +1,98 @@
 {
- "atualizadoEm": "2026-12-08",
+ "atualizadoEm": "2026-12-09",
  "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
  "itens": [
+  {
+   "id": "12d6816efd73",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+   "data": "2026-12-09",
+   "titulo": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+   "resumo": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
+   "tituloPt": "AgentCore payments agora suporta comércio agentico, com Stripe, PayPal e Amazon Pay",
+   "resumoPt": "O AgentCore payments, uma capacidade do Amazon Bedrock AgentCore, agora suporta comércio agentico. Comerciantes podem criar agentes de compras que concluem uma venda dentro de uma janela de chat, com Stripe, PayPal e Amazon Pay no lançamento, enquanto o comprador aprova cada cobrança.",
+   "traduzidoEm": "2026-12-09T23:50:58.989Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "3c6f4e392762",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "data": "2026-12-09",
+   "titulo": "We’re co-designing an AI research assistant for policymakers.",
+   "resumo": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+   "tituloPt": "Estamos co-projetando um assistente de pesquisa de IA para formuladores de políticas.",
+   "resumoPt": "O Google está co-projetando o Policy Compass, um assistente de IA para ajudar formuladores de políticas a testar políticas preliminares na África do Sul. Obtenha os detalhes.",
+   "traduzidoEm": "2026-12-09T23:50:58.989Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "550e879ddd76",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "data": "2026-12-09",
+   "titulo": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "resumo": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "tituloPt": "OpenAI e Moonshot fazem parceria para introduzir intervenções mais precoces para ajudar a prevenir danos relacionados à violência",
+   "resumoPt": "Saiba como a OpenAI e a Moonshot estão fortalecendo as salvaguardas do ChatGPT com avisos no chat e pausas temporárias de conta para ajudar a prevenir danos relacionados à violência.",
+   "traduzidoEm": "2026-12-09T23:50:58.989Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "ac9c450dc8df",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+   "data": "2026-12-09",
+   "titulo": "Enable safe agentic payments through your agent with AgentCore payments",
+   "resumo": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
+   "tituloPt": "Habilite pagamentos agenticos seguros por meio do seu agente com AgentCore payments",
+   "resumoPt": "O Amazon Bedrock AgentCore payments traz checkout agentico para seu agente de compras. Adicione pagamentos via Stripe, PayPal e Amazon Pay por meio de uma única API, com aprovação do comprador hospedada, mandatos assinados e observabilidade integrada, para que seu agente possa concluir uma compra na mesma conversa.",
+   "traduzidoEm": "2026-12-09T23:50:58.989Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "cb517d005a38",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "data": "2026-12-09",
+   "titulo": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "resumo": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "tituloPt": "Como a Mazda e a OpenAI estão repensando o design automotivo com a Astra",
+   "resumoPt": "A Mazda e a OpenAI exploram agentes de IA para design automotivo, usando simulações para testar componentes de colisão, melhorar a aerodinâmica e orientar pesquisas futuras.",
+   "traduzidoEm": "2026-12-09T23:50:58.989Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "e76431827bf2",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "data": "2026-12-09",
+   "titulo": "How much water and electricity does AI use?",
+   "resumo": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "tituloPt": "Quanta água e eletricidade a IA consome?",
+   "resumoPt": "Nova pesquisa estima a energia, água e emissões usadas para responder a consultas do ChatGPT e do Codex. Explore os resultados, a metodologia e os limites.",
+   "traduzidoEm": "2026-12-09T23:50:58.989Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "ede7fc8631d5",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "data": "2026-12-09",
+   "titulo": "Try your Google AI Ultra plan in eligible coding agents",
+   "resumo": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "tituloPt": "Experimente seu plano Google AI Ultra em agentes de codificação elegíveis",
+   "resumoPt": "Use seu plano Google AI Ultra com o Gemini 4 no Amp, fx da Vercel, Hermes Agent, omp, OpenClaw, OpenCode e Pi.",
+   "traduzidoEm": "2026-12-09T23:50:58.989Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
   {
    "id": "00e8920eed20",
    "empresa": "Google",
@@ -29,6 +120,19 @@
    "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
+   "id": "32a73805d662",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "data": "2026-12-08",
+   "titulo": "Scaling a coordinated response to critical vulnerabilities",
+   "resumo": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "tituloPt": "Escalando uma resposta coordenada a vulnerabilidades críticas",
+   "resumoPt": "Saiba como a OpenAI usa o Codex para coordenar a resposta a vulnerabilidades, avaliar riscos em produtos de software e testar defesas antes que patches estejam disponíveis.",
+   "traduzidoEm": "2026-12-09T23:50:58.989Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
    "id": "53c94efa1a6d",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
@@ -39,6 +143,19 @@
    "tituloPt": "Implante agentes de IA com isolamento em camadas, governado por políticas, usando Strands Box no runtime do Amazon Bedrock AgentCore",
    "resumoPt": "O Strands Box agora roda no Amazon Bedrock AgentCore, permitindo executar seu agente na mesma sandbox governada por políticas localmente e em produção. Este post explica como construir um agente com a CLI do AgentCore, testá-lo localmente, adicionar uma ferramenta do GitHub pelo gateway e implantá-lo no runtime do AgentCore — sem que o agente jamais detenha credenciais de ferramentas.",
    "traduzidoEm": "2026-12-08T21:05:01.777Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "631506c48efc",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+   "data": "2026-12-08",
+   "titulo": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+   "resumo": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
+   "tituloPt": "O caminho da Odyssey para inferência de modelo de mundo em tempo real no Amazon EC2 P6-B200",
+   "resumoPt": "Modelos de mundo exigem inferência em tempo real, tornando a latência uma restrição de produto. Saiba como a Odyssey, trabalhando com a Engenharia de Implantação Avançada da AWS, fechou a lacuna de desempenho ao migrar a inferência de modelo de mundo em tempo real da NVIDIA H100 para a NVIDIA B200 em instâncias Amazon EC2 P6-B200, melhorando o ganho de velocidade da Blackwell sobre a Hopper de 1,6x para 2,1x.",
+   "traduzidoEm": "2026-12-09T23:50:58.989Z",
    "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
@@ -65,6 +182,19 @@
    "tituloPt": "Millennium amplia acesso a modelos e expertise da OpenAI",
    "resumoPt": "A Millennium está ampliando o acesso ao ChatGPT e ao Codex sob um acordo de vários anos. Engenheiros da OpenAI continuarão trabalhando com as equipes da empresa de investimentos.",
    "traduzidoEm": "2026-12-08T21:05:01.777Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "a21cba70c33b",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+   "data": "2026-12-08",
+   "titulo": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+   "resumo": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
+   "tituloPt": "Obtenha transcrições em segundos com a nova API síncrona do Amazon Transcribe",
+   "resumoPt": "O Amazon Transcribe agora oferece uma API de transcrição síncrona, a TranscribeAudio. Envie um arquivo de áudio completo em uma única solicitação e receba a transcrição completa de volta em uma única resposta em segundos, com precisão em nível de lote e sem trabalho para iniciar, sem status para consultar e sem conexão de streaming para gerenciar.",
+   "traduzidoEm": "2026-12-09T23:50:58.989Z",
    "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {

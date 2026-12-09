@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-08T21:03:53.266Z",
+ "coletadoEm": "2026-12-09T23:49:56.164Z",
  "fontes": [
   {
    "id": "openai",
@@ -49,6 +49,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "550e879ddd76",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "titulo": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "resumo": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "data": "2026-12-09"
+  },
+  {
+   "id": "cb517d005a38",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "titulo": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "resumo": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "data": "2026-12-09"
+  },
+  {
+   "id": "e76431827bf2",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "titulo": "How much water and electricity does AI use?",
+   "resumo": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "data": "2026-12-09"
+  },
+  {
+   "id": "32a73805d662",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "titulo": "Scaling a coordinated response to critical vulnerabilities",
+   "resumo": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "data": "2026-12-08"
+  },
   {
    "id": "cc87b25e8611",
    "empresa": "OpenAI",
@@ -102,42 +138,6 @@
    "titulo": "How we measure alignment",
    "resumo": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
    "data": "2026-12-03"
-  },
-  {
-   "id": "cf4c73d79350",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/intuit",
-   "titulo": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "resumo": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-   "data": "2026-12-03"
-  },
-  {
-   "id": "66a22631f353",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/pillsbury",
-   "titulo": "Pillsbury is rethinking access to its collective legal knowledge",
-   "resumo": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-   "data": "2026-12-03"
-  },
-  {
-   "id": "f2921a416040",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "titulo": "The demand for frontier intelligence",
-   "resumo": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "data": "2026-12-02"
-  },
-  {
-   "id": "94e1925493f4",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/leave-a-nest",
-   "titulo": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "resumo": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-   "data": "2026-12-02"
   },
   {
    "id": "e60e38ec0b08",
@@ -239,6 +239,24 @@
    "data": "2026-11-18"
   },
   {
+   "id": "ede7fc8631d5",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "titulo": "Try your Google AI Ultra plan in eligible coding agents",
+   "resumo": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "data": "2026-12-09"
+  },
+  {
+   "id": "3c6f4e392762",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "titulo": "We’re co-designing an AI research assistant for policymakers.",
+   "resumo": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+   "data": "2026-12-09"
+  },
+  {
    "id": "6beea8712156",
    "empresa": "Google",
    "fonte": "Google AI",
@@ -291,24 +309,6 @@
    "titulo": "3 Gemini holiday trends — and prompts to try",
    "resumo": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
    "data": "2026-12-03"
-  },
-  {
-   "id": "8aca65860ea3",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-   "titulo": "How agents are reshaping software engineering",
-   "resumo": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-   "data": "2026-11-30"
-  },
-  {
-   "id": "35b69391322d",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-   "titulo": "We're rolling out a new model training control for Search Services History.",
-   "resumo": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-   "data": "2026-11-30"
   },
   {
    "id": "acaf4ff00d77",
@@ -482,40 +482,40 @@
    "data": "2026-11-09"
   },
   {
-   "id": "c53accaae750",
+   "id": "ac9c450dc8df",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
-   "titulo": "How CentralSquare builds and tests software with AI-driven development",
-   "resumo": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+   "titulo": "Enable safe agentic payments through your agent with AgentCore payments",
+   "resumo": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
+   "data": "2026-12-09"
+  },
+  {
+   "id": "12d6816efd73",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+   "titulo": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+   "resumo": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
+   "data": "2026-12-09"
+  },
+  {
+   "id": "631506c48efc",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+   "titulo": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+   "resumo": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
    "data": "2026-12-08"
   },
   {
-   "id": "53c94efa1a6d",
+   "id": "a21cba70c33b",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
-   "titulo": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
-   "resumo": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the agent ever holding tool credentials.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+   "titulo": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+   "resumo": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
    "data": "2026-12-08"
-  },
-  {
-   "id": "94c7aac9f8a0",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
-   "titulo": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
-   "resumo": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
-   "data": "2026-12-07"
-  },
-  {
-   "id": "0dd02ee288d1",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
-   "titulo": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
-   "resumo": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-up turn from cache at sub-millisecond latency.",
-   "data": "2026-12-07"
   },
   {
    "id": "a309e17eedca",
