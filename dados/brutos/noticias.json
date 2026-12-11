@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-09T23:49:56.164Z",
+ "coletadoEm": "2026-12-11T02:13:52.712Z",
  "fontes": [
   {
    "id": "openai",
@@ -49,6 +49,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "6038bf24f14a",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "titulo": "Investing in San Francisco",
+   "resumo": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+   "data": "2026-12-10"
+  },
+  {
+   "id": "26704865ba4f",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "titulo": "Honoring human rights defenders",
+   "resumo": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "data": "2026-12-10"
+  },
+  {
+   "id": "869e6acd58c4",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "titulo": "Additional privacy information for Australian users",
+   "resumo": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "data": "2026-12-10"
+  },
+  {
+   "id": "f21ee4ef23ad",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "titulo": "Reconstructing molecular structures with AI",
+   "resumo": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+   "data": "2026-12-10"
+  },
   {
    "id": "550e879ddd76",
    "empresa": "OpenAI",
@@ -104,40 +140,13 @@
    "data": "2026-12-08"
   },
   {
-   "id": "819f28e69b8a",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "titulo": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "resumo": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-   "data": "2026-12-05"
-  },
-  {
-   "id": "9d2088865661",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/expanding-ai-access-california-government",
-   "titulo": "Expanding AI access for California’s public servants",
-   "resumo": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-   "data": "2026-12-04"
-  },
-  {
-   "id": "6c7d117aaa8b",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-   "titulo": "Sierra completes 3 months of work in 2 days with Codex",
-   "resumo": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-   "data": "2026-12-04"
-  },
-  {
-   "id": "ec02305e0a9f",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "titulo": "How we measure alignment",
-   "resumo": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-   "data": "2026-12-03"
+   "id": "27d1cb96a513",
+   "empresa": "Anthropic",
+   "fonte": "Anthropic",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "titulo": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "resumo": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+   "data": "2026-12-10"
   },
   {
    "id": "e60e38ec0b08",
@@ -176,13 +185,22 @@
    "data": "2026-11-10"
   },
   {
-   "id": "ad10900db6cd",
-   "empresa": "Anthropic",
-   "fonte": "Anthropic",
-   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-   "titulo": "AI for Science expands to foundations and institutions",
-   "resumo": "We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program.",
-   "data": "2026-10-28"
+   "id": "1bfd07aab824",
+   "empresa": "Google",
+   "fonte": "Google DeepMind",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "titulo": "Accurate, robust transcription for real-world audio",
+   "resumo": "",
+   "data": "2026-12-10"
+  },
+  {
+   "id": "59e896b56ef6",
+   "empresa": "Google",
+   "fonte": "Google DeepMind",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "titulo": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "resumo": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "data": "2026-12-10"
   },
   {
    "id": "00e8920eed20",
@@ -221,22 +239,40 @@
    "data": "2026-11-24"
   },
   {
-   "id": "9dddeb89e408",
+   "id": "d6611e3edd57",
    "empresa": "Google",
-   "fonte": "Google DeepMind",
-   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "titulo": "Finding faster quantum algorithms with agents and formal verification",
-   "resumo": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-   "data": "2026-11-23"
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "titulo": "New updates to SynthID Detector",
+   "resumo": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+   "data": "2026-12-10"
   },
   {
-   "id": "0c3c8b23c6ca",
+   "id": "6f49eb95de11",
    "empresa": "Google",
-   "fonte": "Google DeepMind",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-   "titulo": "Introducing Gemini 4 Neon",
-   "resumo": "",
-   "data": "2026-11-18"
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "titulo": "Playground is expanding to more countries and languages around the world.",
+   "resumo": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+   "data": "2026-12-10"
+  },
+  {
+   "id": "e3583bb0345f",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "titulo": "Search Live adds new visual responses for your voice conversations.",
+   "resumo": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+   "data": "2026-12-10"
+  },
+  {
+   "id": "3f30a6934e72",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "titulo": "Our work with the Farm Bureau to support U.S. farmers",
+   "resumo": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+   "data": "2026-12-10"
   },
   {
    "id": "ede7fc8631d5",
@@ -273,42 +309,6 @@
    "titulo": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
    "resumo": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
    "data": "2026-12-08"
-  },
-  {
-   "id": "be4a6b22ba43",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-   "titulo": "Join Google and Kaggle’s new AI Evaluation Intensive",
-   "resumo": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-   "data": "2026-12-07"
-  },
-  {
-   "id": "cc1f9018dde7",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "titulo": "Introducing mid-conversation instructions in the Gemini API",
-   "resumo": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-   "data": "2026-12-03"
-  },
-  {
-   "id": "37e2b0d2c2bf",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-   "titulo": "The latest AI news we announced in November 2026",
-   "resumo": "Here are Google’s latest AI updates from November 2026",
-   "data": "2026-12-03"
-  },
-  {
-   "id": "7269235ed2cd",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-   "titulo": "3 Gemini holiday trends — and prompts to try",
-   "resumo": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-   "data": "2026-12-03"
   },
   {
    "id": "acaf4ff00d77",
@@ -437,6 +437,24 @@
    "data": "2026-12-01"
   },
   {
+   "id": "d152f12b738f",
+   "empresa": "Microsoft",
+   "fonte": "Microsoft AI",
+   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/government/2026/12/08/frontier-transformation-in-local-government-the-city-of-barrie/",
+   "titulo": "Frontier Transformation in local government: The City of Barrie",
+   "resumo": "The City of Barrie is transforming local government with Microsoft Copilot and AI agents, empowering employees to work more efficiently, improve resident services, and innovate responsibly despite tight budgets. The post Frontier Transformation in local government: The City of Barrie appeared first on The Microsoft Cloud Blog .",
+   "data": "2026-12-08"
+  },
+  {
+   "id": "926ef7e1e573",
+   "empresa": "Microsoft",
+   "fonte": "Microsoft AI",
+   "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+   "titulo": "AI safety can’t wait—We need bold action now to protect the public",
+   "resumo": "Microsoft outlines five urgent steps to strengthen AI safety, prevent misuse, advance regulation, and protect the public through global collaboration. The post AI safety can’t wait—We need bold action now to protect the public appeared first on The Microsoft Cloud Blog .",
+   "data": "2026-12-08"
+  },
+  {
    "id": "666738e2450b",
    "empresa": "Microsoft",
    "fonte": "Microsoft AI",
@@ -464,67 +482,40 @@
    "data": "2026-11-12"
   },
   {
-   "id": "e14c223c89af",
-   "empresa": "Microsoft",
-   "fonte": "Microsoft AI",
-   "url": "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/",
-   "titulo": "Scaling AI value without losing control: Lessons from Frontier Firms",
-   "resumo": "Results are widespread. Value at scale is not, and that gap is what this year’s research from IDC, commissioned by Microsoft, set out to explain. In our fourth year commissioning IDC, more than 5,200 senior IT and business leaders across 28 industries shared what it takes to maximize value as AI scales.",
-   "data": "2026-11-12"
-  },
-  {
-   "id": "edcc8bbe2e16",
-   "empresa": "Microsoft",
-   "fonte": "Microsoft AI",
-   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/11/09/introducing-frontier-accelerate-one-microsoft-path-to-expertise-investments-and-skills/",
-   "titulo": "Introducing Frontier Accelerate: One Microsoft path to expertise, investments, and skills",
-   "resumo": "Frontier Accelerate brings Microsoft expertise, investments, and skilling together in one package to help you scale AI with confidence. The post Introducing Frontier Accelerate: One Microsoft path to expertise, investments, and skills appeared first on The Microsoft Cloud Blog .",
-   "data": "2026-11-09"
-  },
-  {
-   "id": "ac9c450dc8df",
+   "id": "2153fe773f71",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
-   "titulo": "Enable safe agentic payments through your agent with AgentCore payments",
-   "resumo": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
-   "data": "2026-12-09"
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+   "titulo": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+   "resumo": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security and observability behind it.",
+   "data": "2026-12-10"
   },
   {
-   "id": "12d6816efd73",
+   "id": "77cc7d58d52d",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
-   "titulo": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
-   "resumo": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
-   "data": "2026-12-09"
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+   "titulo": "Build conversational voice agents on WebRTC with Amazon IVS",
+   "resumo": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and connects to Nova 2.5 Sonic through Amazon Bedrock to deliver low-latency, real-time conversations.",
+   "data": "2026-12-10"
   },
   {
-   "id": "631506c48efc",
+   "id": "7304657e771d",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
-   "titulo": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
-   "resumo": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
-   "data": "2026-12-08"
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+   "titulo": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+   "resumo": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to the next. See why a small team chose a managed memory service, how Genie loads memory before each turn, and the results after launching to every user.",
+   "data": "2026-12-10"
   },
   {
-   "id": "a21cba70c33b",
+   "id": "4fa88c9854e9",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
-   "titulo": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
-   "resumo": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
-   "data": "2026-12-08"
-  },
-  {
-   "id": "a309e17eedca",
-   "empresa": "Cohere",
-   "fonte": "Cohere",
-   "url": "https://cohere.com/blog/transcribe-2",
-   "titulo": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-   "resumo": "Cohere Transcribe 2 has the lowest English word error rate of any open-weight model as of December 2026. It now comes with a 450M Nano model and word-level timestamps.",
-   "data": "2026-12-07"
+   "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+   "titulo": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+   "resumo": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt, tool, or model change fixed them.",
+   "data": "2026-12-10"
   },
   {
    "id": "66544c793cf5",
@@ -533,6 +524,15 @@
    "url": "https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers",
    "titulo": "How Cohere’s open models help Lemy support frontline workers",
    "resumo": "Discover how Lemmy pairs Cohere’s open models, Embed, and Rerank to help frontline caseworkers find trusted community resources in seconds.",
+   "data": "2026-12-07"
+  },
+  {
+   "id": "a309e17eedca",
+   "empresa": "Cohere",
+   "fonte": "Cohere",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "titulo": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "resumo": "Cohere Transcribe 2 has the lowest English word error rate of any open-weight model as of December 2026. It now comes with a 450M Nano model and word-level timestamps.",
    "data": "2026-12-07"
   },
   {
