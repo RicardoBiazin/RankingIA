@@ -1,7 +1,59 @@
 {
- "atualizadoEm": "2026-12-11",
+ "atualizadoEm": "2026-12-12",
  "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
  "itens": [
+  {
+   "id": "34019ad79910",
+   "empresa": "Google",
+   "fonte": "Google DeepMind",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "data": "2026-12-11",
+   "titulo": "Easing power grid congestion",
+   "resumo": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "tituloPt": "Aliviando a congestão da rede elétrica",
+   "resumoPt": "O CANOS-PST e o CANOS-Switch ajudam operadores de rede a aliviar a congestão da rede elétrica em milissegundos.",
+   "traduzidoEm": "2026-12-12T02:02:29.083Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "3a577c7284ec",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+   "data": "2026-12-11",
+   "titulo": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+   "resumo": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
+   "tituloPt": "Apresentando os Agentes Gerenciados da Claude para o Amazon Bedrock (prévia)",
+   "resumoPt": "Os Agentes Gerenciados da Claude para o Amazon Bedrock estão agora em prévia. O loop de agente gerenciado da Anthropic é executado como um serviço da AWS: as chamadas de modelo são realizadas sob uma função IAM na sua conta, as ferramentas rodam em um ambiente que você controla, e sistemas privados são acessados por meio do AgentCore Gateway. Explicamos como funciona e mostramos como criar seu primeiro agente.",
+   "traduzidoEm": "2026-12-12T02:02:29.083Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "a0beaac744c1",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "data": "2026-12-11",
+   "titulo": "Introducing GPT‑6.3 Astra",
+   "resumo": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "tituloPt": "Apresentando o GPT‑6.3 Astra",
+   "resumoPt": "Estamos apresentando o GPT‑6.3 Astra, nosso novo modelo principal para seus trabalhos mais difíceis.",
+   "traduzidoEm": "2026-12-12T02:02:29.083Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "e9e709dd7903",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "data": "2026-12-11",
+   "titulo": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "resumo": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "tituloPt": "Como a Mozilla usou o GPT-6 Cyber para encontrar 146 bugs no Firefox",
+   "resumoPt": "A Mozilla relatou ter encontrado 146 bugs no Firefox em cerca de três semanas de testes com o GPT-6 Cyber. Seus engenheiros de navegador avaliam as descobertas e revisam as correções antes que cheguem aos usuários.",
+   "traduzidoEm": "2026-12-12T02:02:29.083Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
   {
    "id": "1bfd07aab824",
    "empresa": "Google",

@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-11T02:13:52.712Z",
+ "coletadoEm": "2026-12-12T02:02:07.582Z",
  "fontes": [
   {
    "id": "openai",
@@ -10,7 +10,7 @@
   {
    "id": "anthropic",
    "ok": true,
-   "n": 5
+   "n": 4
   },
   {
    "id": "deepmind",
@@ -49,6 +49,24 @@
   }
  ],
  "itens": [
+  {
+   "id": "a0beaac744c1",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "titulo": "Introducing GPT‑6.3 Astra",
+   "resumo": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "data": "2026-12-11"
+  },
+  {
+   "id": "e9e709dd7903",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "titulo": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "resumo": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "data": "2026-12-11"
+  },
   {
    "id": "6038bf24f14a",
    "empresa": "OpenAI",
@@ -122,24 +140,6 @@
    "data": "2026-12-08"
   },
   {
-   "id": "cc87b25e8611",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "titulo": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "resumo": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-   "data": "2026-12-08"
-  },
-  {
-   "id": "9d8294588bf0",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/millennium-expands-openai-access",
-   "titulo": "Millennium expands access to OpenAI models and expertise",
-   "resumo": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-   "data": "2026-12-08"
-  },
-  {
    "id": "27d1cb96a513",
    "empresa": "Anthropic",
    "fonte": "Anthropic",
@@ -176,13 +176,13 @@
    "data": "2026-11-20"
   },
   {
-   "id": "85a32fe1244f",
-   "empresa": "Anthropic",
-   "fonte": "Anthropic",
-   "url": "https://www.anthropic.com/news/roadshow-launch",
-   "titulo": "Anthropic launches roadshow for proposed initial public offering",
-   "resumo": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
-   "data": "2026-11-10"
+   "id": "34019ad79910",
+   "empresa": "Google",
+   "fonte": "Google DeepMind",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "titulo": "Easing power grid congestion",
+   "resumo": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "data": "2026-12-11"
   },
   {
    "id": "1bfd07aab824",
@@ -228,15 +228,6 @@
    "titulo": "Accurate scientific data curation and citation verification with Google Antigravity",
    "resumo": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
    "data": "2026-12-01"
-  },
-  {
-   "id": "dd94f7af62fb",
-   "empresa": "Google",
-   "fonte": "Google DeepMind",
-   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-   "titulo": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-   "resumo": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-   "data": "2026-11-24"
   },
   {
    "id": "d6611e3edd57",
@@ -482,6 +473,15 @@
    "data": "2026-11-12"
   },
   {
+   "id": "3a577c7284ec",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+   "titulo": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+   "resumo": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
+   "data": "2026-12-11"
+  },
+  {
    "id": "2153fe773f71",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
@@ -506,15 +506,6 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
    "titulo": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
    "resumo": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to the next. See why a small team chose a managed memory service, how Genie loads memory before each turn, and the results after launching to every user.",
-   "data": "2026-12-10"
-  },
-  {
-   "id": "4fa88c9854e9",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
-   "titulo": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
-   "resumo": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt, tool, or model change fixed them.",
    "data": "2026-12-10"
   },
   {
