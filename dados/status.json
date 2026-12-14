@@ -1,33 +1,33 @@
 {
  "openrouter": {
   "ok": true,
-  "coletadoEm": "2026-12-13T00:45:37.016Z",
-  "tentativa": "2026-12-13T00:45:37.016Z"
+  "coletadoEm": "2026-12-14T00:20:26.927Z",
+  "tentativa": "2026-12-14T00:20:26.927Z"
  },
  "livebench": {
   "ok": true,
-  "coletadoEm": "2026-12-13T00:45:37.266Z",
-  "tentativa": "2026-12-13T00:45:37.266Z"
+  "coletadoEm": "2026-12-14T00:20:27.320Z",
+  "tentativa": "2026-12-14T00:20:27.320Z"
  },
  "lmarena": {
   "ok": true,
-  "coletadoEm": "2026-12-13T00:45:38.190Z",
-  "tentativa": "2026-12-13T00:45:38.190Z"
+  "coletadoEm": "2026-12-14T00:20:29.502Z",
+  "tentativa": "2026-12-14T00:20:29.502Z"
  },
  "artificialanalysis": {
   "ok": true,
-  "coletadoEm": "2026-12-13T00:45:39.251Z",
-  "tentativa": "2026-12-13T00:45:39.251Z"
+  "coletadoEm": "2026-12-14T00:20:30.669Z",
+  "tentativa": "2026-12-14T00:20:30.669Z"
  },
  "cambio": {
   "ok": true,
-  "coletadoEm": "2026-12-13T00:45:39.570Z",
-  "tentativa": "2026-12-13T00:45:39.570Z"
+  "coletadoEm": "2026-12-14T00:20:33.229Z",
+  "tentativa": "2026-12-14T00:20:33.229Z"
  },
  "noticias": {
   "ok": true,
-  "coletadoEm": "2026-12-13T00:47:34.580Z",
-  "tentativa": "2026-12-13T00:47:34.580Z"
+  "coletadoEm": "2026-12-14T00:22:32.608Z",
+  "tentativa": "2026-12-14T00:22:32.608Z"
  },
  "traducao": {
   "ok": true,
@@ -35,6 +35,6 @@
   "traduzidas": 0,
   "pendentes": 0,
   "erro": null,
-  "tentativa": "2026-12-13T00:47:34.612Z"
+  "tentativa": "2026-12-14T00:22:32.637Z"
  }
 }
