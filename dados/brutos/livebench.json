@@ -1,6 +1,6 @@
 {
  "fonte": "livebench",
- "coletadoEm": "2026-12-14T00:20:27.320Z",
+ "coletadoEm": "2026-12-15T05:55:33.323Z",
  "release": "2026-11-06",
  "categorias": [
   "Long Agentic",
@@ -99,6 +99,20 @@
     "Data Analysis": 79.5,
     "Research": 78.6,
     "Design": 79.8
+   }
+  },
+  {
+   "origem": "deepseek-v4.1-flash-1214",
+   "chave": "deepseek-v4.1-flash",
+   "geral": 72.56,
+   "categorias": {
+    "Long Agentic": 45.8,
+    "Reasoning": 91.1,
+    "Coding": 81.1,
+    "Browser": 70.8,
+    "Data Analysis": 79.4,
+    "Research": 82.4,
+    "Design": 77.4
    }
   },
   {
@@ -781,7 +795,7 @@
     "claude-haiku-5.5": 68.94,
     "claude-opus-5.5": 83.44,
     "claude-sonnet-5.5": 76.79,
-    "deepseek-v4.1-flash": 70.26,
+    "deepseek-v4.1-flash": 72.56,
     "ergo-1.0": 63.13,
     "gemini-3.8-flash": 57.26,
     "gemini-4-argon": 77.69,

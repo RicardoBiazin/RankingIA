@@ -1,6 +1,6 @@
 {
  "fonte": "lmarena",
- "coletadoEm": "2026-12-14T00:20:29.502Z",
+ "coletadoEm": "2026-12-15T05:55:33.722Z",
  "arenas": {
   "texto": {
    "data": "2026-11-22",
@@ -2840,37 +2840,45 @@
    ]
   },
   "webdev": {
-   "data": "2026-12-10",
+   "data": "2026-12-13",
    "modelos": [
+    {
+     "origem": "GPT-6.3 Astra (Max)",
+     "chave": "gpt-6.3-astra",
+     "elo": 1951,
+     "votos": 1576,
+     "empresa": "OpenAI",
+     "aberto": false
+    },
     {
      "origem": "Claude Opus 5.5 (Max)",
      "chave": "claude-opus-5.5",
-     "elo": 1817,
-     "votos": 6167,
+     "elo": 1818,
+     "votos": 6292,
      "empresa": "Anthropic",
      "aberto": false
     },
     {
      "origem": "Claude Fable 5.2 (xHigh)",
      "chave": "claude-fable-5.2",
-     "elo": 1815,
-     "votos": 3113,
+     "elo": 1817,
+     "votos": 3259,
      "empresa": "Anthropic",
      "aberto": false
     },
     {
      "origem": "GPT-6.2 Astra (Max)",
      "chave": "gpt-6.2-astra",
-     "elo": 1772,
-     "votos": 3787,
+     "elo": 1774,
+     "votos": 4001,
      "empresa": "OpenAI",
      "aberto": false
     },
     {
      "origem": "Claude Sonnet 5.5 (xHigh)",
      "chave": "claude-sonnet-5.5",
-     "elo": 1772,
-     "votos": 8278,
+     "elo": 1771,
+     "votos": 8432,
      "empresa": "Anthropic",
      "aberto": false
     },
@@ -2878,47 +2886,47 @@
      "origem": "GPT-6 Astra (Max)",
      "chave": "gpt-6-astra",
      "elo": 1765,
-     "votos": 10857,
+     "votos": 10981,
      "empresa": "OpenAI",
-     "aberto": false
-    },
-    {
-     "origem": "Gemini 4 Neon (xHigh)",
-     "chave": "gemini-4-neon",
-     "elo": 1761,
-     "votos": 4311,
-     "empresa": "Google",
      "aberto": false
     },
     {
      "origem": "Gemini 4 Carbon (High)",
      "chave": "gemini-4-carbon",
-     "elo": 1758,
-     "votos": 4592,
+     "elo": 1759,
+     "votos": 4719,
+     "empresa": "Google",
+     "aberto": false
+    },
+    {
+     "origem": "Gemini 4 Neon (xHigh)",
+     "chave": "gemini-4-neon",
+     "elo": 1757,
+     "votos": 4572,
      "empresa": "Google",
      "aberto": false
     },
     {
      "origem": "GPT-6.2 Sol (Max)",
      "chave": "gpt-6.2-sol",
-     "elo": 1753,
-     "votos": 3830,
+     "elo": 1754,
+     "votos": 4016,
      "empresa": "OpenAI",
      "aberto": false
     },
     {
      "origem": "GPT-6.1 Sol (Max)",
      "chave": "gpt-6.1-sol",
-     "elo": 1748,
-     "votos": 7897,
+     "elo": 1749,
+     "votos": 8041,
      "empresa": "OpenAI",
      "aberto": false
     },
     {
      "origem": "Claude Fable 5.1 (Max)",
      "chave": "claude-fable-5.1",
-     "elo": 1742,
-     "votos": 11903,
+     "elo": 1743,
+     "votos": 12024,
      "empresa": "Anthropic",
      "aberto": false
     },
@@ -2926,79 +2934,87 @@
      "origem": "Qwen4-Max (xHigh)",
      "chave": "qwen4",
      "elo": 1741,
-     "votos": 2481,
+     "votos": 2669,
      "empresa": "Alibaba",
      "aberto": false
     },
     {
      "origem": "MiniMax-M4",
      "chave": "minimax-m4",
-     "elo": 1732,
-     "votos": 2459,
+     "elo": 1733,
+     "votos": 2589,
      "empresa": "MiniMax",
      "aberto": true
     },
     {
+     "origem": "MAI-Code-2.1",
+     "chave": "mai-code-2.1",
+     "elo": 1726,
+     "votos": 645,
+     "empresa": "Microsoft Ai",
+     "aberto": false
+    },
+    {
      "origem": "Muse Wonder Full (Max)",
      "chave": "muse-wonder-full",
-     "elo": 1723,
-     "votos": 2031,
+     "elo": 1722,
+     "votos": 2026,
      "empresa": "Meta",
      "aberto": false
     },
     {
      "origem": "Gemini 4 Hydrogen (xHigh)",
      "chave": "gemini-4-hydrogen",
-     "elo": 1700,
-     "votos": 3982,
+     "elo": 1701,
+     "votos": 4144,
      "empresa": "Google",
      "aberto": false
     },
     {
-     "origem": "Claude Opus 5 (Max)",
-     "chave": "claude-opus-5",
-     "elo": 1692,
-     "votos": 19384,
-     "empresa": "Anthropic",
+     "origem": "GLM-5.4 (Max)",
+     "chave": "glm-5.4",
+     "elo": 1693,
+     "votos": 3351,
+     "empresa": "Z.ai",
      "aberto": false
     },
     {
      "origem": "GPT-6.1 Terra (Max)",
      "chave": "gpt-6.1-terra",
      "elo": 1692,
-     "votos": 6923,
+     "votos": 7052,
      "empresa": "OpenAI",
      "aberto": false
     },
     {
-     "origem": "GLM-5.4 (Max)",
-     "chave": "glm-5.4",
-     "elo": 1691,
-     "votos": 3213,
-     "empresa": "Z.ai",
+     "origem": "Claude Opus 5 (Max)",
+     "chave": "claude-opus-5",
+     "elo": 1692,
+     "votos": 19348,
+     "empresa": "Anthropic",
      "aberto": false
     },
     {
      "origem": "Gemini 4 Argon (High)",
      "chave": "gemini-4-argon",
      "elo": 1685,
-     "votos": 7736,
+     "votos": 7872,
      "empresa": "Google",
      "aberto": false
     },
     {
      "origem": "Kimi K3.1 Pro (Max)",
      "chave": "kimi-k3.1-pro",
-     "elo": 1681,
-     "votos": 7509,
+     "elo": 1682,
+     "votos": 7626,
      "empresa": "Moonshot AI",
      "aberto": true
     },
     {
      "origem": "GPT-6 Sol (Max)",
      "chave": "gpt-6-sol",
-     "elo": 1674,
-     "votos": 9875,
+     "elo": 1673,
+     "votos": 9998,
      "empresa": "OpenAI",
      "aberto": false
     },
@@ -3006,7 +3022,7 @@
      "origem": "Qwen3.8-Max",
      "chave": "qwen3.8",
      "elo": 1671,
-     "votos": 3341,
+     "votos": 3340,
      "empresa": "Alibaba",
      "aberto": false
     },
@@ -3014,23 +3030,23 @@
      "origem": "Kimi K3 (Max)",
      "chave": "kimi-k3",
      "elo": 1660,
-     "votos": 24685,
+     "votos": 24814,
      "empresa": "Moonshot AI",
      "aberto": true
     },
     {
      "origem": "DeepSeek-V4.1-Flash-20261017 (Max)",
      "chave": "deepseek-v4.1-flash",
-     "elo": 1657,
-     "votos": 23114,
+     "elo": 1656,
+     "votos": 25011,
      "empresa": "DeepSeek",
      "aberto": true
     },
     {
      "origem": "Hy4",
      "chave": "hy4",
-     "elo": 1655,
-     "votos": 5611,
+     "elo": 1653,
+     "votos": 5749,
      "empresa": "Tencent",
      "aberto": false
     },
@@ -3038,7 +3054,7 @@
      "origem": "Muse Spark 1.3 (Max)",
      "chave": "muse-spark-1.3",
      "elo": 1652,
-     "votos": 15138,
+     "votos": 15260,
      "empresa": "Meta",
      "aberto": false
     },
@@ -3046,15 +3062,15 @@
      "origem": "Muse Ember 1.1 (Max)",
      "chave": "muse-ember-1.1",
      "elo": 1646,
-     "votos": 1650,
+     "votos": 1645,
      "empresa": "Meta",
      "aberto": false
     },
     {
      "origem": "Muse Wonder (Max)",
      "chave": "muse-wonder",
-     "elo": 1643,
-     "votos": 8278,
+     "elo": 1642,
+     "votos": 8398,
      "empresa": "Meta",
      "aberto": false
     },
@@ -3062,7 +3078,7 @@
      "origem": "Grok 4.7 (xHigh)",
      "chave": "grok-4.7",
      "elo": 1640,
-     "votos": 10841,
+     "votos": 10946,
      "empresa": "xAI",
      "aberto": false
     },
@@ -3070,7 +3086,7 @@
      "origem": "Inkling 2 Small",
      "chave": "inkling-2-small",
      "elo": 1639,
-     "votos": 1238,
+     "votos": 1225,
      "empresa": "Thinky",
      "aberto": true
     },
@@ -3078,7 +3094,7 @@
      "origem": "MiMo-V2.6-Flash",
      "chave": "mimo-v2.6-flash",
      "elo": 1636,
-     "votos": 11426,
+     "votos": 11528,
      "empresa": "Xiaomi",
      "aberto": true
     },
@@ -3086,47 +3102,47 @@
      "origem": "MiMo-V2.6-Pro",
      "chave": "mimo-v2.6-pro",
      "elo": 1626,
-     "votos": 12064,
+     "votos": 12307,
      "empresa": "Xiaomi",
+     "aberto": true
+    },
+    {
+     "origem": "Qwen3.8-Flash-Next",
+     "chave": "qwen3.8-flash-next",
+     "elo": 1626,
+     "votos": 13806,
+     "empresa": "Alibaba",
      "aberto": true
     },
     {
      "origem": "Claude Fable 5 (High)",
      "chave": "claude-fable-5",
-     "elo": 1626,
-     "votos": 16781,
+     "elo": 1625,
+     "votos": 16742,
      "empresa": "Anthropic",
      "aberto": false
-    },
-    {
-     "origem": "Qwen3.8-Flash-Next",
-     "chave": "qwen3.8-flash-next",
-     "elo": 1625,
-     "votos": 13693,
-     "empresa": "Alibaba",
-     "aberto": true
     },
     {
      "origem": "GLM-5.3 (Max)",
      "chave": "glm-5.3",
      "elo": 1622,
-     "votos": 15395,
+     "votos": 15530,
      "empresa": "Z.ai",
      "aberto": true
     },
     {
      "origem": "Grok 4.6 (High)",
      "chave": "grok-4.6",
-     "elo": 1618,
-     "votos": 12032,
+     "elo": 1619,
+     "votos": 12020,
      "empresa": "xAI",
      "aberto": false
     },
     {
      "origem": "Ernie 5.5 Flash Preview",
      "chave": "ernie-5.5-flash",
-     "elo": 1616,
-     "votos": 1361,
+     "elo": 1617,
+     "votos": 1358,
      "empresa": "Baidu",
      "aberto": true
     },
@@ -3134,23 +3150,23 @@
      "origem": "GPT-5.6 Sol (xHigh, Codex Harness)",
      "chave": "gpt-5.6-sol",
      "elo": 1616,
-     "votos": 18693,
+     "votos": 18656,
      "empresa": "OpenAI",
      "aberto": false
     },
     {
      "origem": "Ergo",
      "chave": "ergo",
-     "elo": 1616,
-     "votos": 1784,
+     "elo": 1615,
+     "votos": 1928,
      "empresa": "Amazon",
      "aberto": true
     },
     {
      "origem": "GLM-5.3-Flash",
      "chave": "glm-5.3-flash",
-     "elo": 1612,
-     "votos": 26429,
+     "elo": 1613,
+     "votos": 26673,
      "empresa": "Z.ai",
      "aberto": true
     },
@@ -3158,7 +3174,7 @@
      "origem": "GLM-5.2 (Max)",
      "chave": "glm-5.2",
      "elo": 1608,
-     "votos": 17773,
+     "votos": 17742,
      "empresa": "Z.ai",
      "aberto": true
     },
@@ -3166,7 +3182,7 @@
      "origem": "U2 Flash",
      "chave": "u2-flash",
      "elo": 1606,
-     "votos": 1480,
+     "votos": 1482,
      "empresa": "Unisound",
      "aberto": false
     },
@@ -3174,15 +3190,15 @@
      "origem": "Claude Haiku 5.5 (High)",
      "chave": "claude-haiku-5.5",
      "elo": 1595,
-     "votos": 10957,
+     "votos": 11496,
      "empresa": "Anthropic",
      "aberto": false
     },
     {
      "origem": "Qwen3.8-27B",
      "chave": "qwen3.8-27b",
-     "elo": 1590,
-     "votos": 23327,
+     "elo": 1591,
+     "votos": 23300,
      "empresa": "Alibaba",
      "aberto": true
     },
@@ -3190,71 +3206,71 @@
      "origem": "Gemini 3.7 Flash (High)",
      "chave": "gemini-3.7-flash",
      "elo": 1589,
-     "votos": 14430,
+     "votos": 14401,
      "empresa": "Google",
      "aberto": false
     },
     {
      "origem": "Gemini 3.8 Flash (High)",
      "chave": "gemini-3.8-flash",
-     "elo": 1584,
-     "votos": 16823,
+     "elo": 1585,
+     "votos": 16946,
      "empresa": "Google",
      "aberto": false
-    },
-    {
-     "origem": "MiniMax-M3.1-Flash",
-     "chave": "minimax-m3.1-flash",
-     "elo": 1583,
-     "votos": 7579,
-     "empresa": "MiniMax",
-     "aberto": true
     },
     {
      "origem": "DeepSeek-V4-Flash (High)",
      "chave": "deepseek-v4-flash",
      "elo": 1582,
-     "votos": 4789,
+     "votos": 4786,
+     "empresa": "DeepSeek",
+     "aberto": true
+    },
+    {
+     "origem": "MiniMax-M3.1-Flash",
+     "chave": "minimax-m3.1-flash",
+     "elo": 1582,
+     "votos": 7680,
+     "empresa": "MiniMax",
+     "aberto": true
+    },
+    {
+     "origem": "DeepSeek-V4-Pro (High, 20260813)",
+     "chave": "deepseek-v4-pro",
+     "elo": 1582,
+     "votos": 4578,
      "empresa": "DeepSeek",
      "aberto": true
     },
     {
      "origem": "Muse Ember (Max)",
      "chave": "muse-ember",
-     "elo": 1582,
-     "votos": 10370,
+     "elo": 1581,
+     "votos": 12322,
      "empresa": "Meta",
      "aberto": false
     },
     {
-     "origem": "DeepSeek-V4-Pro (High, 20260813)",
-     "chave": "deepseek-v4-pro",
-     "elo": 1581,
-     "votos": 4582,
-     "empresa": "DeepSeek",
-     "aberto": true
-    },
-    {
      "origem": "GPT-6 Luna (Max)",
      "chave": "gpt-6-luna",
-     "elo": 1578,
-     "votos": 34719,
+     "elo": 1579,
+     "votos": 35196,
      "empresa": "OpenAI",
      "aberto": false
     },
     {
      "origem": "Step 5 Preview (High)",
      "chave": "step-5",
-     "elo": 1576,
-     "votos": 9525,
+     "elo": 1577,
+     "votos": 9613,
      "empresa": "StepFun",
      "aberto": false
     },
     {
      "origem": "Mistral Large 4",
      "chave": "mistral-large-4",
-     "elo": 1571,
-     "votos": 4289,
+     "elo": 1570,
+     "votos": 4440,
      "empresa": "Mistral",
      "aberto": true
     },
@@ -3262,15 +3278,15 @@
      "origem": "Qwen4-35B-A3B",
      "chave": "qwen4-35b-a3b",
      "elo": 1565,
-     "votos": 1078,
+     "votos": 1074,
      "empresa": "Alibaba",
      "aberto": true
     },
     {
      "origem": "Inkling 2 Mini",
      "chave": "inkling-2-mini",
-     "elo": 1560,
-     "votos": 2907,
+     "elo": 1562,
+     "votos": 3040,
      "empresa": "Thinky",
      "aberto": true
     },
@@ -3278,7 +3294,7 @@
      "origem": "Claude Opus 4.7 (High)",
      "chave": "claude-opus-4.7",
      "elo": 1558,
-     "votos": 17493,
+     "votos": 17427,
      "empresa": "Anthropic",
      "aberto": false
     },
@@ -3286,23 +3302,23 @@
      "origem": "Claude Opus 4.8 (High)",
      "chave": "claude-opus-4.8",
      "elo": 1556,
-     "votos": 17861,
+     "votos": 17813,
      "empresa": "Anthropic",
      "aberto": false
     },
     {
      "origem": "Grok 4.5",
      "chave": "grok-4.5",
-     "elo": 1552,
-     "votos": 10709,
+     "elo": 1553,
+     "votos": 10690,
      "empresa": "xAI",
      "aberto": false
     },
     {
      "origem": "Claude Opus 4.6 (High)",
      "chave": "claude-opus-4.6",
-     "elo": 1546,
-     "votos": 18970,
+     "elo": 1547,
+     "votos": 18911,
      "empresa": "Anthropic",
      "aberto": false
     },
@@ -3310,7 +3326,7 @@
      "origem": "Muse Spark 1.1",
      "chave": "muse-spark-1.1",
      "elo": 1541,
-     "votos": 7766,
+     "votos": 7738,
      "empresa": "Meta",
      "aberto": false
     },
@@ -3318,7 +3334,7 @@
      "origem": "Claude Sonnet 5 (High)",
      "chave": "claude-sonnet-5",
      "elo": 1540,
-     "votos": 16605,
+     "votos": 16568,
      "empresa": "Anthropic",
      "aberto": false
     },
@@ -3326,7 +3342,7 @@
      "origem": "Gemini 3.6 Flash (High)",
      "chave": "gemini-3.6-flash",
      "elo": 1538,
-     "votos": 8434,
+     "votos": 8424,
      "empresa": "Google",
      "aberto": false
     },
@@ -3334,15 +3350,15 @@
      "origem": "Muse Spark 1.2 (xHigh)",
      "chave": "muse-spark-1.2",
      "elo": 1534,
-     "votos": 2101,
+     "votos": 2097,
      "empresa": "Meta",
      "aberto": false
     },
     {
      "origem": "Muse Spark Open (Max)",
      "chave": "muse-spark-open",
-     "elo": 1523,
-     "votos": 2285,
+     "elo": 1524,
+     "votos": 2306,
      "empresa": "Meta",
      "aberto": true
     },
@@ -3350,7 +3366,7 @@
      "origem": "Claude Sonnet 4.6",
      "chave": "claude-sonnet-4.6",
      "elo": 1522,
-     "votos": 22460,
+     "votos": 22389,
      "empresa": "Anthropic",
      "aberto": false
     },
@@ -3358,7 +3374,7 @@
      "origem": "GPT-5.6 Terra (xHigh, Codex Harness)",
      "chave": "gpt-5.6-terra",
      "elo": 1521,
-     "votos": 15302,
+     "votos": 15260,
      "empresa": "OpenAI",
      "aberto": false
     },
@@ -3366,7 +3382,7 @@
      "origem": "GPT-5.6 Luna (xHigh, Codex Harness)",
      "chave": "gpt-5.6-luna",
      "elo": 1520,
-     "votos": 12093,
+     "votos": 12071,
      "empresa": "OpenAI",
      "aberto": false
     },
@@ -3374,7 +3390,7 @@
      "origem": "Seed2.1 Pro Preview",
      "chave": "seed2.1-pro",
      "elo": 1518,
-     "votos": 19882,
+     "votos": 19976,
      "empresa": "ByteDance",
      "aberto": false
     },
@@ -3382,15 +3398,15 @@
      "origem": "Qwen3.7-Max (20260517)",
      "chave": "qwen3.7",
      "elo": 1516,
-     "votos": 8702,
+     "votos": 8689,
      "empresa": "Alibaba",
      "aberto": false
     },
     {
      "origem": "GPT-5.5 (xHigh, Codex Harness)",
      "chave": "gpt-5.5",
-     "elo": 1513,
-     "votos": 15306,
+     "elo": 1512,
+     "votos": 15246,
      "empresa": "OpenAI",
      "aberto": false
     },
@@ -3398,15 +3414,15 @@
      "origem": "Kimi K2.6",
      "chave": "kimi-k2.6",
      "elo": 1509,
-     "votos": 9971,
+     "votos": 9964,
      "empresa": "Moonshot AI",
      "aberto": true
     },
     {
      "origem": "GLM-5.1",
      "chave": "glm-5.1",
-     "elo": 1508,
-     "votos": 10471,
+     "elo": 1509,
+     "votos": 10455,
      "empresa": "Z.ai",
      "aberto": true
     },
@@ -3414,7 +3430,7 @@
      "origem": "Hy3",
      "chave": "hy3",
      "elo": 1507,
-     "votos": 7997,
+     "votos": 8016,
      "empresa": "Tencent",
      "aberto": true
     },
@@ -3422,7 +3438,7 @@
      "origem": "Gemini 3.5 Flash (High)",
      "chave": "gemini-3.5-flash",
      "elo": 1500,
-     "votos": 9093,
+     "votos": 9068,
      "empresa": "Google",
      "aberto": false
     },
@@ -3430,15 +3446,15 @@
      "origem": "Claude Opus 4.5 (High, 32K, 20251101)",
      "chave": "claude-opus-4.5",
      "elo": 1494,
-     "votos": 10949,
+     "votos": 10939,
      "empresa": "Anthropic",
      "aberto": false
     },
     {
      "origem": "Spark-X2.6",
      "chave": "spark-x2.6",
-     "elo": 1486,
-     "votos": 1167,
+     "elo": 1487,
+     "votos": 1164,
      "empresa": "Synlan",
      "aberto": false
     },
@@ -3446,7 +3462,7 @@
      "origem": "MiniMax-M3",
      "chave": "minimax-m3",
      "elo": 1484,
-     "votos": 20832,
+     "votos": 20822,
      "empresa": "MiniMax",
      "aberto": true
     },
@@ -3454,7 +3470,7 @@
      "origem": "Qwen3.6-Max-Preview",
      "chave": "qwen3.6",
      "elo": 1482,
-     "votos": 2674,
+     "votos": 2664,
      "empresa": "Alibaba",
      "aberto": false
     },
@@ -3462,7 +3478,7 @@
      "origem": "MiMo-V2.5-Pro",
      "chave": "mimo-v2.5-pro",
      "elo": 1480,
-     "votos": 21859,
+     "votos": 21847,
      "empresa": "Xiaomi",
      "aberto": true
     },
@@ -3470,7 +3486,7 @@
      "origem": "Kimi K2.7 Code",
      "chave": "kimi-k2.7-code",
      "elo": 1475,
-     "votos": 4854,
+     "votos": 4850,
      "empresa": "Moonshot AI",
      "aberto": true
     },
@@ -3478,7 +3494,7 @@
      "origem": "Qwen3.6-Plus",
      "chave": "qwen3.6-plus",
      "elo": 1462,
-     "votos": 18170,
+     "votos": 18155,
      "empresa": "Alibaba",
      "aberto": false
     },
@@ -3494,7 +3510,7 @@
      "origem": "Gemini 3.1 Pro Preview",
      "chave": "gemini-3.1-pro",
      "elo": 1447,
-     "votos": 23753,
+     "votos": 23683,
      "empresa": "Google",
      "aberto": false
     },
@@ -3502,7 +3518,7 @@
      "origem": "Gemini 3 Pro",
      "chave": "gemini-3-pro",
      "elo": 1441,
-     "votos": 13944,
+     "votos": 13933,
      "empresa": "Google",
      "aberto": false
     },
@@ -3510,7 +3526,7 @@
      "origem": "Gemini 3 Flash",
      "chave": "gemini-3-flash",
      "elo": 1440,
-     "votos": 10780,
+     "votos": 10773,
      "empresa": "Google",
      "aberto": false
     },
@@ -3518,7 +3534,7 @@
      "origem": "MiMo-V2.5",
      "chave": "mimo-v2.5",
      "elo": 1438,
-     "votos": 14530,
+     "votos": 14512,
      "empresa": "Xiaomi",
      "aberto": true
     },
@@ -3526,15 +3542,15 @@
      "origem": "Beam 1.0 501B A23B",
      "chave": "beam-1.0-501b-a23b",
      "elo": 1438,
-     "votos": 2450,
+     "votos": 2443,
      "empresa": "Reflection",
      "aberto": true
     },
     {
      "origem": "Kimi K2.5 (Thinking)",
      "chave": "kimi-k2.5",
-     "elo": 1436,
-     "votos": 19726,
+     "elo": 1437,
+     "votos": 19708,
      "empresa": "Moonshot AI",
      "aberto": true
     },
@@ -3542,7 +3558,7 @@
      "origem": "GLM-4.7",
      "chave": "glm-4.7",
      "elo": 1436,
-     "votos": 3981,
+     "votos": 3977,
      "empresa": "Z.ai",
      "aberto": true
     },
@@ -3550,7 +3566,7 @@
      "origem": "GLM-5",
      "chave": "glm-5",
      "elo": 1435,
-     "votos": 7414,
+     "votos": 7407,
      "empresa": "Z.ai",
      "aberto": true
     },
@@ -3558,7 +3574,7 @@
      "origem": "MiMo-V2-Pro",
      "chave": "mimo-v2-pro",
      "elo": 1435,
-     "votos": 7157,
+     "votos": 7149,
      "empresa": "Xiaomi",
      "aberto": false
     },
@@ -3581,7 +3597,7 @@
     {
      "origem": "GPT-5 (Medium)",
      "chave": "gpt-5",
-     "elo": 1417,
+     "elo": 1418,
      "votos": 3075,
      "empresa": "OpenAI",
      "aberto": false
@@ -3590,7 +3606,7 @@
      "origem": "Inkling",
      "chave": "inkling",
      "elo": 1414,
-     "votos": 17001,
+     "votos": 16988,
      "empresa": "Thinky",
      "aberto": true
     },
@@ -3598,7 +3614,7 @@
      "origem": "Inkling-Small",
      "chave": "inkling-small",
      "elo": 1408,
-     "votos": 5177,
+     "votos": 5171,
      "empresa": "Thinky",
      "aberto": true
     },
@@ -3606,15 +3622,15 @@
      "origem": "GPT-5.3-Codex (Codex Harness)",
      "chave": "gpt-5.3-codex",
      "elo": 1406,
-     "votos": 2628,
+     "votos": 2625,
      "empresa": "OpenAI",
      "aberto": false
     },
     {
      "origem": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
      "chave": "nvidia-nemotron-3.5-super-vl-120b-a12b",
-     "elo": 1404,
-     "votos": 7821,
+     "elo": 1405,
+     "votos": 7939,
      "empresa": "NVIDIA",
      "aberto": true
     },
@@ -3622,31 +3638,31 @@
      "origem": "Qwen3.5-397B-A17B",
      "chave": "qwen3.5-397b-a17b",
      "elo": 1400,
-     "votos": 20756,
+     "votos": 20706,
      "empresa": "Alibaba",
+     "aberto": true
+    },
+    {
+     "origem": "MiniMax-M2.7",
+     "chave": "minimax-m2.7",
+     "elo": 1398,
+     "votos": 15621,
+     "empresa": "MiniMax",
      "aberto": true
     },
     {
      "origem": "GPT-5.4 mini (High)",
      "chave": "gpt-5.4-mini",
      "elo": 1398,
-     "votos": 11759,
+     "votos": 11727,
      "empresa": "OpenAI",
      "aberto": false
-    },
-    {
-     "origem": "MiniMax-M2.7",
-     "chave": "minimax-m2.7",
-     "elo": 1398,
-     "votos": 15629,
-     "empresa": "MiniMax",
-     "aberto": true
     },
     {
      "origem": "GPT-5.1 (Medium)",
      "chave": "gpt-5.1",
      "elo": 1397,
-     "votos": 4879,
+     "votos": 4877,
      "empresa": "OpenAI",
      "aberto": false
     },
@@ -3654,7 +3670,7 @@
      "origem": "Claude Sonnet 4.5 (High, 32K, 20250929)",
      "chave": "claude-sonnet-4.5",
      "elo": 1394,
-     "votos": 13137,
+     "votos": 13133,
      "empresa": "Anthropic",
      "aberto": false
     },
@@ -3662,7 +3678,7 @@
      "origem": "Claude Opus 4.1 (20250805)",
      "chave": "claude-opus-4.1",
      "elo": 1391,
-     "votos": 6876,
+     "votos": 6873,
      "empresa": "Anthropic",
      "aberto": false
     },
@@ -3670,7 +3686,7 @@
      "origem": "MiniMax-M2.5",
      "chave": "minimax-m2.5",
      "elo": 1386,
-     "votos": 7567,
+     "votos": 7564,
      "empresa": "MiniMax",
      "aberto": true
     },
@@ -3678,7 +3694,7 @@
      "origem": "MiniMax-M2.1 Preview",
      "chave": "minimax-m2.1",
      "elo": 1384,
-     "votos": 7594,
+     "votos": 7588,
      "empresa": "MiniMax",
      "aberto": true
     },
@@ -3686,7 +3702,7 @@
      "origem": "Grok 4.20 Beta (Reasoning, 0309)",
      "chave": "grok-4.20",
      "elo": 1377,
-     "votos": 15204,
+     "votos": 15150,
      "empresa": "xAI",
      "aberto": false
     },
@@ -3694,7 +3710,7 @@
      "origem": "Gemma 4 31B",
      "chave": "gemma-4-31b",
      "elo": 1371,
-     "votos": 16477,
+     "votos": 16434,
      "empresa": "Google",
      "aberto": true
     },
@@ -3702,15 +3718,15 @@
      "origem": "Solar Pro 4",
      "chave": "solar-pro-4",
      "elo": 1369,
-     "votos": 4457,
+     "votos": 4451,
      "empresa": "Upstage",
      "aberto": false
     },
     {
      "origem": "DeepSeek-V3.2 (Thinking)",
      "chave": "deepseek-v3.2",
-     "elo": 1362,
-     "votos": 6861,
+     "elo": 1363,
+     "votos": 6857,
      "empresa": "DeepSeek",
      "aberto": true
     },
@@ -3718,7 +3734,7 @@
      "origem": "Qwen3.5-122B-A10B",
      "chave": "qwen3.5-122b-a10b",
      "elo": 1361,
-     "votos": 8185,
+     "votos": 8167,
      "empresa": "Alibaba",
      "aberto": true
     },
@@ -3731,26 +3747,26 @@
      "aberto": true
     },
     {
+     "origem": "Qwen3.5-27B",
+     "chave": "qwen3.5-27b",
+     "elo": 1358,
+     "votos": 7703,
+     "empresa": "Alibaba",
+     "aberto": true
+    },
+    {
      "origem": "Grok 4.3",
      "chave": "grok-4.3",
      "elo": 1358,
-     "votos": 14621,
+     "votos": 14574,
      "empresa": "xAI",
      "aberto": false
-    },
-    {
-     "origem": "Qwen3.5-27B",
-     "chave": "qwen3.5-27b",
-     "elo": 1357,
-     "votos": 7732,
-     "empresa": "Alibaba",
-     "aberto": true
     },
     {
      "origem": "Muse Glimmer",
      "chave": "muse-glimmer",
      "elo": 1353,
-     "votos": 1621,
+     "votos": 1620,
      "empresa": "Meta",
      "aberto": true
     },
@@ -3758,7 +3774,7 @@
      "origem": "Laguna M.1",
      "chave": "laguna-m.1",
      "elo": 1350,
-     "votos": 5278,
+     "votos": 5264,
      "empresa": "Poolside",
      "aberto": true
     },
@@ -3766,7 +3782,7 @@
      "origem": "GLM-4.6",
      "chave": "glm-4.6",
      "elo": 1342,
-     "votos": 6716,
+     "votos": 6712,
      "empresa": "Z.ai",
      "aberto": true
     },
@@ -3774,7 +3790,7 @@
      "origem": "GPT-5.2-Codex",
      "chave": "gpt-5.2-codex",
      "elo": 1339,
-     "votos": 6648,
+     "votos": 6647,
      "empresa": "OpenAI",
      "aberto": false
     },
@@ -3782,7 +3798,7 @@
      "origem": "GPT-5.1-Codex",
      "chave": "gpt-5.1-codex",
      "elo": 1338,
-     "votos": 4966,
+     "votos": 4964,
      "empresa": "OpenAI",
      "aberto": false
     },
@@ -3790,7 +3806,7 @@
      "origem": "MiMo-V2-Flash (Non-Thinking)",
      "chave": "mimo-v2-flash",
      "elo": 1332,
-     "votos": 5630,
+     "votos": 5621,
      "empresa": "Xiaomi",
      "aberto": true
     },
@@ -3798,7 +3814,7 @@
      "origem": "Claude Haiku 4.5 (20251001)",
      "chave": "claude-haiku-4.5",
      "elo": 1330,
-     "votos": 28655,
+     "votos": 28596,
      "empresa": "Anthropic",
      "aberto": false
     },
@@ -3806,15 +3822,15 @@
      "origem": "Kimi K2 Thinking Turbo",
      "chave": "kimi-k2-turbo",
      "elo": 1322,
-     "votos": 12983,
+     "votos": 12977,
      "empresa": "Moonshot AI",
      "aberto": true
     },
     {
      "origem": "Laguna XS.2",
      "chave": "laguna-xs.2",
-     "elo": 1304,
-     "votos": 4137,
+     "elo": 1303,
+     "votos": 4118,
      "empresa": "Poolside",
      "aberto": true
     },
@@ -3822,15 +3838,15 @@
      "origem": "MiniMax-M2",
      "chave": "minimax-m2",
      "elo": 1299,
-     "votos": 6652,
+     "votos": 6647,
      "empresa": "MiniMax",
      "aberto": true
     },
     {
      "origem": "Qwen3-Coder-480B-A35B-Instruct",
      "chave": "qwen3-coder-480b-a35b",
-     "elo": 1274,
-     "votos": 12617,
+     "elo": 1275,
+     "votos": 12608,
      "empresa": "Alibaba",
      "aberto": true
     },
@@ -3838,7 +3854,7 @@
      "origem": "Mistral Medium 3.5",
      "chave": "mistral-3.5",
      "elo": 1263,
-     "votos": 2263,
+     "votos": 2256,
      "empresa": "Mistral",
      "aberto": true
     },
@@ -3854,7 +3870,7 @@
      "origem": "Gemini 3.1 Flash-Lite Preview",
      "chave": "gemini-3.1-flash-lite",
      "elo": 1256,
-     "votos": 14198,
+     "votos": 14158,
      "empresa": "Google",
      "aberto": false
     },
@@ -3862,7 +3878,7 @@
      "origem": "Qwen3.5-35B-A3B",
      "chave": "qwen3.5-35b-a3b",
      "elo": 1253,
-     "votos": 1608,
+     "votos": 1609,
      "empresa": "Alibaba",
      "aberto": true
     },
@@ -3877,7 +3893,7 @@
     {
      "origem": "Qwen3.5-Flash",
      "chave": "qwen3.5-flash",
-     "elo": 1243,
+     "elo": 1242,
      "votos": 1322,
      "empresa": "Alibaba",
      "aberto": false
@@ -3886,15 +3902,15 @@
      "origem": "Grok 4.1 Fast (Reasoning)",
      "chave": "grok-4.1-fast",
      "elo": 1242,
-     "votos": 5446,
+     "votos": 5444,
      "empresa": "xAI",
      "aberto": false
     },
     {
      "origem": "Trinity Large Thinking",
      "chave": "trinity-large",
-     "elo": 1237,
-     "votos": 1344,
+     "elo": 1238,
+     "votos": 1342,
      "empresa": "Arcee AI",
      "aberto": true
     },
@@ -3910,7 +3926,7 @@
      "origem": "Gemini 2.5 Pro",
      "chave": "gemini-2.5-pro",
      "elo": 1227,
-     "votos": 2703,
+     "votos": 2702,
      "empresa": "Google",
      "aberto": false
     },
@@ -3925,7 +3941,7 @@
     {
      "origem": "Devstral 2",
      "chave": "devstral-2",
-     "elo": 1195,
+     "elo": 1196,
      "votos": 1174,
      "empresa": "Mistral",
      "aberto": true
@@ -3933,8 +3949,8 @@
     {
      "origem": "Granite 4.1 8B",
      "chave": "granite-4.1-8b",
-     "elo": 1193,
-     "votos": 1757,
+     "elo": 1194,
+     "votos": 1736,
      "empresa": "IBM",
      "aberto": true
     },
@@ -3942,7 +3958,7 @@
      "origem": "Mercury 2",
      "chave": "mercury-2",
      "elo": 1170,
-     "votos": 937,
+     "votos": 936,
      "empresa": "Inception Ai",
      "aberto": false
     },
@@ -3965,8 +3981,8 @@
     {
      "origem": "Devstral Medium (2507)",
      "chave": "devstral",
-     "elo": 1074,
-     "votos": 834,
+     "elo": 1072,
+     "votos": 833,
      "empresa": "Mistral",
      "aberto": false
     }

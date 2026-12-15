@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-14T00:22:32.608Z",
+ "coletadoEm": "2026-12-15T05:57:27.466Z",
  "fontes": [
   {
    "id": "openai",
@@ -50,6 +50,69 @@
  ],
  "itens": [
   {
+   "id": "596894ac2d3e",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "titulo": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "resumo": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+   "data": "2026-12-14"
+  },
+  {
+   "id": "250fe17bbcbb",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/meet-skydive",
+   "titulo": "Meet Skydive",
+   "resumo": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "data": "2026-12-14"
+  },
+  {
+   "id": "763f7b94f118",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "titulo": "Preserving human understanding in the age of superintelligence",
+   "resumo": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "data": "2026-12-14"
+  },
+  {
+   "id": "6b47347d51fb",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "titulo": "Is insurance the answer?",
+   "resumo": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "data": "2026-12-14"
+  },
+  {
+   "id": "b14c2b6f4293",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "titulo": "How teams across MIXI build software with Codex",
+   "resumo": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+   "data": "2026-12-14"
+  },
+  {
+   "id": "9c6dcac455d4",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "titulo": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "resumo": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+   "data": "2026-12-14"
+  },
+  {
+   "id": "e7d1442e1656",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "resumo": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "data": "2026-12-14"
+  },
+  {
    "id": "a0beaac744c1",
    "empresa": "OpenAI",
    "fonte": "OpenAI",
@@ -75,69 +138,6 @@
    "titulo": "Investing in San Francisco",
    "resumo": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
    "data": "2026-12-10"
-  },
-  {
-   "id": "26704865ba4f",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/honoring-human-rights-defenders",
-   "titulo": "Honoring human rights defenders",
-   "resumo": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-   "data": "2026-12-10"
-  },
-  {
-   "id": "869e6acd58c4",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/policies/au-privacy-information",
-   "titulo": "Additional privacy information for Australian users",
-   "resumo": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-   "data": "2026-12-10"
-  },
-  {
-   "id": "f21ee4ef23ad",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-   "titulo": "Reconstructing molecular structures with AI",
-   "resumo": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-   "data": "2026-12-10"
-  },
-  {
-   "id": "550e879ddd76",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "titulo": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "resumo": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-   "data": "2026-12-09"
-  },
-  {
-   "id": "cb517d005a38",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-   "titulo": "How Mazda and OpenAI are rethinking automotive design with Astra",
-   "resumo": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-   "data": "2026-12-09"
-  },
-  {
-   "id": "e76431827bf2",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "titulo": "How much water and electricity does AI use?",
-   "resumo": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-   "data": "2026-12-09"
-  },
-  {
-   "id": "32a73805d662",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/vulnerability-response-with-ai",
-   "titulo": "Scaling a coordinated response to critical vulnerabilities",
-   "resumo": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-   "data": "2026-12-08"
   },
   {
    "id": "27d1cb96a513",
@@ -374,6 +374,15 @@
    "data": "2026-10-22"
   },
   {
+   "id": "ef287b396fa4",
+   "empresa": "NVIDIA",
+   "fonte": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+   "titulo": "What Should Companies Invest in When AI Models Keep Getting Better?",
+   "resumo": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]",
+   "data": "2026-12-14"
+  },
+  {
    "id": "f86062a39cd2",
    "empresa": "NVIDIA",
    "fonte": "NVIDIA",
@@ -417,15 +426,6 @@
    "titulo": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
    "resumo": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
    "data": "2026-12-02"
-  },
-  {
-   "id": "5633b5e86b83",
-   "empresa": "NVIDIA",
-   "fonte": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-   "titulo": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-   "resumo": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
-   "data": "2026-12-01"
   },
   {
    "id": "d152f12b738f",
@@ -473,6 +473,24 @@
    "data": "2026-11-12"
   },
   {
+   "id": "c5a417ef6209",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+   "titulo": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+   "resumo": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.",
+   "data": "2026-12-14"
+  },
+  {
+   "id": "86f74d270321",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+   "titulo": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+   "resumo": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents.",
+   "data": "2026-12-14"
+  },
+  {
    "id": "3a577c7284ec",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
@@ -488,24 +506,6 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
    "titulo": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
    "resumo": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security and observability behind it.",
-   "data": "2026-12-10"
-  },
-  {
-   "id": "77cc7d58d52d",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
-   "titulo": "Build conversational voice agents on WebRTC with Amazon IVS",
-   "resumo": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and connects to Nova 2.5 Sonic through Amazon Bedrock to deliver low-latency, real-time conversations.",
-   "data": "2026-12-10"
-  },
-  {
-   "id": "7304657e771d",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
-   "titulo": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
-   "resumo": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to the next. See why a small team chose a managed memory service, how Genie loads memory before each turn, and the results after launching to every user.",
    "data": "2026-12-10"
   },
   {
