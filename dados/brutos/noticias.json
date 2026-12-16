@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-16T04:02:21.167Z",
+ "coletadoEm": "2026-12-16T19:15:42.218Z",
  "fontes": [
   {
    "id": "openai",
@@ -10,7 +10,7 @@
   {
    "id": "anthropic",
    "ok": true,
-   "n": 6
+   "n": 7
   },
   {
    "id": "deepmind",
@@ -50,13 +50,22 @@
  ],
  "itens": [
   {
-   "id": "3234257a61f6",
+   "id": "bab42aca1526",
    "empresa": "OpenAI",
    "fonte": "OpenAI",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "titulo": "The judgement bubble",
-   "resumo": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-   "data": "2026-12-15"
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "titulo": "How Deutsche Telekom turns conversation into connection",
+   "resumo": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "data": "2026-12-16"
+  },
+  {
+   "id": "4c652b419848",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "titulo": "How Brex is testing Daybreak to speed up security reviews",
+   "resumo": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+   "data": "2026-12-16"
   },
   {
    "id": "4474ad40f155",
@@ -65,6 +74,15 @@
    "url": "https://openai.com/index/dynamic-weird-machine-programming",
    "titulo": "Dynamic Weird Machine Programming",
    "resumo": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "3234257a61f6",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "titulo": "The judgement bubble",
+   "resumo": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
    "data": "2026-12-15"
   },
   {
@@ -122,31 +140,13 @@
    "data": "2026-12-14"
   },
   {
-   "id": "e7d1442e1656",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "resumo": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-   "data": "2026-12-14"
-  },
-  {
-   "id": "9c6dcac455d4",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "titulo": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "resumo": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-   "data": "2026-12-14"
-  },
-  {
-   "id": "497001d711c5",
+   "id": "03613f4deef3",
    "empresa": "Anthropic",
    "fonte": "Anthropic",
-   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-   "titulo": "Policy principles for embedding independent evaluators in frontier AI companies",
-   "resumo": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
-   "data": "2026-12-15"
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "titulo": "Advancing the Model Hardware Standard with Arm",
+   "resumo": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+   "data": "2026-12-16"
   },
   {
    "id": "12a1b36de72c",
@@ -155,6 +155,15 @@
    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
    "titulo": "Disrupting a deceptive recruitment operation",
    "resumo": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "497001d711c5",
+   "empresa": "Anthropic",
+   "fonte": "Anthropic",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "titulo": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "resumo": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
    "data": "2026-12-15"
   },
   {
@@ -192,6 +201,15 @@
    "titulo": "Anthropic announces closing of initial public offering",
    "resumo": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
    "data": "2026-11-20"
+  },
+  {
+   "id": "486cd75f8f63",
+   "empresa": "Google",
+   "fonte": "Google DeepMind",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "titulo": "Advancing frontier cyber defense with Gemini Titanium",
+   "resumo": "",
+   "data": "2026-12-16"
   },
   {
    "id": "c89a305ded37",
@@ -239,13 +257,13 @@
    "data": "2026-12-10"
   },
   {
-   "id": "59e896b56ef6",
+   "id": "49d14c1f92e5",
    "empresa": "Google",
-   "fonte": "Google DeepMind",
-   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-   "titulo": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-   "resumo": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-   "data": "2026-12-10"
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "titulo": "Advancing frontier cyber defense with Gemini Titanium",
+   "resumo": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "data": "2026-12-16"
   },
   {
    "id": "cfa097ca476c",
@@ -308,15 +326,6 @@
    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
    "titulo": "Search Live adds new visual responses for your voice conversations.",
    "resumo": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-   "data": "2026-12-10"
-  },
-  {
-   "id": "3f30a6934e72",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-   "titulo": "Our work with the Farm Bureau to support U.S. farmers",
-   "resumo": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
    "data": "2026-12-10"
   },
   {
@@ -446,6 +455,15 @@
    "data": "2026-12-02"
   },
   {
+   "id": "dc3b5a0433ee",
+   "empresa": "Microsoft",
+   "fonte": "Microsoft AI",
+   "url": "https://techcommunity.microsoft.com/blog/skills-hub-blog/this-is-hrs-moment-why-chief-people-officers-need-to-lead/4576050",
+   "titulo": "This is HR’s moment: Why Chief People Officers need to lead",
+   "resumo": "AI is changing how people and organizations work, creating opportunities for HR leadership. Explore Microsoft's new guide to frontier transformation for Chief People Officers. The post This is HR’s moment: Why Chief People Officers need to lead appeared first on The Microsoft Cloud Blog .",
+   "data": "2026-12-15"
+  },
+  {
    "id": "21026b9a679b",
    "empresa": "Microsoft",
    "fonte": "Microsoft AI",
@@ -482,13 +500,13 @@
    "data": "2026-12-08"
   },
   {
-   "id": "666738e2450b",
-   "empresa": "Microsoft",
-   "fonte": "Microsoft AI",
-   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa/",
-   "titulo": "How do you scale employee-built AI agents across the business? Lessons from BDO USA",
-   "resumo": "Learn how BDO USA empowers employees to build agents, measure their impact, and turn promising ideas into enterprise-wide solutions. The post How do you scale employee-built AI agents across the business? Lessons from BDO USA appeared first on The Microsoft Cloud Blog .",
-   "data": "2026-12-03"
+   "id": "331406e07c9d",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+   "titulo": "Trust in Depth at work: Let agents do more, on your terms",
+   "resumo": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you delegate work that's hard to undo.",
+   "data": "2026-12-16"
   },
   {
    "id": "1696c52903aa",
@@ -515,15 +533,6 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
    "titulo": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
    "resumo": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.",
-   "data": "2026-12-15"
-  },
-  {
-   "id": "e4678430e844",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
-   "titulo": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
-   "resumo": "Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.",
    "data": "2026-12-15"
   },
   {
