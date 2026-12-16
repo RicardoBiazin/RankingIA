@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-15T05:57:27.466Z",
+ "coletadoEm": "2026-12-16T04:02:21.167Z",
  "fontes": [
   {
    "id": "openai",
@@ -10,7 +10,7 @@
   {
    "id": "anthropic",
    "ok": true,
-   "n": 4
+   "n": 6
   },
   {
    "id": "deepmind",
@@ -50,6 +50,42 @@
  ],
  "itens": [
   {
+   "id": "3234257a61f6",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "titulo": "The judgement bubble",
+   "resumo": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "4474ad40f155",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "titulo": "Dynamic Weird Machine Programming",
+   "resumo": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "6276ecf02783",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "titulo": "AI use is accelerating. So is the gap between companies.",
+   "resumo": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "b998739adf02",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "titulo": "How Meesho lets AI clear low-risk pull requests",
+   "resumo": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "data": "2026-12-15"
+  },
+  {
    "id": "596894ac2d3e",
    "empresa": "OpenAI",
    "fonte": "OpenAI",
@@ -86,12 +122,12 @@
    "data": "2026-12-14"
   },
   {
-   "id": "b14c2b6f4293",
+   "id": "e7d1442e1656",
    "empresa": "OpenAI",
    "fonte": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
-   "titulo": "How teams across MIXI build software with Codex",
-   "resumo": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "resumo": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
    "data": "2026-12-14"
   },
   {
@@ -104,40 +140,22 @@
    "data": "2026-12-14"
   },
   {
-   "id": "e7d1442e1656",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "resumo": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-   "data": "2026-12-14"
+   "id": "497001d711c5",
+   "empresa": "Anthropic",
+   "fonte": "Anthropic",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "titulo": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "resumo": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+   "data": "2026-12-15"
   },
   {
-   "id": "a0beaac744c1",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "titulo": "Introducing GPT‑6.3 Astra",
-   "resumo": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-   "data": "2026-12-11"
-  },
-  {
-   "id": "e9e709dd7903",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-   "titulo": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-   "resumo": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-   "data": "2026-12-11"
-  },
-  {
-   "id": "6038bf24f14a",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/investing-in-san-francisco-housing",
-   "titulo": "Investing in San Francisco",
-   "resumo": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-   "data": "2026-12-10"
+   "id": "12a1b36de72c",
+   "empresa": "Anthropic",
+   "fonte": "Anthropic",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "titulo": "Disrupting a deceptive recruitment operation",
+   "resumo": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+   "data": "2026-12-15"
   },
   {
    "id": "27d1cb96a513",
@@ -176,6 +194,33 @@
    "data": "2026-11-20"
   },
   {
+   "id": "c89a305ded37",
+   "empresa": "Google",
+   "fonte": "Google DeepMind",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "titulo": "Lyria 4: Evolving music generation into co-production",
+   "resumo": "",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "c082269cff0e",
+   "empresa": "Google",
+   "fonte": "Google DeepMind",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "titulo": "How Gemini 4 is helping scientists accelerate their research",
+   "resumo": "",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "ff2380d1c077",
+   "empresa": "Google",
+   "fonte": "Google DeepMind",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "titulo": "Gemini Decision 2: A frontier decision model",
+   "resumo": "",
+   "data": "2026-12-15"
+  },
+  {
    "id": "34019ad79910",
    "empresa": "Google",
    "fonte": "Google DeepMind",
@@ -203,31 +248,40 @@
    "data": "2026-12-10"
   },
   {
-   "id": "00e8920eed20",
+   "id": "cfa097ca476c",
    "empresa": "Google",
-   "fonte": "Google DeepMind",
-   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-   "titulo": "Nano Banana 3 brings precise creative control to your images",
-   "resumo": "",
-   "data": "2026-12-08"
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "titulo": "A more helpful creative agent in Google Flow",
+   "resumo": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+   "data": "2026-12-15"
   },
   {
-   "id": "5568840391b0",
+   "id": "4655025a1918",
    "empresa": "Google",
-   "fonte": "Google DeepMind",
-   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "titulo": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "resumo": "",
-   "data": "2026-12-01"
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "titulo": "How Gemini 4 is helping scientists accelerate their research",
+   "resumo": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+   "data": "2026-12-15"
   },
   {
-   "id": "64c64f6e043c",
+   "id": "a4534d543522",
    "empresa": "Google",
-   "fonte": "Google DeepMind",
-   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "titulo": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "resumo": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-   "data": "2026-12-01"
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "titulo": "How scientists really use AI, according to new data",
+   "resumo": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "77ed80f7ef22",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "titulo": "3 things we learned from 60 million AI interactions",
+   "resumo": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+   "data": "2026-12-15"
   },
   {
    "id": "d6611e3edd57",
@@ -264,42 +318,6 @@
    "titulo": "Our work with the Farm Bureau to support U.S. farmers",
    "resumo": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
    "data": "2026-12-10"
-  },
-  {
-   "id": "ede7fc8631d5",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "titulo": "Try your Google AI Ultra plan in eligible coding agents",
-   "resumo": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-   "data": "2026-12-09"
-  },
-  {
-   "id": "3c6f4e392762",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-   "titulo": "We’re co-designing an AI research assistant for policymakers.",
-   "resumo": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-   "data": "2026-12-09"
-  },
-  {
-   "id": "6beea8712156",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "titulo": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-   "resumo": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-   "data": "2026-12-08"
-  },
-  {
-   "id": "2539737451c2",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-   "titulo": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-   "resumo": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-   "data": "2026-12-08"
   },
   {
    "id": "acaf4ff00d77",
@@ -428,6 +446,24 @@
    "data": "2026-12-02"
   },
   {
+   "id": "21026b9a679b",
+   "empresa": "Microsoft",
+   "fonte": "Microsoft AI",
+   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/15/ai-for-small-businesses-start-small-grow-smart-stay-secure/",
+   "titulo": "AI for small businesses: Start small, grow smart, stay secure",
+   "resumo": "Pick a job your team does every week, decide what AI can see, and measure what it gives your people room to take on next. The post AI for small businesses: Start small, grow smart, stay secure appeared first on The Microsoft Cloud Blog .",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "63c834a5b2c4",
+   "empresa": "Microsoft",
+   "fonte": "Microsoft AI",
+   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/14/accelerating-frontier-transformation-bend-the-curve-on-innovation/",
+   "titulo": "Accelerating Frontier Transformation: Bend the curve on innovation",
+   "resumo": "AI helps organizations accelerate innovation, expand opportunities, and turn ideas into meaningful outcomes through trust and human expertise. The post Accelerating Frontier Transformation: Bend the curve on innovation appeared first on The Microsoft Cloud Blog .",
+   "data": "2026-12-14"
+  },
+  {
    "id": "d152f12b738f",
    "empresa": "Microsoft",
    "fonte": "Microsoft AI",
@@ -455,58 +491,40 @@
    "data": "2026-12-03"
   },
   {
-   "id": "c40c7dec55e4",
-   "empresa": "Microsoft",
-   "fonte": "Microsoft AI",
-   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/",
-   "titulo": "AI adoption takes a culture of change, not just training",
-   "resumo": "Three lessons from organizations building a culture of continuous learning, broad participation, and clear ownership to drive lasting change. The post AI adoption takes a culture of change, not just training appeared first on The Microsoft Cloud Blog .",
-   "data": "2026-12-01"
-  },
-  {
-   "id": "8defbacffd87",
-   "empresa": "Microsoft",
-   "fonte": "Microsoft AI",
-   "url": "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/",
-   "titulo": "From AI ambition to business impact",
-   "resumo": "Most business leaders I meet no longer need to be convinced that AI works. They’ve seen the pilots, the demos and the copilots. The post From AI ambition to business impact appeared first on The Microsoft Cloud Blog .",
-   "data": "2026-11-12"
-  },
-  {
-   "id": "c5a417ef6209",
+   "id": "1696c52903aa",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
-   "titulo": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
-   "resumo": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.",
-   "data": "2026-12-14"
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+   "titulo": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+   "resumo": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
+   "data": "2026-12-15"
   },
   {
-   "id": "86f74d270321",
+   "id": "b475d72c4056",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
-   "titulo": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
-   "resumo": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents.",
-   "data": "2026-12-14"
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+   "titulo": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+   "resumo": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
+   "data": "2026-12-15"
   },
   {
-   "id": "3a577c7284ec",
+   "id": "5d87fe81885a",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-   "titulo": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-   "resumo": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
-   "data": "2026-12-11"
+   "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+   "titulo": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+   "resumo": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.",
+   "data": "2026-12-15"
   },
   {
-   "id": "2153fe773f71",
+   "id": "e4678430e844",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
-   "titulo": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
-   "resumo": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security and observability behind it.",
-   "data": "2026-12-10"
+   "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+   "titulo": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+   "resumo": "Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.",
+   "data": "2026-12-15"
   },
   {
    "id": "66544c793cf5",

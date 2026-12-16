@@ -6,22 +6,15 @@
   ]
  },
  {
-  "chave": "tencent-hy4",
-  "parecidas": [
-   "hy4"
-  ]
- },
- {
   "chave": "muse-ember-1.1",
   "parecidas": [
    "muse-ember"
   ]
  },
  {
-  "chave": "qwen3.8-flash-next",
+  "chave": "tencent-hy4",
   "parecidas": [
-   "qwen3.8",
-   "qwen3.8-flash"
+   "hy4"
   ]
  },
  {
