@@ -12,15 +12,16 @@
   ]
  },
  {
-  "chave": "tencent-hy4-flash",
+  "chave": "qwen3.8-flash-next",
   "parecidas": [
-   "hy4-flash"
+   "qwen3.8",
+   "qwen3.8-flash"
   ]
  },
  {
-  "chave": "beam-1.0",
+  "chave": "tencent-hy4-flash",
   "parecidas": [
-   "beam-1.0-501b-a23b"
+   "hy4-flash"
   ]
  },
  {
@@ -28,6 +29,12 @@
   "parecidas": [
    "mistral-large-4-0",
    "mistral-large"
+  ]
+ },
+ {
+  "chave": "beam-1.0",
+  "parecidas": [
+   "beam-1.0-501b-a23b"
   ]
  },
  {

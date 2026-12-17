@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-16T19:15:42.218Z",
+ "coletadoEm": "2026-12-17T15:32:48.411Z",
  "fontes": [
   {
    "id": "openai",
@@ -50,6 +50,15 @@
  ],
  "itens": [
   {
+   "id": "3bf7f4bcfffb",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "titulo": "PerfectTed is making AI everyone’s advantage",
+   "resumo": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "data": "2026-12-17"
+  },
+  {
    "id": "bab42aca1526",
    "empresa": "OpenAI",
    "fonte": "OpenAI",
@@ -68,21 +77,21 @@
    "data": "2026-12-16"
   },
   {
-   "id": "4474ad40f155",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "titulo": "Dynamic Weird Machine Programming",
-   "resumo": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-   "data": "2026-12-15"
-  },
-  {
    "id": "3234257a61f6",
    "empresa": "OpenAI",
    "fonte": "OpenAI",
    "url": "https://openai.com/index/the-judgement-bubble",
    "titulo": "The judgement bubble",
    "resumo": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "4474ad40f155",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "titulo": "Dynamic Weird Machine Programming",
+   "resumo": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
    "data": "2026-12-15"
   },
   {
@@ -128,15 +137,6 @@
    "url": "https://openai.com/index/preserving-human-understanding",
    "titulo": "Preserving human understanding in the age of superintelligence",
    "resumo": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-   "data": "2026-12-14"
-  },
-  {
-   "id": "6b47347d51fb",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/is-insurance-the-answer",
-   "titulo": "Is insurance the answer?",
-   "resumo": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
    "data": "2026-12-14"
   },
   {
@@ -203,6 +203,15 @@
    "data": "2026-11-20"
   },
   {
+   "id": "1b0d3f6ab7d7",
+   "empresa": "Google",
+   "fonte": "Google DeepMind",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "titulo": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "resumo": "",
+   "data": "2026-12-16"
+  },
+  {
    "id": "486cd75f8f63",
    "empresa": "Google",
    "fonte": "Google DeepMind",
@@ -248,13 +257,13 @@
    "data": "2026-12-11"
   },
   {
-   "id": "1bfd07aab824",
+   "id": "9536f9f14d79",
    "empresa": "Google",
-   "fonte": "Google DeepMind",
-   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "titulo": "Accurate, robust transcription for real-world audio",
-   "resumo": "",
-   "data": "2026-12-10"
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "titulo": "What artists taught us about creative tools in 2026",
+   "resumo": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+   "data": "2026-12-17"
   },
   {
    "id": "49d14c1f92e5",
@@ -317,15 +326,6 @@
    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
    "titulo": "Playground is expanding to more countries and languages around the world.",
    "resumo": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-   "data": "2026-12-10"
-  },
-  {
-   "id": "e3583bb0345f",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-   "titulo": "Search Live adds new visual responses for your voice conversations.",
-   "resumo": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
    "data": "2026-12-10"
   },
   {
@@ -500,6 +500,24 @@
    "data": "2026-12-08"
   },
   {
+   "id": "4c727588d77a",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+   "titulo": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+   "resumo": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
+   "data": "2026-12-16"
+  },
+  {
+   "id": "fc0e13b53d70",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+   "titulo": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+   "resumo": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when evaluating autonomous remediation.",
+   "data": "2026-12-16"
+  },
+  {
    "id": "331406e07c9d",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
@@ -515,24 +533,6 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
    "titulo": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
    "resumo": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
-   "data": "2026-12-15"
-  },
-  {
-   "id": "b475d72c4056",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
-   "titulo": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-   "resumo": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
-   "data": "2026-12-15"
-  },
-  {
-   "id": "5d87fe81885a",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
-   "titulo": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
-   "resumo": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.",
    "data": "2026-12-15"
   },
   {

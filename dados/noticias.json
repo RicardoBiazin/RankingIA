@@ -1,7 +1,33 @@
 {
- "atualizadoEm": "2026-12-16",
+ "atualizadoEm": "2026-12-17",
  "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
  "itens": [
+  {
+   "id": "3bf7f4bcfffb",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "data": "2026-12-17",
+   "titulo": "PerfectTed is making AI everyone’s advantage",
+   "resumo": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "tituloPt": "PerfectTed está tornando a IA uma vantagem para todos",
+   "resumoPt": "Descubra como a PerfectTed usa ChatGPT, Codex e a API da OpenAI para desbloquear criatividade, automatizar fluxos de trabalho e capacitar sua equipe a escalar uma marca global de matcha.",
+   "traduzidoEm": "2026-12-17T15:33:32.971Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "9536f9f14d79",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "data": "2026-12-17",
+   "titulo": "What artists taught us about creative tools in 2026",
+   "resumo": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+   "tituloPt": "O que os artistas nos ensinaram sobre ferramentas criativas em 2026",
+   "resumoPt": "Cineastas, músicos, designers e curadores nos mostraram o que precisam de ferramentas criativas. Aqui estão 4 conclusões de 2026.",
+   "traduzidoEm": "2026-12-17T15:33:32.971Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
   {
    "id": "03613f4deef3",
    "empresa": "Anthropic",
@@ -13,6 +39,19 @@
    "tituloPt": "Avançando o Model Hardware Standard com a Arm",
    "resumoPt": "Estamos trabalhando com a Arm e a HHMI Janelia para expandir a gama de dispositivos físicos que agentes de IA podem operar por meio do Model Hardware Standard.",
    "traduzidoEm": "2026-12-16T19:16:21.916Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "1b0d3f6ab7d7",
+   "empresa": "Google",
+   "fonte": "Google DeepMind",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "data": "2026-12-16",
+   "titulo": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "resumo": "",
+   "tituloPt": "Expandindo a fronteira das conversas naturais com Gemini Live 1 e Gemini Live Duplex 1",
+   "resumoPt": "",
+   "traduzidoEm": "2026-12-17T15:33:32.971Z",
    "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
@@ -68,6 +107,19 @@
    "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
+   "id": "4c727588d77a",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+   "data": "2026-12-16",
+   "titulo": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+   "resumo": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
+   "tituloPt": "Crie fluxos de trabalho de pesquisa de clientes agênticos com AWS Quick e Listen Labs",
+   "resumoPt": "Conecte o servidor MCP da Listen Labs ao AWS Quick para realizar pesquisas de clientes do objetivo aos resultados em uma única conversa. Esta publicação explica como projetar e lançar um teste de conceito moderado por IA com uma etapa de aprovação humana, transformar entrevistas finalizadas em um resumo de descobertas e salvar o processo como uma Skill reutilizável.",
+   "traduzidoEm": "2026-12-17T15:33:32.971Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
    "id": "bab42aca1526",
    "empresa": "OpenAI",
    "fonte": "OpenAI",
@@ -78,6 +130,19 @@
    "tituloPt": "Como a Deutsche Telekom transforma conversa em conexão",
    "resumoPt": "Descubra como a Deutsche Telekom usa modelos da OpenAI e o Codex para criar tradução por IA em tempo real em chamadas telefônicas, quebrando barreiras linguísticas e acelerando a inovação.",
    "traduzidoEm": "2026-12-16T19:16:21.916Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "fc0e13b53d70",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+   "data": "2026-12-16",
+   "titulo": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+   "resumo": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when evaluating autonomous remediation.",
+   "tituloPt": "Como a Sevii cria agentes autônomos de defesa cibernética com Amazon Bedrock",
+   "resumoPt": "A Sevii construiu uma plataforma de Defesa e Remediação Autônoma (ADR) na AWS, usando o Amazon Bedrock para alimentar agentes autônomos Cyber Warrior que caçam, investigam e remediiam ameaças na velocidade da máquina. Esta publicação explora a arquitetura AWS da Sevii, uma implantação de cliente e os controles de segurança a considerar ao avaliar a remediação autônoma.",
+   "traduzidoEm": "2026-12-17T15:33:32.971Z",
    "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
