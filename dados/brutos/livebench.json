@@ -1,6 +1,6 @@
 {
  "fonte": "livebench",
- "coletadoEm": "2026-12-17T15:30:17.272Z",
+ "coletadoEm": "2026-12-18T15:30:21.768Z",
  "release": "2026-12-16",
  "categorias": [
   "Long Agentic",
@@ -340,6 +340,34 @@
    }
   },
   {
+   "origem": "mistral-5-flash",
+   "chave": "mistral-5-flash",
+   "geral": 69.97,
+   "categorias": {
+    "Long Agentic": 46.3,
+    "Reasoning": 91.6,
+    "Coding": 66.3,
+    "Browser": 69.6,
+    "Data Analysis": 81.6,
+    "Research": 76.5,
+    "Design": 78.9
+   }
+  },
+  {
+   "origem": "mistral-5-nano",
+   "chave": "mistral-5-nano",
+   "geral": 64.55,
+   "categorias": {
+    "Long Agentic": 39.5,
+    "Reasoning": 90.1,
+    "Coding": 61.5,
+    "Browser": 58,
+    "Data Analysis": 78.6,
+    "Research": 68.4,
+    "Design": 76.4
+   }
+  },
+  {
    "origem": "mistral-large-4-0",
    "chave": "mistral-large-4-0",
    "geral": 57.01,
@@ -626,6 +654,8 @@
     "mimo-v2.6-pro": 62.23,
     "minimax-m3.1-flash": 61.22,
     "minimax-m4": 69.89,
+    "mistral-5-flash": 69.97,
+    "mistral-5-nano": 64.55,
     "mistral-large-4-0": 57.01,
     "muse-ember-1.1": 66.29,
     "muse-spark-1.3": 65.32,

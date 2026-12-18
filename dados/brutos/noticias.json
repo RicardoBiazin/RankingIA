@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-17T15:32:48.411Z",
+ "coletadoEm": "2026-12-18T15:32:36.643Z",
  "fontes": [
   {
    "id": "openai",
@@ -45,10 +45,19 @@
   {
    "id": "cohere",
    "ok": true,
-   "n": 3
+   "n": 5
   }
  ],
  "itens": [
+  {
+   "id": "7379159793ef",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/global-post-election-report",
+   "titulo": "Global post-election report",
+   "resumo": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+   "data": "2026-12-17"
+  },
   {
    "id": "3bf7f4bcfffb",
    "empresa": "OpenAI",
@@ -128,15 +137,6 @@
    "url": "https://openai.com/index/meet-skydive",
    "titulo": "Meet Skydive",
    "resumo": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-   "data": "2026-12-14"
-  },
-  {
-   "id": "763f7b94f118",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/preserving-human-understanding",
-   "titulo": "Preserving human understanding in the age of superintelligence",
-   "resumo": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
    "data": "2026-12-14"
   },
   {
@@ -257,6 +257,24 @@
    "data": "2026-12-11"
   },
   {
+   "id": "68b223ca4c39",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "titulo": "Introducing EmbeddingGemma for Biomedicine",
+   "resumo": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+   "data": "2026-12-17"
+  },
+  {
+   "id": "839530fbda48",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "titulo": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "resumo": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+   "data": "2026-12-17"
+  },
+  {
    "id": "9536f9f14d79",
    "empresa": "Google",
    "fonte": "Google AI",
@@ -311,22 +329,13 @@
    "data": "2026-12-15"
   },
   {
-   "id": "d6611e3edd57",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-   "titulo": "New updates to SynthID Detector",
-   "resumo": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-   "data": "2026-12-10"
-  },
-  {
-   "id": "6f49eb95de11",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-   "titulo": "Playground is expanding to more countries and languages around the world.",
-   "resumo": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-   "data": "2026-12-10"
+   "id": "ec20de4376ee",
+   "empresa": "Mistral",
+   "fonte": "Mistral AI",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "titulo": "Mistral 5. Nano and Flash",
+   "resumo": "",
+   "data": "2026-12-17"
   },
   {
    "id": "acaf4ff00d77",
@@ -390,15 +399,6 @@
    "titulo": "Mistral Large 4 (Le Chonk) is now open weight",
    "resumo": "The weights of Mistral Large 4 (Le Chonk) are now open. A 1T parameter multimodal model, and best open-weight model for coding, trained in Europe.",
    "data": "2026-10-29"
-  },
-  {
-   "id": "835e678b11fa",
-   "empresa": "Mistral",
-   "fonte": "Mistral AI",
-   "url": "https://mistral.ai/news/voxtral-3/",
-   "titulo": "Voxtral 3: Speech-to-Text, TTS & Voice Agents",
-   "resumo": "Voxtral 3: Mistral's voice agent SDK for real-time speech in 50+ languages, accurate transcription, emotional TTS, deep tool use.",
-   "data": "2026-10-22"
   },
   {
    "id": "ef287b396fa4",
@@ -500,67 +500,85 @@
    "data": "2026-12-08"
   },
   {
-   "id": "4c727588d77a",
+   "id": "78dc2600cdc6",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
-   "titulo": "Build agentic customer research workflows with AWS Quick and Listen Labs",
-   "resumo": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+   "titulo": "Build and refine dashboards through conversation in AWS Quick",
+   "resumo": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author.",
+   "data": "2026-12-17"
+  },
+  {
+   "id": "e66bf235e4a4",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+   "titulo": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+   "resumo": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
+   "data": "2026-12-17"
+  },
+  {
+   "id": "31576207036b",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
+   "titulo": "How operations teams use AWS Quick to achieve operational excellence",
+   "resumo": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by automating cross-system workflows, delivering scheduled reports, and answering questions from your team's collective knowledge in natural language.",
+   "data": "2026-12-17"
+  },
+  {
+   "id": "7f43eb2e292b",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
+   "titulo": "Where to split large models across GPU nodes, Part 1: Training",
+   "resumo": "When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network. In this first of two posts, you build a placement-aware workflow for multi-node training on Amazon EKS and SageMaker HyperPod: verify your EFA transport, read the network topology, choose the layout, order ranks, and schedule for placement.",
+   "data": "2026-12-17"
+  },
+  {
+   "id": "934a65c3ab73",
+   "empresa": "Cohere",
+   "fonte": "Cohere",
+   "url": "https://cohere.com/blog/how-ai-amplifies-what-makes-us-unique",
+   "titulo": "How AI Amplifies Human Creativity",
+   "resumo": "Learn why human uniqueness—curiosity, adaptability, and wonder—remains irreplaceable in the age of artificial intelligence.",
+   "data": "2026-12-17"
+  },
+  {
+   "id": "258113e6d1c6",
+   "empresa": "Cohere",
+   "fonte": "Cohere",
+   "url": "https://cohere.com/blog/video-interview-amd-cohere",
+   "titulo": "AMD and Cohere Partnership",
+   "resumo": "AMD delivers accelerated computing and open software that powers Cohere Compass's search and retrieval. Watch our video with Chris Smith (AMD) to learn more.",
+   "data": "2026-12-17"
+  },
+  {
+   "id": "7fb1018d2444",
+   "empresa": "Cohere",
+   "fonte": "Cohere",
+   "url": "https://cohere.com/blog/introducing-north-code",
+   "titulo": "Introducing North Code",
+   "resumo": "North Code: our sovereign AI coding platform for enterprises. Build and maintain code under a central governance layer and deploy on infrastructure you control.",
+   "data": "2026-12-17"
+  },
+  {
+   "id": "c8d7392533f6",
+   "empresa": "Cohere",
+   "fonte": "Cohere",
+   "url": "https://cohere.com/blog/parse-5-1",
+   "titulo": "Parse 5.1 Accurate Document Parsing for Enterprise",
+   "resumo": "Cohere Parse 5.1 delivers leading document parsing accuracy, support for 80 languages, and higher throughput for $1.00 per 1,000 pages.",
    "data": "2026-12-16"
   },
   {
-   "id": "fc0e13b53d70",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
-   "titulo": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
-   "resumo": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when evaluating autonomous remediation.",
+   "id": "ef00d2c2eb7a",
+   "empresa": "Cohere",
+   "fonte": "Cohere",
+   "url": "https://cohere.com/blog/ai-workflow-exceptions",
+   "titulo": "Finding Time Savings in AI Workflow Exceptions",
+   "resumo": "Even with AI, some cases still need human involvement. Focusing on these exceptions helps you identify new ways to free up time for your team.",
    "data": "2026-12-16"
-  },
-  {
-   "id": "331406e07c9d",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
-   "titulo": "Trust in Depth at work: Let agents do more, on your terms",
-   "resumo": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you delegate work that's hard to undo.",
-   "data": "2026-12-16"
-  },
-  {
-   "id": "1696c52903aa",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
-   "titulo": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-   "resumo": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
-   "data": "2026-12-15"
-  },
-  {
-   "id": "66544c793cf5",
-   "empresa": "Cohere",
-   "fonte": "Cohere",
-   "url": "https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers",
-   "titulo": "How Cohere’s open models help Lemy support frontline workers",
-   "resumo": "Discover how Lemmy pairs Cohere’s open models, Embed, and Rerank to help frontline caseworkers find trusted community resources in seconds.",
-   "data": "2026-12-07"
-  },
-  {
-   "id": "a309e17eedca",
-   "empresa": "Cohere",
-   "fonte": "Cohere",
-   "url": "https://cohere.com/blog/transcribe-2",
-   "titulo": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-   "resumo": "Cohere Transcribe 2 has the lowest English word error rate of any open-weight model as of December 2026. It now comes with a 450M Nano model and word-level timestamps.",
-   "data": "2026-12-07"
-  },
-  {
-   "id": "f621337983d6",
-   "empresa": "Cohere",
-   "fonte": "Cohere",
-   "url": "https://cohere.com/blog/the-cohere-effect",
-   "titulo": "Cohere's Open Science Approach to Human-Centered AI",
-   "resumo": "Discover how Cohere's open science empowers researchers to build AI that understands human expression. Join the movement shaping AI's future.",
-   "data": "2026-12-04"
   }
  ]
 }

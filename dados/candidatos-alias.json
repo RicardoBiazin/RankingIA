@@ -12,10 +12,10 @@
   ]
  },
  {
-  "chave": "qwen3.8-flash-next",
+  "chave": "mistral-large-4",
   "parecidas": [
-   "qwen3.8",
-   "qwen3.8-flash"
+   "mistral-large-4-0",
+   "mistral-large"
   ]
  },
  {
@@ -25,34 +25,9 @@
   ]
  },
  {
-  "chave": "mistral-large-4",
-  "parecidas": [
-   "mistral-large-4-0",
-   "mistral-large"
-  ]
- },
- {
   "chave": "beam-1.0",
   "parecidas": [
    "beam-1.0-501b-a23b"
-  ]
- },
- {
-  "chave": "solar-pro-4",
-  "parecidas": [
-   "solar-pro-4-contributor"
-  ]
- },
- {
-  "chave": "mistral-small-4",
-  "parecidas": [
-   "mistral-small"
-  ]
- },
- {
-  "chave": "muse-glimmer",
-  "parecidas": [
-   "muse-glimmer-30b"
   ]
  },
  {
@@ -65,9 +40,7 @@
   "chave": "muse-spark",
   "parecidas": [
    "muse-spark-open",
-   "muse-spark-1.3-contributor",
    "muse-spark-1.3",
-   "muse-spark-1.2-contributor",
    "muse-spark-1.2",
    "muse-spark-1.1"
   ]
@@ -189,6 +162,18 @@
   "chave": "qwen3.5-flash",
   "parecidas": [
    "qwen3.5-flash-02-23"
+  ]
+ },
+ {
+  "chave": "muse-glimmer",
+  "parecidas": [
+   "muse-glimmer-30b"
+  ]
+ },
+ {
+  "chave": "solar-pro-4",
+  "parecidas": [
+   "solar-pro-4-contributor"
   ]
  },
  {
@@ -342,6 +327,8 @@
  {
   "chave": "mistral",
   "parecidas": [
+   "mistral-5-flash",
+   "mistral-5-nano",
    "mistral-large-4-0",
    "mistral-3-5",
    "mistral-small",
@@ -365,9 +352,10 @@
   ]
  },
  {
-  "chave": "solar-mini-4",
+  "chave": "qwen3.8-flash-next",
   "parecidas": [
-   "solar-mini-4-5"
+   "qwen3.8",
+   "qwen3.8-flash"
   ]
  }
 ]

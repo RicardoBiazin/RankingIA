@@ -1,7 +1,20 @@
 {
- "atualizadoEm": "2026-12-17",
+ "atualizadoEm": "2026-12-18",
  "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
  "itens": [
+  {
+   "id": "258113e6d1c6",
+   "empresa": "Cohere",
+   "fonte": "Cohere",
+   "url": "https://cohere.com/blog/video-interview-amd-cohere",
+   "data": "2026-12-17",
+   "titulo": "AMD and Cohere Partnership",
+   "resumo": "AMD delivers accelerated computing and open software that powers Cohere Compass's search and retrieval. Watch our video with Chris Smith (AMD) to learn more.",
+   "tituloPt": "Parceria entre AMD e Cohere",
+   "resumoPt": "A AMD fornece computação acelerada e software aberto que alimentam a busca e recuperação do Cohere Compass. Assista ao nosso vídeo com Chris Smith (AMD) para saber mais.",
+   "traduzidoEm": "2026-12-18T15:34:43.405Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
   {
    "id": "3bf7f4bcfffb",
    "empresa": "OpenAI",
@@ -13,6 +26,32 @@
    "tituloPt": "PerfectTed está tornando a IA uma vantagem para todos",
    "resumoPt": "Descubra como a PerfectTed usa ChatGPT, Codex e a API da OpenAI para desbloquear criatividade, automatizar fluxos de trabalho e capacitar sua equipe a escalar uma marca global de matcha.",
    "traduzidoEm": "2026-12-17T15:33:32.971Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "7fb1018d2444",
+   "empresa": "Cohere",
+   "fonte": "Cohere",
+   "url": "https://cohere.com/blog/introducing-north-code",
+   "data": "2026-12-17",
+   "titulo": "Introducing North Code",
+   "resumo": "North Code: our sovereign AI coding platform for enterprises. Build and maintain code under a central governance layer and deploy on infrastructure you control.",
+   "tituloPt": "Apresentando o North Code",
+   "resumoPt": "North Code: nossa plataforma soberana de codificação com IA para empresas. Crie e mantenha código sob uma camada central de governança e implante em infraestrutura que você controla.",
+   "traduzidoEm": "2026-12-18T15:34:43.405Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "934a65c3ab73",
+   "empresa": "Cohere",
+   "fonte": "Cohere",
+   "url": "https://cohere.com/blog/how-ai-amplifies-what-makes-us-unique",
+   "data": "2026-12-17",
+   "titulo": "How AI Amplifies Human Creativity",
+   "resumo": "Learn why human uniqueness—curiosity, adaptability, and wonder—remains irreplaceable in the age of artificial intelligence.",
+   "tituloPt": "Como a IA Amplifica a Criatividade Humana",
+   "resumoPt": "Saiba por que a singularidade humana — curiosidade, adaptabilidade e admiração — continua insubstituível na era da inteligência artificial.",
+   "traduzidoEm": "2026-12-18T15:34:43.405Z",
    "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
@@ -130,6 +169,32 @@
    "tituloPt": "Como a Deutsche Telekom transforma conversa em conexão",
    "resumoPt": "Descubra como a Deutsche Telekom usa modelos da OpenAI e o Codex para criar tradução por IA em tempo real em chamadas telefônicas, quebrando barreiras linguísticas e acelerando a inovação.",
    "traduzidoEm": "2026-12-16T19:16:21.916Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "c8d7392533f6",
+   "empresa": "Cohere",
+   "fonte": "Cohere",
+   "url": "https://cohere.com/blog/parse-5-1",
+   "data": "2026-12-16",
+   "titulo": "Parse 5.1 Accurate Document Parsing for Enterprise",
+   "resumo": "Cohere Parse 5.1 delivers leading document parsing accuracy, support for 80 languages, and higher throughput for $1.00 per 1,000 pages.",
+   "tituloPt": "Parse 5.1: Análise Precisa de Documentos para Empresas",
+   "resumoPt": "O Cohere Parse 5.1 oferece precisão líder na análise de documentos, suporte a 80 idiomas e maior taxa de processamento por US$ 1,00 a cada 1.000 páginas.",
+   "traduzidoEm": "2026-12-18T15:34:43.405Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "ef00d2c2eb7a",
+   "empresa": "Cohere",
+   "fonte": "Cohere",
+   "url": "https://cohere.com/blog/ai-workflow-exceptions",
+   "data": "2026-12-16",
+   "titulo": "Finding Time Savings in AI Workflow Exceptions",
+   "resumo": "Even with AI, some cases still need human involvement. Focusing on these exceptions helps you identify new ways to free up time for your team.",
+   "tituloPt": "Encontrando Economia de Tempo nas Exceções de Fluxo de Trabalho com IA",
+   "resumoPt": "Mesmo com IA, alguns casos ainda exigem envolvimento humano. Concentrar-se nessas exceções ajuda a identificar novas maneiras de liberar tempo para sua equipe.",
+   "traduzidoEm": "2026-12-18T15:34:43.405Z",
    "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
