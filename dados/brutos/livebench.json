@@ -1,6 +1,6 @@
 {
  "fonte": "livebench",
- "coletadoEm": "2026-12-18T15:30:21.768Z",
+ "coletadoEm": "2026-12-19T14:49:15.512Z",
  "release": "2026-12-16",
  "categorias": [
   "Long Agentic",
@@ -155,6 +155,20 @@
     "Data Analysis": 85.3,
     "Research": 94.5,
     "Design": 81.7
+   }
+  },
+  {
+   "origem": "gemini-helium",
+   "chave": "gemini-helium",
+   "geral": 80.92,
+   "categorias": {
+    "Long Agentic": 72,
+    "Reasoning": 90.2,
+    "Coding": 73.8,
+    "Browser": 96.1,
+    "Data Analysis": 81.9,
+    "Research": 91.4,
+    "Design": 76
    }
   },
   {
@@ -641,6 +655,7 @@
     "gemini-4-carbon": 82.15,
     "gemini-4-hydrogen": 75.43,
     "gemini-4-neon": 85.69,
+    "gemini-helium": 80.92,
     "glm-5.3-flash": 59.42,
     "glm-5.4": 66.09,
     "gpt-6-luna": 58.3,

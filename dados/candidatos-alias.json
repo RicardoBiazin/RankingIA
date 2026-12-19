@@ -31,6 +31,13 @@
   ]
  },
  {
+  "chave": "muse-glimmer",
+  "parecidas": [
+   "muse-glimmer-1.5",
+   "muse-glimmer-30b"
+  ]
+ },
+ {
   "chave": "gemini-3-pro",
   "parecidas": [
    "gemini-3-pro-image"
@@ -56,6 +63,12 @@
    "qwen3.5-flash-02-23",
    "qwen3.5-plus-02-15",
    "qwen3.5-397b-a17b"
+  ]
+ },
+ {
+  "chave": "muse-ember-1.0",
+  "parecidas": [
+   "muse-ember"
   ]
  },
  {
@@ -95,6 +108,13 @@
   "chave": "grok-4.1",
   "parecidas": [
    "grok"
+  ]
+ },
+ {
+  "chave": "glm-4.5",
+  "parecidas": [
+   "glm",
+   "glm-4.5-air"
   ]
  },
  {
@@ -165,12 +185,6 @@
   ]
  },
  {
-  "chave": "muse-glimmer",
-  "parecidas": [
-   "muse-glimmer-30b"
-  ]
- },
- {
   "chave": "solar-pro-4",
   "parecidas": [
    "solar-pro-4-contributor"
@@ -223,6 +237,12 @@
   "parecidas": [
    "mistral-small",
    "mistral-small-3.2-24b"
+  ]
+ },
+ {
+  "chave": "glm-4.5v",
+  "parecidas": [
+   "glm"
   ]
  },
  {
