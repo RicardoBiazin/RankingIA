@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-20T15:00:35.550Z",
+ "coletadoEm": "2026-12-21T18:27:38.456Z",
  "fontes": [
   {
    "id": "openai",
@@ -50,6 +50,33 @@
  ],
  "itens": [
   {
+   "id": "6c6bf9729b70",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/voyager",
+   "titulo": "Introducing OpenAI Voyager",
+   "resumo": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "data": "2026-12-21"
+  },
+  {
+   "id": "161319e6b534",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "titulo": "GPT-Ada helps physicists make progress on decades-old problems",
+   "resumo": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "data": "2026-12-21"
+  },
+  {
+   "id": "f63c4d8b71c5",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "titulo": "The next generation of game development",
+   "resumo": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "data": "2026-12-21"
+  },
+  {
    "id": "7937d54a3be5",
    "empresa": "OpenAI",
    "fonte": "OpenAI",
@@ -77,6 +104,15 @@
    "data": "2026-12-18"
   },
   {
+   "id": "73dd2a7b8870",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "titulo": "Market beyond your means",
+   "resumo": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "data": "2026-12-18"
+  },
+  {
    "id": "82e2ef08ecd1",
    "empresa": "OpenAI",
    "fonte": "OpenAI",
@@ -95,15 +131,6 @@
    "data": "2026-12-18"
   },
   {
-   "id": "73dd2a7b8870",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/market-beyond-your-means",
-   "titulo": "Market beyond your means",
-   "resumo": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-   "data": "2026-12-18"
-  },
-  {
    "id": "d89c0cd582d7",
    "empresa": "OpenAI",
    "fonte": "OpenAI",
@@ -113,31 +140,13 @@
    "data": "2026-12-18"
   },
   {
-   "id": "7379159793ef",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/global-post-election-report",
-   "titulo": "Global post-election report",
-   "resumo": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-   "data": "2026-12-17"
-  },
-  {
-   "id": "3bf7f4bcfffb",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/perfectted",
-   "titulo": "PerfectTed is making AI everyone’s advantage",
-   "resumo": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-   "data": "2026-12-17"
-  },
-  {
-   "id": "bab42aca1526",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "titulo": "How Deutsche Telekom turns conversation into connection",
-   "resumo": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-   "data": "2026-12-16"
+   "id": "ab58cf1a1316",
+   "empresa": "Anthropic",
+   "fonte": "Anthropic",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "titulo": "Updating Claude’s constitution",
+   "resumo": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+   "data": "2026-12-21"
   },
   {
    "id": "1e81f7a864f1",
@@ -201,15 +210,6 @@
    "titulo": "Joint statement on transition to post-quantum cryptography",
    "resumo": "",
    "data": "2026-12-02"
-  },
-  {
-   "id": "9afed0143cc7",
-   "empresa": "Anthropic",
-   "fonte": "Anthropic",
-   "url": "https://www.anthropic.com/news/ipo-close",
-   "titulo": "Anthropic announces closing of initial public offering",
-   "resumo": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
-   "data": "2026-11-20"
   },
   {
    "id": "1b0d3f6ab7d7",

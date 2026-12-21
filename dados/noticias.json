@@ -1,7 +1,59 @@
 {
- "atualizadoEm": "2026-12-20",
- "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
+ "atualizadoEm": "2026-12-21",
+ "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
  "itens": [
+  {
+   "id": "161319e6b534",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "data": "2026-12-21",
+   "titulo": "GPT-Ada helps physicists make progress on decades-old problems",
+   "resumo": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "tituloPt": "GPT-Ada ajuda físicos a avançar em problemas de décadas",
+   "resumoPt": "Em dois pré-impressos, físicos descrevem como o GPT-Ada os ajudou a modelar um universo em aceleração e a se aproximar da simulação do Modelo Padrão em tempo real.",
+   "traduzidoEm": "2026-12-21T18:29:56.441Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "6c6bf9729b70",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/voyager",
+   "data": "2026-12-21",
+   "titulo": "Introducing OpenAI Voyager",
+   "resumo": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "tituloPt": "Apresentando o OpenAI Voyager",
+   "resumoPt": "O OpenAI Voyager é um novo programa que dá a empresas e pesquisadores acesso aos próximos grandes avanços em capacidades de IA para resolver problemas de longa data e alcançar resultados antes impossíveis.",
+   "traduzidoEm": "2026-12-21T18:29:56.441Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "ab58cf1a1316",
+   "empresa": "Anthropic",
+   "fonte": "Anthropic",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "data": "2026-12-21",
+   "titulo": "Updating Claude’s constitution",
+   "resumo": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+   "tituloPt": "Atualizando a constituição do Claude",
+   "resumoPt": "Atualizamos a constituição do Claude, que descreve o caráter e o comportamento que buscamos no treinamento do Claude.",
+   "traduzidoEm": "2026-12-21T18:29:56.441Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "f63c4d8b71c5",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "data": "2026-12-21",
+   "titulo": "The next generation of game development",
+   "resumo": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "tituloPt": "A próxima geração do desenvolvimento de jogos",
+   "resumoPt": "A OpenAI usou o GPT-Ada para criar dois jogos em duas semanas. Adaptamos o CRITTERZ com os cineastas e construímos o Bite Size Town do zero.",
+   "traduzidoEm": "2026-12-21T18:29:56.441Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
   {
    "id": "1e81f7a864f1",
    "empresa": "Anthropic",
