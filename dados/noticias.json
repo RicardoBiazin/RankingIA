@@ -1,7 +1,59 @@
 {
- "atualizadoEm": "2026-12-21",
- "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "atualizadoEm": "2026-12-22",
+ "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
  "itens": [
+  {
+   "id": "28d968d7b7b0",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "data": "2026-12-22",
+   "titulo": "Opening an OpenAI Office in Canada",
+   "resumo": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "tituloPt": "Abertura de escritório da OpenAI no Canadá",
+   "resumoPt": "A OpenAI está abrindo um escritório em Toronto e contratando localmente. Veja como empresas canadenses usam IA para gerenciar estoques e revisar documentos financeiros.",
+   "traduzidoEm": "2026-12-22T16:23:19.374Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "5ac4b853eee3",
+   "empresa": "Mistral",
+   "fonte": "Mistral AI",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "data": "2026-12-22",
+   "titulo": "Mistral Discovery: Open Science Research Team",
+   "resumo": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+   "tituloPt": "Mistral Discovery: Equipe de Pesquisa em Ciência Aberta",
+   "resumoPt": "O Mistral Discovery é nossa nova equipe de pesquisa para ciência. Modelos, conjuntos de dados e ferramentas abertos construídos com cientistas de física, química e matemática.",
+   "traduzidoEm": "2026-12-22T16:23:19.374Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "f3e7113f70ed",
+   "empresa": "Google",
+   "fonte": "Google DeepMind",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "data": "2026-12-22",
+   "titulo": "Bringing real-time security oversight to AI agents",
+   "resumo": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "tituloPt": "Trazendo supervisão de segurança em tempo real para agentes de IA",
+   "resumoPt": "Uma avaliação inicial do agente de supervisão de segurança integrado do Google DeepMind.",
+   "traduzidoEm": "2026-12-22T16:23:19.374Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "02568edd5c6a",
+   "empresa": "Anthropic",
+   "fonte": "Anthropic",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "data": "2026-12-21",
+   "titulo": "Piloting a speed limit on AI self-improvement",
+   "resumo": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+   "tituloPt": "Testando um limite de velocidade para autoaperfeiçoamento de IA",
+   "resumoPt": "O que aprendemos ao segurar um novo modelo de fronteira longe de pesquisa de capacidades por 14 dias.",
+   "traduzidoEm": "2026-12-22T16:23:19.374Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
   {
    "id": "161319e6b534",
    "empresa": "OpenAI",
@@ -14,6 +66,32 @@
    "resumoPt": "Em dois pré-impressos, físicos descrevem como o GPT-Ada os ajudou a modelar um universo em aceleração e a se aproximar da simulação do Modelo Padrão em tempo real.",
    "traduzidoEm": "2026-12-21T18:29:56.441Z",
    "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "1c9692f31592",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "data": "2026-12-21",
+   "titulo": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "resumo": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "tituloPt": "Hebbia obtém a resposta certa em 40% menos etapas com GPT-6.3",
+   "resumoPt": "Com o GPT-6.3 Astra, a Hebbia ajuda equipes de negócios a gastar menos tempo juntando números e mais tempo avaliando o que eles significam.",
+   "traduzidoEm": "2026-12-22T16:23:19.374Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "1d63b742de83",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+   "data": "2026-12-21",
+   "titulo": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+   "resumo": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+   "tituloPt": "Apresentando o Claude Opus 5.6 e o Claude Sonnet 5.6 na AWS",
+   "resumoPt": "O Claude Opus 5.6 e o Claude Sonnet 5.6 já estão disponíveis no Amazon Bedrock e na Claude Platform na AWS. Saiba o que há de novo em cada modelo, como os dois funcionam juntos e como começar a criar com eles no Amazon Bedrock.",
+   "traduzidoEm": "2026-12-22T16:23:19.374Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
    "id": "6c6bf9729b70",
@@ -29,6 +107,45 @@
    "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
   },
   {
+   "id": "796d9b3784be",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+   "data": "2026-12-21",
+   "titulo": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+   "resumo": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
+   "tituloPt": "Apresentando o EFAv5: Quase uma década de engenharia no AWS Nitro",
+   "resumoPt": "O EFAv5 é a quinta geração do AWS Elastic Fabric Adapter, construído no AWS Nitro System e disponível nos Amazon EC2 P7n UltraServers junto com as instâncias Trn3SR, Trn4 e C9gn. Ele oferece até 10 vezes mais taxa de mensagens, 4 vezes mais throughput e um salto na latência em relação ao EFAv4. Relembramos os princípios que nos trouxeram até aqui.",
+   "traduzidoEm": "2026-12-22T16:23:19.374Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "7bf8937b38a7",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "data": "2026-12-21",
+   "titulo": "70 of our most helpful tips and prompts of 2026",
+   "resumo": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+   "tituloPt": "70 das nossas dicas e prompts mais úteis de 2026",
+   "resumoPt": "Aqui estão 70 das dicas e prompts de IA mais úteis do Google em 2026 para Gemini, Gemini Notebook, Modo IA na Busca, Google Fotos e mais.",
+   "traduzidoEm": "2026-12-22T16:23:19.374Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "996a2b0ffaad",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "data": "2026-12-21",
+   "titulo": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "resumo": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "tituloPt": "Apresentando GPT‑6.2 Cyber e modelos cyber-críticos no Daybreak",
+   "resumoPt": "Conheça o GPT-6.2 Cyber, o mais novo modelo de cibersegurança da OpenAI para pesquisa de vulnerabilidades e engenharia reversa de binários, com acesso antecipado pelo Daybreak Red.",
+   "traduzidoEm": "2026-12-22T16:23:19.374Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
    "id": "ab58cf1a1316",
    "empresa": "Anthropic",
    "fonte": "Anthropic",
@@ -42,6 +159,19 @@
    "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
   },
   {
+   "id": "f0ef3d66e0c0",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+   "data": "2026-12-21",
+   "titulo": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+   "resumo": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard.",
+   "tituloPt": "Calibre juízes LLM com especialistas humanos usando geração de conjuntos de dados na avaliação do Amazon Bedrock AgentCore",
+   "resumoPt": "Alinhe um avaliador LLM-como-juiz com avaliações de especialistas humanos usando geração de conjuntos de dados no Amazon Bedrock AgentCore. Construa um conjunto de calibração a partir de sessões armazenadas, capture a verdade fundamental e pontuações de especialistas no assunto, compare juízes candidatos contra essa referência e version o juiz e o conjunto de dados para que futuras mudanças no agente sejam medidas contra o mesmo padrão.",
+   "traduzidoEm": "2026-12-22T16:23:19.374Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
    "id": "f63c4d8b71c5",
    "empresa": "OpenAI",
    "fonte": "OpenAI",
@@ -53,6 +183,19 @@
    "resumoPt": "A OpenAI usou o GPT-Ada para criar dois jogos em duas semanas. Adaptamos o CRITTERZ com os cineastas e construímos o Bite Size Town do zero.",
    "traduzidoEm": "2026-12-21T18:29:56.441Z",
    "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "ff61a7f527a7",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+   "data": "2026-12-21",
+   "titulo": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+   "resumo": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure.",
+   "tituloPt": "Migração de ETL legado com SnapLogic e Amazon Bedrock AgentCore",
+   "resumoPt": "A SnapLogic criou o SLIM (SnapLogic Intelligent Modernizer), uma ferramenta de ETL e migração de sistemas legados baseada em IA no Amazon Bedrock AgentCore que automatiza todo o ciclo de vida de migração de cinco fases. Saiba como um runtime de agente gerenciado permitiu à SnapLogic reduzir os custos de migração em até 80% e ir do conceito à produção sem construir sua própria infraestrutura de agentes.",
+   "traduzidoEm": "2026-12-22T16:23:19.374Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
    "id": "1e81f7a864f1",

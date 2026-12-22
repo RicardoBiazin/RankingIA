@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-21T18:27:38.456Z",
+ "coletadoEm": "2026-12-22T16:22:48.671Z",
  "fontes": [
   {
    "id": "openai",
@@ -50,6 +50,15 @@
  ],
  "itens": [
   {
+   "id": "28d968d7b7b0",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "titulo": "Opening an OpenAI Office in Canada",
+   "resumo": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "data": "2026-12-22"
+  },
+  {
    "id": "6c6bf9729b70",
    "empresa": "OpenAI",
    "fonte": "OpenAI",
@@ -74,6 +83,24 @@
    "url": "https://openai.com/index/next-generation-game-development",
    "titulo": "The next generation of game development",
    "resumo": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "data": "2026-12-21"
+  },
+  {
+   "id": "1c9692f31592",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "titulo": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "resumo": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "data": "2026-12-21"
+  },
+  {
+   "id": "996a2b0ffaad",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "titulo": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "resumo": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
    "data": "2026-12-21"
   },
   {
@@ -104,15 +131,6 @@
    "data": "2026-12-18"
   },
   {
-   "id": "73dd2a7b8870",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/market-beyond-your-means",
-   "titulo": "Market beyond your means",
-   "resumo": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-   "data": "2026-12-18"
-  },
-  {
    "id": "82e2ef08ecd1",
    "empresa": "OpenAI",
    "fonte": "OpenAI",
@@ -122,22 +140,13 @@
    "data": "2026-12-18"
   },
   {
-   "id": "d0c14dbf5a76",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/qodo",
-   "titulo": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "resumo": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-   "data": "2026-12-18"
-  },
-  {
-   "id": "d89c0cd582d7",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/faster-inference-with-etched",
-   "titulo": "From better models to faster inference with Etched",
-   "resumo": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-   "data": "2026-12-18"
+   "id": "02568edd5c6a",
+   "empresa": "Anthropic",
+   "fonte": "Anthropic",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "titulo": "Piloting a speed limit on AI self-improvement",
+   "resumo": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+   "data": "2026-12-21"
   },
   {
    "id": "ab58cf1a1316",
@@ -203,13 +212,13 @@
    "data": "2026-12-05"
   },
   {
-   "id": "276e5717eafe",
-   "empresa": "Anthropic",
-   "fonte": "Anthropic",
-   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-   "titulo": "Joint statement on transition to post-quantum cryptography",
-   "resumo": "",
-   "data": "2026-12-02"
+   "id": "f3e7113f70ed",
+   "empresa": "Google",
+   "fonte": "Google DeepMind",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "titulo": "Bringing real-time security oversight to AI agents",
+   "resumo": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "data": "2026-12-22"
   },
   {
    "id": "1b0d3f6ab7d7",
@@ -257,13 +266,13 @@
    "data": "2026-12-15"
   },
   {
-   "id": "34019ad79910",
+   "id": "7bf8937b38a7",
    "empresa": "Google",
-   "fonte": "Google DeepMind",
-   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-   "titulo": "Easing power grid congestion",
-   "resumo": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-   "data": "2026-12-11"
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "titulo": "70 of our most helpful tips and prompts of 2026",
+   "resumo": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+   "data": "2026-12-21"
   },
   {
    "id": "2311d667b147",
@@ -329,13 +338,13 @@
    "data": "2026-12-15"
   },
   {
-   "id": "a4534d543522",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "titulo": "How scientists really use AI, according to new data",
-   "resumo": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-   "data": "2026-12-15"
+   "id": "5ac4b853eee3",
+   "empresa": "Mistral",
+   "fonte": "Mistral AI",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "titulo": "Mistral Discovery: Open Science Research Team",
+   "resumo": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+   "data": "2026-12-22"
   },
   {
    "id": "ec20de4376ee",
@@ -399,15 +408,6 @@
    "titulo": "Build Enterprise Agents, Workflows & Apps in Mistral Studio",
    "resumo": "Build and deploy enterprise agents, workflows and apps faster with Mistral Studio and Le Chonk full control over your models, data and infrastructure.",
    "data": "2026-11-05"
-  },
-  {
-   "id": "779b541ff77b",
-   "empresa": "Mistral",
-   "fonte": "Mistral AI",
-   "url": "https://mistral.ai/news/mistral-large-4-oss/",
-   "titulo": "Mistral Large 4 (Le Chonk) is now open weight",
-   "resumo": "The weights of Mistral Large 4 (Le Chonk) are now open. A 1T parameter multimodal model, and best open-weight model for coding, trained in Europe.",
-   "data": "2026-10-29"
   },
   {
    "id": "ef287b396fa4",
@@ -509,40 +509,40 @@
    "data": "2026-12-08"
   },
   {
-   "id": "8ca9653b2f31",
+   "id": "f0ef3d66e0c0",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
-   "titulo": "Introducing GLM 5.4 on Amazon Bedrock",
-   "resumo": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
-   "data": "2026-12-18"
+   "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+   "titulo": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+   "resumo": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard.",
+   "data": "2026-12-21"
   },
   {
-   "id": "f5ad7a2c1b75",
+   "id": "1d63b742de83",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
-   "titulo": "Set numeric targets in Amazon SageMaker AI inference recommendations",
-   "resumo": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
-   "data": "2026-12-18"
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+   "titulo": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+   "resumo": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+   "data": "2026-12-21"
   },
   {
-   "id": "e1aff37a12f5",
+   "id": "ff61a7f527a7",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
-   "titulo": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-   "resumo": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success.",
-   "data": "2026-12-18"
+   "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+   "titulo": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+   "resumo": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure.",
+   "data": "2026-12-21"
   },
   {
-   "id": "78dc2600cdc6",
+   "id": "796d9b3784be",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
-   "titulo": "Build and refine dashboards through conversation in AWS Quick",
-   "resumo": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author.",
-   "data": "2026-12-17"
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+   "titulo": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+   "resumo": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
+   "data": "2026-12-21"
   },
   {
    "id": "934a65c3ab73",
