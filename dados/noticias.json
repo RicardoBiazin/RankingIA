@@ -1,7 +1,20 @@
 {
- "atualizadoEm": "2026-12-22",
- "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
+ "atualizadoEm": "2026-12-23",
+ "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
  "itens": [
+  {
+   "id": "02ccfe3668f1",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+   "data": "2026-12-22",
+   "titulo": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+   "resumo": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
+   "tituloPt": "Zuora fecha o loop de otimização de agentes: transformando traces de produção em RL agente com Amazon Bedrock AgentCore e Amazon SageMaker AI",
+   "resumoPt": "A Zuora moveu seu agente de triagem de incidentes de plantão do Claude Sonnet 4.5 para o modelo de pesos abertos Qwen3.6-27B usando apenas traces de produção. Com a otimização do Amazon Bedrock AgentCore e o aprendizado por reforço multi-turno do Amazon SageMaker AI, a Zuora elevou o recall de incidentes P2 de 45,3% para 93,3% em tráfego shadow ao vivo, sem necessidade de dados rotulados por humanos.",
+   "traduzidoEm": "2026-12-23T16:14:12.660Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
   {
    "id": "28d968d7b7b0",
    "empresa": "OpenAI",
@@ -16,6 +29,19 @@
    "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
+   "id": "36840949cab3",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+   "data": "2026-12-22",
+   "titulo": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+   "resumo": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.",
+   "tituloPt": "Crie políticas Dogwood no seu agente de codificação para Amazon Bedrock AgentCore",
+   "resumoPt": "A skill writing-agentcore-policy transforma regras de política em linguagem natural em políticas Dogwood validadas para Amazon Bedrock AgentCore, diretamente dentro do seu agente de codificação. Este post mostra como a skill traduz o documento de política de um banco, quais decisões de autoria ela toma e como a redação de uma regra molda a política que você recebe.",
+   "traduzidoEm": "2026-12-23T16:14:12.660Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
    "id": "5ac4b853eee3",
    "empresa": "Mistral",
    "fonte": "Mistral AI",
@@ -27,6 +53,58 @@
    "resumoPt": "O Mistral Discovery é nossa nova equipe de pesquisa para ciência. Modelos, conjuntos de dados e ferramentas abertos construídos com cientistas de física, química e matemática.",
    "traduzidoEm": "2026-12-22T16:23:19.374Z",
    "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "8cffe9330411",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+   "data": "2026-12-22",
+   "titulo": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+   "resumo": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
+   "tituloPt": "De palavras-chave à intenção: como a Nice One criou busca de produtos em árabe com IA no Amazon Bedrock",
+   "resumoPt": "A Nice One, uma plataforma líder de comércio eletrônico de beleza e cuidados pessoais na Arábia Saudita, substituiu a busca por palavras-chave por busca semântica com IA no Amazon Bedrock e no Amazon OpenSearch Service. Veja como a equipe criou busca em árabe com consciência de intenção, as escolhas pragmáticas de engenharia que fez e os resultados entregues aos clientes.",
+   "traduzidoEm": "2026-12-23T16:14:12.660Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "a13bc945143f",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+   "data": "2026-12-22",
+   "titulo": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+   "resumo": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
+   "tituloPt": "Crie um agente Text-to-SQL autocorretivo com cache semântico no Amazon Bedrock",
+   "resumoPt": "Implante um agente Text-to-SQL autocorretivo no Amazon Bedrock com o Strands Agents SDK. Um único modelo AWS CloudFormation provisiona o armazenamento vetorial, o cache semântico e os conectores multi-engine para Amazon Redshift, Amazon RDS e Snowflake, implantável em menos de 30 minutos no AgentCore runtime com observabilidade completa.",
+   "traduzidoEm": "2026-12-23T16:14:12.660Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "aeb6ccc70b9b",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "data": "2026-12-22",
+   "titulo": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "resumo": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "tituloPt": "O novo ChatGPT for Financial Services fica mais inteligente com GPT-6.3 Astra",
+   "resumoPt": "Explore o novo ChatGPT for Financial Services com GPT-6.3 Astra: raciocínio financeiro mais avançado, busca financeira aprimorada, ferramentas de triagem de empresas e dados financeiros expandidos.",
+   "traduzidoEm": "2026-12-23T16:14:12.660Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "c0efd3bb69fc",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "data": "2026-12-22",
+   "titulo": "An update on OpenAI’s approach to safety cases",
+   "resumo": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "tituloPt": "Uma atualização sobre a abordagem da OpenAI a casos de segurança",
+   "resumoPt": "A OpenAI usa casos de segurança para decidir quando iniciar ou pausar um treinamento. Explicamos como as equipes avaliam alinhamento, contenção e monitoramento.",
+   "traduzidoEm": "2026-12-23T16:14:12.660Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
   },
   {
    "id": "f3e7113f70ed",

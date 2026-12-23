@@ -1,40 +1,40 @@
 {
  "openrouter": {
   "ok": true,
-  "coletadoEm": "2026-12-22T16:20:39.443Z",
-  "tentativa": "2026-12-22T16:20:39.443Z"
+  "coletadoEm": "2026-12-23T16:08:19.085Z",
+  "tentativa": "2026-12-23T16:08:19.085Z"
  },
  "livebench": {
   "ok": true,
-  "coletadoEm": "2026-12-22T16:20:39.795Z",
-  "tentativa": "2026-12-22T16:20:39.795Z"
+  "coletadoEm": "2026-12-23T16:08:19.738Z",
+  "tentativa": "2026-12-23T16:08:19.738Z"
  },
  "lmarena": {
   "ok": true,
-  "coletadoEm": "2026-12-22T16:20:41.297Z",
-  "tentativa": "2026-12-22T16:20:41.297Z"
+  "coletadoEm": "2026-12-23T16:08:21.691Z",
+  "tentativa": "2026-12-23T16:08:21.691Z"
  },
  "artificialanalysis": {
   "ok": true,
-  "coletadoEm": "2026-12-22T16:20:41.864Z",
-  "tentativa": "2026-12-22T16:20:41.864Z"
+  "coletadoEm": "2026-12-23T16:08:22.984Z",
+  "tentativa": "2026-12-23T16:08:22.984Z"
  },
  "cambio": {
   "ok": true,
-  "coletadoEm": "2026-12-22T16:20:42.721Z",
-  "tentativa": "2026-12-22T16:20:42.721Z"
+  "coletadoEm": "2026-12-23T16:08:23.277Z",
+  "tentativa": "2026-12-23T16:08:23.277Z"
  },
  "noticias": {
   "ok": true,
-  "coletadoEm": "2026-12-22T16:22:48.671Z",
-  "tentativa": "2026-12-22T16:22:48.671Z"
+  "coletadoEm": "2026-12-23T16:10:23.858Z",
+  "tentativa": "2026-12-23T16:10:23.858Z"
  },
  "traducao": {
   "ok": true,
-  "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
-  "traduzidas": 11,
+  "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "traduzidas": 6,
   "pendentes": 0,
   "erro": null,
-  "tentativa": "2026-12-22T16:22:48.717Z"
+  "tentativa": "2026-12-23T16:10:23.890Z"
  }
 }

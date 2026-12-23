@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-22T16:22:48.671Z",
+ "coletadoEm": "2026-12-23T16:10:23.858Z",
  "fontes": [
   {
    "id": "openai",
@@ -49,6 +49,24 @@
   }
  ],
  "itens": [
+  {
+   "id": "aeb6ccc70b9b",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "titulo": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "resumo": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "data": "2026-12-22"
+  },
+  {
+   "id": "c0efd3bb69fc",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "titulo": "An update on OpenAI’s approach to safety cases",
+   "resumo": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "data": "2026-12-22"
+  },
   {
    "id": "28d968d7b7b0",
    "empresa": "OpenAI",
@@ -119,24 +137,6 @@
    "url": "https://openai.com/index/how-we-built-intelligent-ui",
    "titulo": "How we built Intelligent UI in ChatGPT",
    "resumo": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-   "data": "2026-12-18"
-  },
-  {
-   "id": "3aeade938fba",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "titulo": "Introducing GPT-Live-1.2 with full-duplex video",
-   "resumo": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-   "data": "2026-12-18"
-  },
-  {
-   "id": "82e2ef08ecd1",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "titulo": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "resumo": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
    "data": "2026-12-18"
   },
   {
@@ -509,40 +509,40 @@
    "data": "2026-12-08"
   },
   {
-   "id": "f0ef3d66e0c0",
+   "id": "02ccfe3668f1",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
-   "titulo": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-   "resumo": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard.",
-   "data": "2026-12-21"
+   "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+   "titulo": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+   "resumo": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
+   "data": "2026-12-22"
   },
   {
-   "id": "1d63b742de83",
+   "id": "8cffe9330411",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
-   "titulo": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-   "resumo": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
-   "data": "2026-12-21"
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+   "titulo": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+   "resumo": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
+   "data": "2026-12-22"
   },
   {
-   "id": "ff61a7f527a7",
+   "id": "a13bc945143f",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-   "titulo": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-   "resumo": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure.",
-   "data": "2026-12-21"
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+   "titulo": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+   "resumo": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
+   "data": "2026-12-22"
   },
   {
-   "id": "796d9b3784be",
+   "id": "36840949cab3",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
-   "titulo": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
-   "resumo": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
-   "data": "2026-12-21"
+   "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+   "titulo": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+   "resumo": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.",
+   "data": "2026-12-22"
   },
   {
    "id": "934a65c3ab73",
@@ -568,7 +568,7 @@
    "fonte": "Cohere",
    "url": "https://cohere.com/blog/introducing-north-code",
    "titulo": "Introducing North Code",
-   "resumo": "North Code: our sovereign AI coding platform for enterprises. Build and maintain code under a central governance layer and deploy on infrastructure you control.",
+   "resumo": "North Code: our sovereign AI coding platform for enterprises. Build and maintain code with centralized governance on infrastructure you control.",
    "data": "2026-12-17"
   },
   {

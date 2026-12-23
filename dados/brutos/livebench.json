@@ -1,6 +1,6 @@
 {
  "fonte": "livebench",
- "coletadoEm": "2026-12-22T16:20:39.795Z",
+ "coletadoEm": "2026-12-23T16:08:19.738Z",
  "release": "2026-12-16",
  "categorias": [
   "Long Agentic",
@@ -438,6 +438,20 @@
    }
   },
   {
+   "origem": "muse-glimmer-1.5",
+   "chave": "muse-glimmer-1.5",
+   "geral": 61.18,
+   "categorias": {
+    "Long Agentic": 37,
+    "Reasoning": 86.9,
+    "Coding": 55.6,
+    "Browser": 48.4,
+    "Data Analysis": 77.2,
+    "Research": 81.3,
+    "Design": 66.3
+   }
+  },
+  {
    "origem": "muse-spark-1.3",
    "chave": "muse-spark-1.3",
    "geral": 65.32,
@@ -703,6 +717,7 @@
     "mistral-5-nano": 64.55,
     "mistral-large-4-0": 57.01,
     "muse-ember-1.1": 66.29,
+    "muse-glimmer-1.5": 61.18,
     "muse-spark-1.3": 65.32,
     "muse-wonder-1.0": 67.77,
     "nemotron-super-vl-3.5-nvfp4": 39.28,
