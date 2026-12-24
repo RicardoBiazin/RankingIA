@@ -1,6 +1,6 @@
 {
- "atualizadoEm": "2026-12-23",
- "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "atualizadoEm": "2026-12-24",
+ "modelo": "google/gemma-3-12b-it",
  "itens": [
   {
    "id": "02ccfe3668f1",

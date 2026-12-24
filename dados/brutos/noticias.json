@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-23T16:10:23.858Z",
+ "coletadoEm": "2026-12-24T16:02:30.015Z",
  "fontes": [
   {
    "id": "openai",
@@ -49,6 +49,24 @@
   }
  ],
  "itens": [
+  {
+   "id": "47c8b3394061",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/animating-worlds",
+   "titulo": "Animating worlds",
+   "resumo": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "data": "2026-12-23"
+  },
+  {
+   "id": "11af01232ac1",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "titulo": "A Sonnet for Another Machine",
+   "resumo": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "data": "2026-12-23"
+  },
   {
    "id": "aeb6ccc70b9b",
    "empresa": "OpenAI",
@@ -120,24 +138,6 @@
    "titulo": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
    "resumo": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
    "data": "2026-12-21"
-  },
-  {
-   "id": "7937d54a3be5",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/human-oversight-of-ai-research",
-   "titulo": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "resumo": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-   "data": "2026-12-18"
-  },
-  {
-   "id": "d7e1ba763c15",
-   "empresa": "OpenAI",
-   "fonte": "OpenAI",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
-   "titulo": "How we built Intelligent UI in ChatGPT",
-   "resumo": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-   "data": "2026-12-18"
   },
   {
    "id": "02568edd5c6a",
@@ -509,40 +509,40 @@
    "data": "2026-12-08"
   },
   {
-   "id": "02ccfe3668f1",
+   "id": "63d65173e7b2",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-   "titulo": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
-   "resumo": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
-   "data": "2026-12-22"
+   "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+   "titulo": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+   "resumo": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+   "data": "2026-12-24"
   },
   {
-   "id": "8cffe9330411",
+   "id": "8af6fc305d86",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
-   "titulo": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
-   "resumo": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
-   "data": "2026-12-22"
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+   "titulo": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+   "resumo": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
+   "data": "2026-12-23"
   },
   {
-   "id": "a13bc945143f",
+   "id": "b520d746d426",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
-   "titulo": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
-   "resumo": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
-   "data": "2026-12-22"
+   "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+   "titulo": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+   "resumo": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
+   "data": "2026-12-23"
   },
   {
-   "id": "36840949cab3",
+   "id": "caf8bc5167ff",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
-   "titulo": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
-   "resumo": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.",
-   "data": "2026-12-22"
+   "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+   "titulo": "Centralize your dashboards in AWS Quick with agentic BI migration",
+   "resumo": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
+   "data": "2026-12-23"
   },
   {
    "id": "934a65c3ab73",

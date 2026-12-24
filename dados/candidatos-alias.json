@@ -1,14 +1,14 @@
 [
  {
-  "chave": "kimi-k3.2-flash",
-  "parecidas": [
-   "kimi"
-  ]
- },
- {
   "chave": "muse-wonder-full",
   "parecidas": [
    "muse-wonder"
+  ]
+ },
+ {
+  "chave": "kimi-k3.2-flash",
+  "parecidas": [
+   "kimi"
   ]
  },
  {
@@ -155,6 +155,12 @@
   ]
  },
  {
+  "chave": "inkling-small",
+  "parecidas": [
+   "inkling"
+  ]
+ },
+ {
   "chave": "kimi-k2-turbo",
   "parecidas": [
    "kimi"
@@ -209,15 +215,15 @@
   ]
  },
  {
-  "chave": "grok-3-mini",
-  "parecidas": [
-   "grok"
-  ]
- },
- {
   "chave": "mistral-3",
   "parecidas": [
    "mistral-3-5"
+  ]
+ },
+ {
+  "chave": "grok-3-mini",
+  "parecidas": [
+   "grok"
   ]
  },
  {
