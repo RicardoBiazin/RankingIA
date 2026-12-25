@@ -1,7 +1,85 @@
 {
- "atualizadoEm": "2026-12-24",
- "modelo": "google/gemma-3-12b-it",
+ "atualizadoEm": "2026-12-25",
+ "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
  "itens": [
+  {
+   "id": "63d65173e7b2",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+   "data": "2026-12-24",
+   "titulo": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+   "resumo": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+   "tituloPt": "Traga guardrails de terceiros para seus agentes de IA no Amazon Bedrock AgentCore",
+   "resumoPt": "Amazon Bedrock AgentCore agora suporta guardrails de terceiros, para que você possa aplicar verificações de segurança de provedores que já usa a prompts de agentes, respostas de modelos e interações de ferramentas. A política do AgentCore toma a decisão final de permitir ou negar fora do código do agente.",
+   "traduzidoEm": "2026-12-25T16:13:42.941Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "11af01232ac1",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "data": "2026-12-23",
+   "titulo": "A Sonnet for Another Machine",
+   "resumo": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "tituloPt": "Um Soneto para Outra Máquina",
+   "resumoPt": "OpenAI investiga comportamentos criativos e sociais inesperados em equipes de agentes de AI e explora as implicações para alinhamento e controle.",
+   "traduzidoEm": "2026-12-25T16:13:42.941Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "47c8b3394061",
+   "empresa": "OpenAI",
+   "fonte": "OpenAI",
+   "url": "https://openai.com/index/animating-worlds",
+   "data": "2026-12-23",
+   "titulo": "Animating worlds",
+   "resumo": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "tituloPt": "Animando mundos",
+   "resumoPt": "Uma prévia mais aprofundada de como os artistas podem usar IA para criar e refinar animações totalmente editáveis.",
+   "traduzidoEm": "2026-12-25T16:13:42.941Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "8af6fc305d86",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+   "data": "2026-12-23",
+   "titulo": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+   "resumo": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
+   "tituloPt": "Como a Hewlett Packard Enterprise (HPE) construiu a gestão financeira multicloud com AWS Quick",
+   "resumoPt": "A equipe de FinOps da HPE tornou a gestão de custos multicloud self-service ao criar uma camada semântica com tecnologia de IA no AWS Quick. Engenheiros e executivos agora podem fazer perguntas em linguagem natural sobre os custos da AWS e de outros provedores de nuvem e obter respostas rápidas e confiáveis em segundos, em vez de abrir um ticket e esperar pela equipe de FinOps.",
+   "traduzidoEm": "2026-12-25T16:13:42.941Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "b520d746d426",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+   "data": "2026-12-23",
+   "titulo": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+   "resumo": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
+   "tituloPt": "O primeiro grupo de usuários AWS Quick de Seattle: dias de trabalho mais inteligentes com IA agente",
+   "resumoPt": "Uma recapitulação do primeiro encontro do grupo de usuários AWS Quick de Seattle, onde mais de 120 participantes aprenderam e construíram com IA agente usando o AWS Quick, incluindo um \"segundo cérebro\" pessoal que roda na sua agenda e e-mail e um aplicativo construído e publicado em uma única sessão.",
+   "traduzidoEm": "2026-12-25T16:13:42.941Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "caf8bc5167ff",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+   "data": "2026-12-23",
+   "titulo": "Centralize your dashboards in AWS Quick with agentic BI migration",
+   "resumo": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
+   "tituloPt": "Centralize seus painéis no AWS Quick com migração de BI agente",
+   "resumoPt": "A migração de BI no AWS Quick reconstrói um painel existente do Tableau ou Power BI como uma análise do AWS Quick Sight a partir de uma única conversa no Quick chat. Faça upload de um arquivo ou selecione um de uma conta conectada, aprove um plano de migração e obtenha uma análise funcional mais um relatório do que foi migrado, aproximado ou deixado para concluir.",
+   "traduzidoEm": "2026-12-25T16:13:42.941Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
   {
    "id": "02ccfe3668f1",
    "empresa": "Amazon",
@@ -2523,58 +2601,6 @@
    "resumoPt": "Voxtral 3: o SDK de agentes de voz da Mistral para fala em tempo real em mais de 50 idiomas, com transcrição precisa, síntese de voz emotiva e uso profundo de ferramentas.",
    "traduzidoEm": "2026-12-03T18:45:32.353Z",
    "modelo": "claude-sonnet-5-5 (carga inicial)"
-  },
-  {
-   "id": "98d45c75b11c",
-   "empresa": "Anthropic",
-   "fonte": "Anthropic",
-   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-   "data": "2026-10-22",
-   "titulo": "Open call for guest investigators in the life sciences",
-   "resumo": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
-   "tituloPt": "Chamada aberta para pesquisadores convidados em ciências da vida",
-   "resumoPt": "Hoje convidamos membros da comunidade de ciências da vida a se candidatar para trabalhar conosco em projetos especiais.",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
-  },
-  {
-   "id": "db9c355075ab",
-   "empresa": "Anthropic",
-   "fonte": "Anthropic",
-   "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
-   "data": "2026-10-08",
-   "titulo": "Introducing the Anthropic Cyber Mission",
-   "resumo": "",
-   "tituloPt": "Apresentando a Missão Cibernética da Anthropic",
-   "resumoPt": "",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
-  },
-  {
-   "id": "a22a6ca92e5c",
-   "empresa": "Anthropic",
-   "fonte": "Anthropic",
-   "url": "https://www.anthropic.com/news/cyber-verification-program",
-   "data": "2026-10-06",
-   "titulo": "Expanding the Cyber Verification Program",
-   "resumo": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.",
-   "tituloPt": "Ampliando o Programa de Verificação Cibernética",
-   "resumoPt": "Estamos lançando uma versão nova e ampliada do nosso Programa de Verificação Cibernética (CVP), que disponibiliza capacidades cibernéticas avançadas e classificadores de bloqueio reduzidos a profissionais de segurança qualificados.",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
-  },
-  {
-   "id": "12d6bd2feb1c",
-   "empresa": "Microsoft",
-   "fonte": "Microsoft AI",
-   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/10/05/sovereign-ai-accelerate-innovation-with-control-and-choice/",
-   "data": "2026-10-05",
-   "titulo": "Sovereign AI: Accelerate innovation with control and choice",
-   "resumo": "Explore how Microsoft and NVIDIA are helping organizations advance sovereign AI with greater control, choice, flexibility, and resilience across cloud, edge, and customer-controlled environments. The post Sovereign AI: Accelerate innovation with control and choice appeared first on The Microsoft Cloud Blog .",
-   "tituloPt": "IA Soberana: Acelere a inovação com controle e escolha",
-   "resumoPt": "Explore como a Microsoft e a NVIDIA estão ajudando organizações a avançar na IA soberana com maior controle, escolha, flexibilidade e resiliência em nuvem, borda e ambientes controlados pelo cliente. O post IA Soberana: Acelere a inovação com controle e escolha apareceu primeiro no The Microsoft Cloud Blog.",
-   "traduzidoEm": "2026-12-04T01:01:30.950Z",
-   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   }
  ]
 }
