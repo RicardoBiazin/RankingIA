@@ -1,5 +1,7 @@
 # RankingIA
 
+**Página da ferramenta:** https://biazin.com.br/ferramentas/rankingia/
+
 Ranking de modelos de IA (LLMs) em português, no ar em **https://rankingia.biazin.com.br**.
 
 O site junta placares públicos numa nota de 0 a 100 e mostra preço, contexto e pesos abertos ao lado. As telas são estas:
