@@ -1,7 +1,20 @@
 {
- "atualizadoEm": "2026-12-26",
+ "atualizadoEm": "2026-12-27",
  "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
  "itens": [
+  {
+   "id": "7ae5d5093d75",
+   "empresa": "Google",
+   "fonte": "Google DeepMind",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "data": "2026-12-27",
+   "titulo": "Dedicated cryptanalysis safeguards for Gemini",
+   "resumo": "",
+   "tituloPt": "Salvaguardas dedicadas de criptoanálise para o Gemini",
+   "resumoPt": "",
+   "traduzidoEm": "2026-12-27T15:51:17.328Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
   {
    "id": "63d65173e7b2",
    "empresa": "Amazon",
@@ -2586,19 +2599,6 @@
    "resumo": "We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program.",
    "tituloPt": "O programa IA para a Ciência se expande para fundações e instituições",
    "resumoPt": "Destacamos 20 fundações científicas, instituições e grupos de pesquisa de todo o mundo com os quais firmamos parceria na expansão do nosso programa IA para a Ciência.",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
-  },
-  {
-   "id": "835e678b11fa",
-   "empresa": "Mistral",
-   "fonte": "Mistral AI",
-   "url": "https://mistral.ai/news/voxtral-3/",
-   "data": "2026-10-22",
-   "titulo": "Voxtral 3: Speech-to-Text, TTS & Voice Agents",
-   "resumo": "Voxtral 3: Mistral's voice agent SDK for real-time speech in 50+ languages, accurate transcription, emotional TTS, deep tool use.",
-   "tituloPt": "Voxtral 3: fala para texto, síntese de voz e agentes de voz",
-   "resumoPt": "Voxtral 3: o SDK de agentes de voz da Mistral para fala em tempo real em mais de 50 idiomas, com transcrição precisa, síntese de voz emotiva e uso profundo de ferramentas.",
    "traduzidoEm": "2026-12-03T18:45:32.353Z",
    "modelo": "claude-sonnet-5-5 (carga inicial)"
   }

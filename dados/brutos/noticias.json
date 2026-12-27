@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-26T15:27:12.376Z",
+ "coletadoEm": "2026-12-27T15:49:40.638Z",
  "fontes": [
   {
    "id": "openai",
@@ -212,6 +212,15 @@
    "data": "2026-12-05"
   },
   {
+   "id": "7ae5d5093d75",
+   "empresa": "Google",
+   "fonte": "Google DeepMind",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "titulo": "Dedicated cryptanalysis safeguards for Gemini",
+   "resumo": "",
+   "data": "2026-12-27"
+  },
+  {
    "id": "f3e7113f70ed",
    "empresa": "Google",
    "fonte": "Google DeepMind",
@@ -253,15 +262,6 @@
    "fonte": "Google DeepMind",
    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
    "titulo": "How Gemini 4 is helping scientists accelerate their research",
-   "resumo": "",
-   "data": "2026-12-15"
-  },
-  {
-   "id": "ff2380d1c077",
-   "empresa": "Google",
-   "fonte": "Google DeepMind",
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "titulo": "Gemini Decision 2: A frontier decision model",
    "resumo": "",
    "data": "2026-12-15"
   },
