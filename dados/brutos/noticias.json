@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-27T15:49:40.638Z",
+ "coletadoEm": "2026-12-28T19:38:58.243Z",
  "fontes": [
   {
    "id": "openai",
@@ -266,6 +266,15 @@
    "data": "2026-12-15"
   },
   {
+   "id": "4489be778a72",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "titulo": "6 ways to stick to your 2027 resolutions with Search",
+   "resumo": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+   "data": "2026-12-28"
+  },
+  {
    "id": "7bf8937b38a7",
    "empresa": "Google",
    "fonte": "Google AI",
@@ -326,15 +335,6 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
    "titulo": "A more helpful creative agent in Google Flow",
    "resumo": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-   "data": "2026-12-15"
-  },
-  {
-   "id": "4655025a1918",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-   "titulo": "How Gemini 4 is helping scientists accelerate their research",
-   "resumo": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
    "data": "2026-12-15"
   },
   {
@@ -509,6 +509,33 @@
    "data": "2026-12-08"
   },
   {
+   "id": "c889e5234a10",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+   "titulo": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+   "resumo": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+   "data": "2026-12-28"
+  },
+  {
+   "id": "e9f115e0c329",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "titulo": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+   "resumo": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+   "data": "2026-12-28"
+  },
+  {
+   "id": "5eda730a2e7d",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+   "titulo": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+   "resumo": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
+   "data": "2026-12-28"
+  },
+  {
    "id": "63d65173e7b2",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
@@ -516,33 +543,6 @@
    "titulo": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
    "resumo": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
    "data": "2026-12-24"
-  },
-  {
-   "id": "8af6fc305d86",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
-   "titulo": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
-   "resumo": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
-   "data": "2026-12-23"
-  },
-  {
-   "id": "b520d746d426",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
-   "titulo": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-   "resumo": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
-   "data": "2026-12-23"
-  },
-  {
-   "id": "caf8bc5167ff",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
-   "titulo": "Centralize your dashboards in AWS Quick with agentic BI migration",
-   "resumo": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
-   "data": "2026-12-23"
   },
   {
    "id": "934a65c3ab73",
