@@ -1,7 +1,33 @@
 {
- "atualizadoEm": "2026-12-28",
+ "atualizadoEm": "2026-12-29",
  "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
  "itens": [
+  {
+   "id": "42998fc41373",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+   "data": "2026-12-29",
+   "titulo": "Reuse Layer: What compounds when AI engineers leave the room",
+   "resumo": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse what already exists.",
+   "tituloPt": "Camada de Reutilização: O que se acumula quando os engenheiros de IA saem da sala",
+   "resumoPt": "Quando os engenheiros de IA implantados na linha de frente são rotacionados para fora, os prompts, pipelines e avaliações que eles ajustaram saem com eles. Este post descreve a arquitetura de uma Camada de Reutilização, um catálogo governado que ingere, enriquece e exibe blocos de construção validados por intenção, para que engenheiros e agentes de IA possam encontrar, confiar e reutilizar o que já existe.",
+   "traduzidoEm": "2026-12-29T16:57:56.345Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "d9df964af7d6",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+   "data": "2026-12-29",
+   "titulo": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+   "resumo": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
+   "tituloPt": "Sem humano, sem navegador, sem problema: acesso governado a modelos com o Amazon Bedrock AgentCore",
+   "resumoPt": "Agentes de codificação são executados cada vez sem supervisão, sem nenhum humano presente para concluir um login no navegador. Este post mostra como dar a cada agente sua própria identidade de máquina de curta duração e revogável e acesso governado a modelos por meio dos destinos de inferência do gateway do Amazon Bedrock AgentCore, usando a concessão de credenciais de cliente do OAuth 2.0.",
+   "traduzidoEm": "2026-12-29T16:57:56.345Z",
+   "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
   {
    "id": "4489be778a72",
    "empresa": "Google",
@@ -2573,32 +2599,6 @@
    "resumo": "Results are widespread. Value at scale is not, and that gap is what this year’s research from IDC, commissioned by Microsoft, set out to explain. In our fourth year commissioning IDC, more than 5,200 senior IT and business leaders across 28 industries shared what it takes to maximize value as AI scales.",
    "tituloPt": "Ampliando o valor da IA sem perder o controle: lições das Frontier Firms",
    "resumoPt": "Os resultados são generalizados. Valor em escala, não, e é essa lacuna que a pesquisa deste ano da IDC, encomendada pela Microsoft, buscou explicar. No quarto ano da parceria com a IDC, mais de 5.200 líderes seniores de TI e de negócios, em 28 setores, compartilharam o que é preciso para maximizar o valor à medida que a IA escala.",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
-  },
-  {
-   "id": "85a32fe1244f",
-   "empresa": "Anthropic",
-   "fonte": "Anthropic",
-   "url": "https://www.anthropic.com/news/roadshow-launch",
-   "data": "2026-11-10",
-   "titulo": "Anthropic launches roadshow for proposed initial public offering",
-   "resumo": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
-   "tituloPt": "Anthropic inicia o roadshow de sua proposta de oferta pública inicial",
-   "resumoPt": "Hoje a Anthropic, PBC iniciou o roadshow de sua proposta de oferta pública inicial de ações ordinárias Classe A.",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
-  },
-  {
-   "id": "edcc8bbe2e16",
-   "empresa": "Microsoft",
-   "fonte": "Microsoft AI",
-   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/11/09/introducing-frontier-accelerate-one-microsoft-path-to-expertise-investments-and-skills/",
-   "data": "2026-11-09",
-   "titulo": "Introducing Frontier Accelerate: One Microsoft path to expertise, investments, and skills",
-   "resumo": "Frontier Accelerate brings Microsoft expertise, investments, and skilling together in one package to help you scale AI with confidence. The post Introducing Frontier Accelerate: One Microsoft path to expertise, investments, and skills appeared first on The Microsoft Cloud Blog .",
-   "tituloPt": "Apresentando o Frontier Accelerate: um caminho Microsoft para expertise, investimentos e capacitação",
-   "resumoPt": "O Frontier Accelerate reúne expertise, investimentos e capacitação da Microsoft em um só pacote para ajudar você a escalar a IA com confiança. O post Apresentando o Frontier Accelerate: um caminho Microsoft para expertise, investimentos e capacitação apareceu primeiro no Microsoft Cloud Blog.",
    "traduzidoEm": "2026-12-03T18:45:32.353Z",
    "modelo": "claude-sonnet-5-5 (carga inicial)"
   }

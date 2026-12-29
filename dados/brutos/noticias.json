@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-28T19:38:58.243Z",
+ "coletadoEm": "2026-12-29T16:55:30.117Z",
  "fontes": [
   {
    "id": "openai",
@@ -509,6 +509,24 @@
    "data": "2026-12-08"
   },
   {
+   "id": "42998fc41373",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+   "titulo": "Reuse Layer: What compounds when AI engineers leave the room",
+   "resumo": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse what already exists.",
+   "data": "2026-12-29"
+  },
+  {
+   "id": "d9df964af7d6",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+   "titulo": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+   "resumo": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
+   "data": "2026-12-29"
+  },
+  {
    "id": "c889e5234a10",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
@@ -525,24 +543,6 @@
    "titulo": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
    "resumo": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
    "data": "2026-12-28"
-  },
-  {
-   "id": "5eda730a2e7d",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
-   "titulo": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-   "resumo": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
-   "data": "2026-12-28"
-  },
-  {
-   "id": "63d65173e7b2",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-   "titulo": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-   "resumo": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
-   "data": "2026-12-24"
   },
   {
    "id": "934a65c3ab73",

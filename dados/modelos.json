@@ -1,35 +1,35 @@
 {
- "geradoEm": "2026-12-28T19:43:18.626Z",
+ "geradoEm": "2026-12-29T16:57:56.404Z",
  "fontes": {
   "openrouter": {
    "ok": true,
-   "coletadoEm": "2026-12-28T19:36:58.284Z",
+   "coletadoEm": "2026-12-29T16:53:27.519Z",
    "erro": null
   },
   "livebench": {
    "ok": true,
-   "coletadoEm": "2026-12-28T19:36:58.702Z",
+   "coletadoEm": "2026-12-29T16:53:28.038Z",
    "erro": null,
    "release": "2026-12-16"
   },
   "lmarena": {
    "ok": true,
-   "coletadoEm": "2026-12-28T19:36:59.898Z",
+   "coletadoEm": "2026-12-29T16:53:29.853Z",
    "erro": null,
    "datas": {
-    "texto": "2026-12-24",
-    "webdev": "2026-12-23",
-    "visao": "2026-12-23"
+    "texto": "2026-12-28",
+    "webdev": "2026-12-28",
+    "visao": "2026-12-28"
    }
   },
   "artificialanalysis": {
    "ok": true,
-   "coletadoEm": "2026-12-28T19:37:01.207Z",
+   "coletadoEm": "2026-12-29T16:53:30.956Z",
    "erro": null
   },
   "cambio": {
    "ok": true,
-   "coletadoEm": "2026-12-28T19:37:01.583Z",
+   "coletadoEm": "2026-12-29T16:53:31.228Z",
    "erro": null
   }
  },
@@ -318,17 +318,17 @@
   }
  ],
  "cambio": {
-  "data": "2026-12-28",
+  "data": "2026-12-29",
   "taxas": {
-   "BRL": 5.6777,
-   "EUR": 0.93659,
-   "JPY": 162.57,
-   "GBP": 0.78241,
-   "CNY": 6.6831,
-   "AUD": 1.5383,
-   "CAD": 1.435,
-   "CHF": 0.86513,
-   "HKD": 7.8392
+   "BRL": 5.6804,
+   "EUR": 0.93791,
+   "JPY": 162.79,
+   "GBP": 0.78236,
+   "CNY": 6.6726,
+   "AUD": 1.5368,
+   "CAD": 1.4384,
+   "CHF": 0.86682,
+   "HKD": 7.8377
   }
  },
  "modelos": [
@@ -345,8 +345,8 @@
    "contexto": 1050000,
    "precoEntrada": 8,
    "precoSaida": 40,
-   "velocidade": 53,
-   "ttft": 148.23,
+   "velocidade": 55,
+   "ttft": 163.81,
    "tempoFim": null,
    "precoCache": 0.4,
    "custoTarefa": 8.71,
@@ -360,9 +360,9 @@
     "lb_dados": 82.9,
     "lb_pesquisa": 86.8,
     "lb_design": 84.8,
-    "arena_texto": 1548,
-    "arena_webdev": 1938,
-    "arena_visao": 1380,
+    "arena_texto": 1547,
+    "arena_webdev": 1936,
+    "arena_visao": 1377,
     "aa_inteligencia": 61,
     "aa_financas": 63,
     "aa_estrategia": 65,
@@ -451,7 +451,7 @@
    "precoEntrada": 3,
    "precoSaida": 15,
    "velocidade": 116,
-   "ttft": 52.03,
+   "ttft": 53.26,
    "tempoFim": null,
    "precoCache": 0.15,
    "custoTarefa": 10.81,
@@ -466,7 +466,7 @@
     "lb_pesquisa": 94.5,
     "lb_design": 81.7,
     "arena_texto": 1528,
-    "arena_webdev": 1762,
+    "arena_webdev": 1761,
     "aa_inteligencia": 59,
     "aa_financas": 66,
     "aa_estrategia": 68,
@@ -485,8 +485,8 @@
    "percentis": {
     "lb_geral": 97.1,
     "aa_inteligencia": 92.4,
-    "arena_texto": 93.1,
-    "arena_webdev": 83.3,
+    "arena_texto": 93.3,
+    "arena_webdev": 83.8,
     "aa_financas": 95.7,
     "aa_estrategia": 94.6,
     "aa_juridico": 97.8,
@@ -501,17 +501,17 @@
     "lb_pesquisa": 98.6,
     "lb_design": 82.9
    },
-   "nota": 88.8,
+   "nota": 88.9,
    "cobertura": 0.95,
    "categorias": {
     "agentico": 73.5,
-    "codigo": 72.1,
+    "codigo": 72.2,
     "raciocinio": 53.5,
     "dados": 73.5,
     "pesquisa": 74.3,
-    "design": 72.1,
+    "design": 72.2,
     "navegador": 70.7,
-    "conversa": 71.5,
+    "conversa": 71.7,
     "financas": 72.8,
     "estrategia": 72.3,
     "juridico": 73.9,
@@ -521,7 +521,7 @@
    },
    "posCategorias": {
     "agentico": 2,
-    "codigo": 7,
+    "codigo": 6,
     "raciocinio": 16,
     "dados": 2,
     "pesquisa": 1,
@@ -551,8 +551,8 @@
    "contexto": 1000000,
    "precoEntrada": 4,
    "precoSaida": 20,
-   "velocidade": 122,
-   "ttft": 167.91,
+   "velocidade": 123,
+   "ttft": 170.21,
    "tempoFim": null,
    "precoCache": 0.2,
    "custoTarefa": 11.54,
@@ -567,7 +567,7 @@
     "lb_pesquisa": 93.4,
     "lb_design": 83.8,
     "arena_texto": 1468,
-    "arena_webdev": 1853,
+    "arena_webdev": 1861,
     "aa_inteligencia": 65,
     "aa_financas": 70,
     "aa_estrategia": 74,
@@ -586,8 +586,8 @@
    "percentis": {
     "lb_geral": 100,
     "aa_inteligencia": 100,
-    "arena_texto": 58.6,
-    "arena_webdev": 97.2,
+    "arena_texto": 60,
+    "arena_webdev": 97.3,
     "aa_financas": 100,
     "aa_estrategia": 100,
     "aa_juridico": 100,
@@ -602,17 +602,17 @@
     "lb_pesquisa": 94.3,
     "lb_design": 87.1
    },
-   "nota": 86.4,
+   "nota": 86.7,
    "cobertura": 0.95,
    "categorias": {
     "agentico": 72.2,
-    "codigo": 81.4,
+    "codigo": 81.5,
     "raciocinio": 72.2,
     "dados": 72.2,
     "pesquisa": 72.2,
     "design": 78.1,
     "navegador": 75,
-    "conversa": 54.3,
+    "conversa": 55,
     "financas": 75,
     "estrategia": 75,
     "juridico": 75,
@@ -652,8 +652,8 @@
    "contexto": 1000000,
    "precoEntrada": 8,
    "precoSaida": 40,
-   "velocidade": 108,
-   "ttft": 242.94,
+   "velocidade": 107,
+   "ttft": 268.84,
    "tempoFim": null,
    "precoCache": 0.2,
    "custoTarefa": 32.67,
@@ -667,9 +667,9 @@
     "lb_dados": 81.5,
     "lb_pesquisa": 94.5,
     "lb_design": 86.5,
-    "arena_texto": 1480,
-    "arena_webdev": 1815,
-    "arena_visao": 1307,
+    "arena_texto": 1478,
+    "arena_webdev": 1816,
+    "arena_visao": 1311,
     "aa_inteligencia": 62,
     "aa_financas": 65,
     "aa_estrategia": 71,
@@ -688,9 +688,9 @@
    "percentis": {
     "lb_geral": 94.3,
     "aa_inteligencia": 97.8,
-    "arena_texto": 69,
-    "arena_webdev": 91.7,
-    "arena_visao": 81,
+    "arena_texto": 70,
+    "arena_webdev": 91.9,
+    "arena_visao": 86.4,
     "aa_financas": 93.5,
     "aa_estrategia": 97.8,
     "aa_juridico": 95.7,
@@ -705,18 +705,18 @@
     "lb_pesquisa": 98.6,
     "lb_design": 100
    },
-   "nota": 85.4,
+   "nota": 85.8,
    "cobertura": 1,
    "categorias": {
     "agentico": 75,
-    "codigo": 75.8,
+    "codigo": 75.9,
     "raciocinio": 50.7,
     "dados": 60.7,
     "pesquisa": 74.3,
     "design": 80.6,
     "navegador": 63.5,
-    "conversa": 59.5,
-    "visao": 65.5,
+    "conversa": 60,
+    "visao": 68.2,
     "financas": 71.8,
     "estrategia": 73.9,
     "juridico": 72.8,
@@ -733,7 +733,7 @@
     "design": 2,
     "navegador": 9,
     "conversa": 10,
-    "visao": 5,
+    "visao": 4,
     "financas": 4,
     "estrategia": 2,
     "juridico": 3,
@@ -757,8 +757,8 @@
    "contexto": 1000000,
    "precoEntrada": 4,
    "precoSaida": 20,
-   "velocidade": 115,
-   "ttft": 356.91,
+   "velocidade": 117,
+   "ttft": 373.77,
    "tempoFim": null,
    "precoCache": 0.2,
    "custoTarefa": 12.22,
@@ -773,8 +773,8 @@
     "lb_pesquisa": 88.9,
     "lb_design": 84.5,
     "arena_texto": 1510,
-    "arena_webdev": 1820,
-    "arena_visao": 1320,
+    "arena_webdev": 1821,
+    "arena_visao": 1321,
     "aa_inteligencia": 55,
     "aa_financas": 60,
     "aa_estrategia": 61,
@@ -793,9 +793,9 @@
    "percentis": {
     "lb_geral": 85.7,
     "aa_inteligencia": 87,
-    "arena_texto": 89.7,
-    "arena_webdev": 94.4,
-    "arena_visao": 92.9,
+    "arena_texto": 90,
+    "arena_webdev": 94.6,
+    "arena_visao": 95.5,
     "aa_financas": 84.8,
     "aa_estrategia": 82.6,
     "aa_juridico": 84.8,
@@ -810,7 +810,7 @@
     "lb_pesquisa": 74.3,
     "lb_design": 91.4
    },
-   "nota": 84.6,
+   "nota": 84.8,
    "cobertura": 1,
    "categorias": {
     "agentico": 67.8,
@@ -818,10 +818,10 @@
     "raciocinio": 74.3,
     "dados": 57.9,
     "pesquisa": 62.1,
-    "design": 78.6,
+    "design": 78.7,
     "navegador": 66.5,
-    "conversa": 69.8,
-    "visao": 71.5,
+    "conversa": 70,
+    "visao": 72.8,
     "financas": 67.4,
     "estrategia": 66.3,
     "juridico": 67.4,
@@ -862,8 +862,8 @@
    "contexto": 1048576,
    "precoEntrada": 4,
    "precoSaida": 20,
-   "velocidade": 73,
-   "ttft": 63.07,
+   "velocidade": 74,
+   "ttft": 60.27,
    "tempoFim": null,
    "precoCache": 0.2,
    "custoTarefa": 8.75,
@@ -877,8 +877,8 @@
     "lb_dados": 86.5,
     "lb_pesquisa": 92.5,
     "lb_design": 80.8,
-    "arena_texto": 1539,
-    "arena_webdev": 1758,
+    "arena_texto": 1541,
+    "arena_webdev": 1759,
     "aa_inteligencia": 55,
     "aa_financas": 62,
     "aa_estrategia": 62,
@@ -897,8 +897,8 @@
    "percentis": {
     "lb_geral": 82.9,
     "aa_inteligencia": 87,
-    "arena_texto": 96.6,
-    "arena_webdev": 80.6,
+    "arena_texto": 96.7,
+    "arena_webdev": 81.1,
     "aa_financas": 87,
     "aa_estrategia": 85.9,
     "aa_juridico": 90.2,
@@ -917,11 +917,11 @@
    "cobertura": 0.95,
    "categorias": {
     "agentico": 65,
-    "codigo": 74,
+    "codigo": 74.2,
     "raciocinio": 62.9,
     "dados": 75,
     "pesquisa": 69.3,
-    "design": 68.3,
+    "design": 68.5,
     "navegador": 57.9,
     "conversa": 73.3,
     "financas": 68.5,
@@ -963,8 +963,8 @@
    "contexto": 1048576,
    "precoEntrada": 1.5,
    "precoSaida": 7.5,
-   "velocidade": 221,
-   "ttft": 30.53,
+   "velocidade": 218,
+   "ttft": 31.4,
    "tempoFim": null,
    "precoCache": 0.075,
    "custoTarefa": 3.8,
@@ -978,8 +978,8 @@
     "lb_dados": 81.9,
     "lb_pesquisa": 91.4,
     "lb_design": 76,
-    "arena_texto": 1504,
-    "arena_webdev": 1756,
+    "arena_texto": 1503,
+    "arena_webdev": 1755,
     "aa_inteligencia": 55,
     "aa_financas": 64,
     "aa_estrategia": 66,
@@ -998,8 +998,8 @@
    "percentis": {
     "lb_geral": 80,
     "aa_inteligencia": 87,
-    "arena_texto": 79.3,
-    "arena_webdev": 76.4,
+    "arena_texto": 80,
+    "arena_webdev": 75.7,
     "aa_financas": 91.3,
     "aa_estrategia": 91.3,
     "aa_juridico": 90.2,
@@ -1014,17 +1014,17 @@
     "lb_pesquisa": 85.7,
     "lb_design": 42.9
    },
-   "nota": 78.6,
+   "nota": 78.7,
    "cobertura": 0.95,
    "categorias": {
     "agentico": 66.5,
-    "codigo": 66.9,
+    "codigo": 66.7,
     "raciocinio": 59.3,
     "dados": 65,
     "pesquisa": 67.8,
-    "design": 56.4,
+    "design": 56.2,
     "navegador": 72.2,
-    "conversa": 64.7,
+    "conversa": 65,
     "financas": 70.7,
     "estrategia": 70.7,
     "juridico": 70.1,
@@ -1038,7 +1038,7 @@
     "raciocinio": 12,
     "dados": 8,
     "pesquisa": 6,
-    "design": 16,
+    "design": 17,
     "navegador": 3,
     "conversa": 7,
     "financas": 5,
@@ -1064,8 +1064,8 @@
    "contexto": 1000000,
    "precoEntrada": 2,
    "precoSaida": 10,
-   "velocidade": 170,
-   "ttft": 120.81,
+   "velocidade": 169,
+   "ttft": 134.43,
    "tempoFim": null,
    "precoCache": 0.1,
    "custoTarefa": 7.96,
@@ -1079,7 +1079,7 @@
     "lb_dados": 75.7,
     "lb_pesquisa": 86.3,
     "lb_design": 84.9,
-    "arena_texto": 1458,
+    "arena_texto": 1459,
     "aa_inteligencia": 59,
     "aa_financas": 67,
     "aa_estrategia": 68,
@@ -1098,7 +1098,7 @@
    "percentis": {
     "lb_geral": 88.6,
     "aa_inteligencia": 92.4,
-    "arena_texto": 51.7,
+    "arena_texto": 56.7,
     "aa_financas": 97.8,
     "aa_estrategia": 94.6,
     "aa_juridico": 93.5,
@@ -1113,7 +1113,7 @@
     "lb_pesquisa": 57.1,
     "lb_design": 97.1
    },
-   "nota": 77.4,
+   "nota": 78.5,
    "cobertura": 0.84,
    "categorias": {
     "agentico": 70.7,
@@ -1123,7 +1123,7 @@
     "pesquisa": 53.5,
     "design": 73.5,
     "navegador": 62.1,
-    "conversa": 50.9,
+    "conversa": 53.4,
     "financas": 73.9,
     "estrategia": 72.3,
     "juridico": 71.8,
@@ -1133,13 +1133,13 @@
    },
    "posCategorias": {
     "agentico": 4,
-    "codigo": 6,
+    "codigo": 7,
     "raciocinio": 17,
     "dados": 26,
     "pesquisa": 16,
     "design": 5,
     "navegador": 10,
-    "conversa": 15,
+    "conversa": 14,
     "financas": 2,
     "estrategia": 4,
     "juridico": 4,
@@ -1164,7 +1164,7 @@
    "precoEntrada": 1.5,
    "precoSaida": 7.5,
    "velocidade": 182,
-   "ttft": 51.23,
+   "ttft": 51.84,
    "tempoFim": null,
    "precoCache": 0.075,
    "custoTarefa": 3.74,
@@ -1178,7 +1178,7 @@
     "lb_dados": 83.2,
     "lb_pesquisa": 86.8,
     "lb_design": 77.8,
-    "arena_texto": 1506,
+    "arena_texto": 1509,
     "arena_webdev": 1697,
     "aa_inteligencia": 51,
     "aa_financas": 59,
@@ -1198,8 +1198,8 @@
    "percentis": {
     "lb_geral": 71.4,
     "aa_inteligencia": 78.3,
-    "arena_texto": 82.8,
-    "arena_webdev": 61.1,
+    "arena_texto": 86.7,
+    "arena_webdev": 64.9,
     "aa_financas": 82.6,
     "aa_estrategia": 85.9,
     "aa_juridico": 82.6,
@@ -1214,17 +1214,17 @@
     "lb_pesquisa": 62.9,
     "lb_design": 57.1
    },
-   "nota": 72.6,
+   "nota": 73.7,
    "cobertura": 0.95,
    "categorias": {
     "agentico": 60.7,
-    "codigo": 58,
+    "codigo": 59.3,
     "raciocinio": 47.9,
     "dados": 69.3,
     "pesquisa": 56.5,
-    "design": 56.1,
+    "design": 57.3,
     "navegador": 55,
-    "conversa": 66.4,
+    "conversa": 68.3,
     "financas": 66.3,
     "estrategia": 68,
     "juridico": 66.3,
@@ -1234,13 +1234,13 @@
    },
    "posCategorias": {
     "agentico": 11,
-    "codigo": 14,
+    "codigo": 13,
     "raciocinio": 20,
     "dados": 5,
     "pesquisa": 14,
-    "design": 17,
+    "design": 16,
     "navegador": 15,
-    "conversa": 6,
+    "conversa": 5,
     "financas": 9,
     "estrategia": 8,
     "juridico": 9,
@@ -1264,8 +1264,8 @@
    "contexto": 1000000,
    "precoEntrada": 2,
    "precoSaida": 10,
-   "velocidade": 152,
-   "ttft": 297,
+   "velocidade": 153,
+   "ttft": 309.77,
    "tempoFim": null,
    "precoCache": 0.1,
    "custoTarefa": 12.24,
@@ -1279,9 +1279,9 @@
     "lb_dados": 59.5,
     "lb_pesquisa": 88,
     "lb_design": 81.3,
-    "arena_texto": 1470,
-    "arena_webdev": 1771,
-    "arena_visao": 1285,
+    "arena_texto": 1469,
+    "arena_webdev": 1770,
+    "arena_visao": 1286,
     "aa_inteligencia": 52,
     "aa_financas": 56,
     "aa_estrategia": 59,
@@ -1300,9 +1300,9 @@
    "percentis": {
     "lb_geral": 68.6,
     "aa_inteligencia": 80.4,
-    "arena_texto": 63.8,
-    "arena_webdev": 86.1,
-    "arena_visao": 57.1,
+    "arena_texto": 63.3,
+    "arena_webdev": 86.5,
+    "arena_visao": 63.6,
     "aa_financas": 76.1,
     "aa_estrategia": 78.3,
     "aa_juridico": 78.3,
@@ -1317,18 +1317,18 @@
     "lb_pesquisa": 68.6,
     "lb_design": 80
    },
-   "nota": 70.4,
+   "nota": 70.7,
    "cobertura": 1,
    "categorias": {
     "agentico": 62.1,
-    "codigo": 67.3,
+    "codigo": 67.4,
     "raciocinio": 70,
     "dados": 26.4,
     "pesquisa": 59.3,
-    "design": 72,
+    "design": 72.2,
     "navegador": 67.8,
-    "conversa": 56.9,
-    "visao": 53.5,
+    "conversa": 56.6,
+    "visao": 56.8,
     "financas": 63,
     "estrategia": 64.2,
     "juridico": 64.2,
@@ -1344,8 +1344,8 @@
     "pesquisa": 12,
     "design": 7,
     "navegador": 6,
-    "conversa": 11,
-    "visao": 10,
+    "conversa": 12,
+    "visao": 9,
     "financas": 12,
     "estrategia": 10,
     "juridico": 11,
@@ -1392,7 +1392,7 @@
    "parcial": false,
    "percentis": {
     "aa_inteligencia": 73.9,
-    "arena_webdev": 66.7,
+    "arena_webdev": 67.6,
     "aa_financas": 78.3,
     "aa_estrategia": 64.1,
     "aa_juridico": 76.1,
@@ -1400,11 +1400,11 @@
     "aa_engenharia": 76.1,
     "aa_economia": 78.3
    },
-   "nota": 67.7,
+   "nota": 67.9,
    "cobertura": 0.42,
    "categorias": {
-    "codigo": 58.4,
-    "design": 58.4,
+    "codigo": 58.8,
+    "design": 58.8,
     "financas": 64.2,
     "estrategia": 57,
     "juridico": 63,
@@ -1413,7 +1413,7 @@
     "economia": 64.2
    },
    "posCategorias": {
-    "codigo": 13,
+    "codigo": 14,
     "design": 15,
     "financas": 11,
     "estrategia": 17,
@@ -1438,8 +1438,8 @@
    "contexto": 1050000,
    "precoEntrada": 2,
    "precoSaida": 10,
-   "velocidade": 80,
-   "ttft": 76.11,
+   "velocidade": 82,
+   "ttft": 81.4,
    "tempoFim": null,
    "precoCache": 0.1,
    "custoTarefa": 1.14,
@@ -1473,8 +1473,8 @@
    "percentis": {
     "lb_geral": 77.1,
     "aa_inteligencia": 82.6,
-    "arena_texto": 31,
-    "arena_webdev": 76.4,
+    "arena_texto": 30,
+    "arena_webdev": 78.4,
     "aa_financas": 80.4,
     "aa_estrategia": 78.3,
     "aa_juridico": 80.4,
@@ -1493,13 +1493,13 @@
    "cobertura": 0.95,
    "categorias": {
     "agentico": 63.5,
-    "codigo": 68.8,
+    "codigo": 69.5,
     "raciocinio": 62.9,
     "dados": 59.3,
     "pesquisa": 65,
-    "design": 71.2,
+    "design": 71.8,
     "navegador": 65,
-    "conversa": 40.5,
+    "conversa": 40,
     "financas": 65.2,
     "estrategia": 64.2,
     "juridico": 65.2,
@@ -1515,7 +1515,7 @@
     "pesquisa": 8,
     "design": 8,
     "navegador": 8,
-    "conversa": 21,
+    "conversa": 22,
     "financas": 10,
     "estrategia": 11,
     "juridico": 10,
@@ -1539,16 +1539,16 @@
    "contexto": 1048576,
    "precoEntrada": 0.3,
    "precoSaida": 1.2,
-   "velocidade": null,
-   "ttft": null,
+   "velocidade": 141,
+   "ttft": 2.31,
    "tempoFim": null,
    "precoCache": 0.006,
    "custoTarefa": 1.64,
    "custoIndice": 996.39,
    "metricas": {
-    "arena_texto": 1460,
-    "arena_webdev": 1780,
-    "arena_visao": 1288,
+    "arena_texto": 1458,
+    "arena_webdev": 1773,
+    "arena_visao": 1280,
     "aa_inteligencia": 44,
     "aa_financas": 53,
     "aa_estrategia": 59,
@@ -1565,9 +1565,9 @@
    "parcial": false,
    "percentis": {
     "aa_inteligencia": 71.7,
-    "arena_texto": 55.2,
-    "arena_webdev": 88.9,
-    "arena_visao": 61.9,
+    "arena_texto": 53.3,
+    "arena_webdev": 89.2,
+    "arena_visao": 59.1,
     "aa_financas": 66.3,
     "aa_estrategia": 78.3,
     "aa_juridico": 65.2,
@@ -1575,13 +1575,13 @@
     "aa_engenharia": 69.6,
     "aa_economia": 71.7
    },
-   "nota": 66,
+   "nota": 65.4,
    "cobertura": 0.68,
    "categorias": {
-    "codigo": 69.5,
-    "design": 69.5,
-    "conversa": 52.6,
-    "visao": 56,
+    "codigo": 69.6,
+    "design": 69.6,
+    "conversa": 51.6,
+    "visao": 54.5,
     "financas": 58.1,
     "estrategia": 64.2,
     "juridico": 57.6,
@@ -1592,8 +1592,8 @@
    "posCategorias": {
     "codigo": 8,
     "design": 9,
-    "conversa": 14,
-    "visao": 9,
+    "conversa": 15,
+    "visao": 10,
     "financas": 16,
     "estrategia": 12,
     "juridico": 16,
@@ -1615,10 +1615,10 @@
    "hf": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "lancamento": "2026-12-14",
    "contexto": 1048576,
-   "precoEntrada": 0.02,
-   "precoSaida": 0.1,
-   "velocidade": 213,
-   "ttft": 0.81,
+   "precoEntrada": 0.015,
+   "precoSaida": 0.06,
+   "velocidade": 219,
+   "ttft": 0.8,
    "tempoFim": null,
    "precoCache": 0.006,
    "custoTarefa": 1.17,
@@ -1632,8 +1632,8 @@
     "lb_dados": 79.4,
     "lb_pesquisa": 82.4,
     "lb_design": 77.3,
-    "arena_webdev": 1701,
-    "arena_visao": 1301,
+    "arena_webdev": 1694,
+    "arena_visao": 1298,
     "aa_inteligencia": 40,
     "aa_financas": 47,
     "aa_estrategia": 55,
@@ -1652,8 +1652,8 @@
    "percentis": {
     "lb_geral": 65.7,
     "aa_inteligencia": 62,
-    "arena_webdev": 63.9,
-    "arena_visao": 76.2,
+    "arena_webdev": 59.5,
+    "arena_visao": 75,
     "aa_financas": 45.7,
     "aa_estrategia": 58.7,
     "aa_juridico": 43.5,
@@ -1668,17 +1668,17 @@
     "lb_pesquisa": 40,
     "lb_design": 54.3
    },
-   "nota": 63,
+   "nota": 62.4,
    "cobertura": 0.79,
    "categorias": {
     "agentico": 49.3,
-    "codigo": 58,
+    "codigo": 56.5,
     "raciocinio": 67.2,
     "dados": 53.5,
     "pesquisa": 45,
-    "design": 56.1,
+    "design": 54.6,
     "navegador": 52.1,
-    "visao": 63.1,
+    "visao": 62.5,
     "financas": 47.9,
     "estrategia": 54.4,
     "juridico": 46.8,
@@ -1692,7 +1692,7 @@
     "raciocinio": 6,
     "dados": 16,
     "pesquisa": 22,
-    "design": 18,
+    "design": 19,
     "navegador": 17,
     "visao": 6,
     "financas": 25,
@@ -1718,8 +1718,8 @@
    "contexto": 1048576,
    "precoEntrada": 4,
    "precoSaida": 20,
-   "velocidade": 246,
-   "ttft": 9.75,
+   "velocidade": 259,
+   "ttft": 9.93,
    "tempoFim": null,
    "precoCache": 0.2,
    "custoTarefa": 8.32,
@@ -1733,8 +1733,8 @@
     "lb_dados": 81.6,
     "lb_pesquisa": 93,
     "lb_design": 71.3,
-    "arena_texto": 1507,
-    "arena_webdev": 1644,
+    "arena_texto": 1505,
+    "arena_webdev": 1642,
     "arena_visao": 1320,
     "aa_inteligencia": 40,
     "aa_financas": 51,
@@ -1754,9 +1754,9 @@
    "percentis": {
     "lb_geral": 54.3,
     "aa_inteligencia": 62,
-    "arena_texto": 86.2,
-    "arena_webdev": 41.7,
-    "arena_visao": 92.9,
+    "arena_texto": 83.3,
+    "arena_webdev": 43.2,
+    "arena_visao": 90.9,
     "aa_financas": 57.6,
     "aa_estrategia": 44.6,
     "aa_juridico": 60.9,
@@ -1771,18 +1771,18 @@
     "lb_pesquisa": 91.4,
     "lb_design": 14.3
    },
-   "nota": 62.8,
+   "nota": 62.3,
    "cobertura": 1,
    "categorias": {
     "agentico": 50.7,
-    "codigo": 42,
+    "codigo": 42.5,
     "raciocinio": 62.9,
     "dados": 62.9,
     "pesquisa": 70.7,
-    "design": 35.3,
+    "design": 35.8,
     "navegador": 42.1,
-    "conversa": 68.1,
-    "visao": 71.5,
+    "conversa": 66.7,
+    "visao": 70.5,
     "financas": 53.8,
     "estrategia": 47.3,
     "juridico": 55.5,
@@ -1798,7 +1798,7 @@
     "pesquisa": 4,
     "design": 31,
     "navegador": 24,
-    "conversa": 5,
+    "conversa": 6,
     "visao": 3,
     "financas": 20,
     "estrategia": 25,
@@ -1823,8 +1823,8 @@
    "contexto": 1050000,
    "precoEntrada": 1,
    "precoSaida": 5,
-   "velocidade": 73,
-   "ttft": 155.37,
+   "velocidade": 75,
+   "ttft": 166.54,
    "tempoFim": null,
    "precoCache": 0.05,
    "custoTarefa": 1.08,
@@ -1838,9 +1838,9 @@
     "lb_dados": 82.3,
     "lb_pesquisa": 79.1,
     "lb_design": 81,
-    "arena_texto": 1425,
+    "arena_texto": 1424,
     "arena_webdev": 1694,
-    "arena_visao": 1255,
+    "arena_visao": 1256,
     "aa_inteligencia": 47,
     "aa_financas": 52,
     "aa_estrategia": 50,
@@ -1859,9 +1859,9 @@
    "percentis": {
     "lb_geral": 74.3,
     "aa_inteligencia": 76.1,
-    "arena_texto": 37.9,
-    "arena_webdev": 58.3,
-    "arena_visao": 38.1,
+    "arena_texto": 36.7,
+    "arena_webdev": 59.5,
+    "arena_visao": 36.4,
     "aa_financas": 62,
     "aa_estrategia": 44.6,
     "aa_juridico": 65.2,
@@ -1876,18 +1876,18 @@
     "lb_pesquisa": 25.7,
     "lb_design": 77.1
    },
-   "nota": 62.3,
+   "nota": 62.1,
    "cobertura": 1,
    "categorias": {
     "agentico": 59.3,
-    "codigo": 61.8,
+    "codigo": 62.2,
     "raciocinio": 49.3,
     "dados": 66.5,
     "pesquisa": 37.9,
-    "design": 61.8,
+    "design": 62.2,
     "navegador": 69.3,
-    "conversa": 44,
-    "visao": 44,
+    "conversa": 43.4,
+    "visao": 43.2,
     "financas": 56,
     "estrategia": 47.3,
     "juridico": 57.6,
@@ -1903,8 +1903,8 @@
     "pesquisa": 27,
     "design": 12,
     "navegador": 5,
-    "conversa": 19,
-    "visao": 14,
+    "conversa": 20,
+    "visao": 15,
     "financas": 18,
     "estrategia": 26,
     "juridico": 17,
@@ -1926,14 +1926,14 @@
    "hf": null,
    "lancamento": "2026-12-25",
    "contexto": null,
-   "precoEntrada": null,
-   "precoSaida": null,
-   "velocidade": null,
-   "ttft": null,
+   "precoEntrada": 0.35,
+   "precoSaida": 1.4,
+   "velocidade": 207,
+   "ttft": 2.39,
    "tempoFim": null,
-   "precoCache": null,
-   "custoTarefa": null,
-   "custoIndice": null,
+   "precoCache": 0.035,
+   "custoTarefa": 4.58,
+   "custoIndice": 2888.35,
    "metricas": {
     "aa_inteligencia": 41,
     "aa_financas": 54,
@@ -1974,103 +1974,6 @@
    "pareto": false
   },
   {
-   "chave": "qwen4",
-   "slug": "qwen4",
-   "familia": "qwen",
-   "versao": 4,
-   "nome": "Qwen4 Max",
-   "empresa": "Alibaba",
-   "aberto": false,
-   "hf": null,
-   "lancamento": "2026-11-16",
-   "contexto": 1000000,
-   "precoEntrada": 1.425,
-   "precoSaida": 4.275,
-   "velocidade": 82,
-   "ttft": 3.14,
-   "tempoFim": null,
-   "precoCache": 0.075,
-   "custoTarefa": 2.38,
-   "custoIndice": 1596.14,
-   "metricas": {
-    "lb_geral": 69.33,
-    "lb_agentico": 46.6,
-    "lb_raciocinio": 92.2,
-    "lb_codigo": 47.1,
-    "lb_navegador": 80.7,
-    "lb_dados": 83.4,
-    "lb_pesquisa": 84.7,
-    "lb_design": 79.4,
-    "arena_webdev": 1736,
-    "aa_inteligencia": 39,
-    "aa_financas": 55,
-    "aa_estrategia": 58,
-    "aa_juridico": 50,
-    "aa_saude": 47,
-    "aa_engenharia": 46,
-    "aa_economia": 53
-   },
-   "origens": {
-    "livebench": "qwen4-max",
-    "lmarena": "Qwen4-Max (xHigh)",
-    "artificialanalysis": "qwen4-max",
-    "openrouter": "qwen/qwen4-max"
-   },
-   "parcial": false,
-   "percentis": {
-    "lb_geral": 57.1,
-    "aa_inteligencia": 58.7,
-    "arena_webdev": 72.2,
-    "aa_financas": 73.9,
-    "aa_estrategia": 72.8,
-    "aa_juridico": 72.8,
-    "aa_saude": 66.7,
-    "aa_engenharia": 63,
-    "aa_economia": 71.7,
-    "lb_agentico": 57.1,
-    "lb_raciocinio": 98.6,
-    "lb_codigo": 11.4,
-    "lb_navegador": 71.4,
-    "lb_dados": 91.4,
-    "lb_pesquisa": 48.6,
-    "lb_design": 65.7
-   },
-   "nota": 58.7,
-   "cobertura": 0.74,
-   "categorias": {
-    "agentico": 53.5,
-    "codigo": 44.5,
-    "raciocinio": 74.3,
-    "dados": 70.7,
-    "pesquisa": 49.3,
-    "design": 62.6,
-    "navegador": 60.7,
-    "financas": 62,
-    "estrategia": 61.4,
-    "juridico": 61.4,
-    "saude": 58.4,
-    "engenharia": 56.5,
-    "economia": 60.9
-   },
-   "posCategorias": {
-    "agentico": 16,
-    "codigo": 23,
-    "raciocinio": 2,
-    "dados": 4,
-    "pesquisa": 19,
-    "design": 11,
-    "navegador": 11,
-    "financas": 13,
-    "estrategia": 13,
-    "juridico": 13,
-    "saude": 15,
-    "engenharia": 19,
-    "economia": 14
-   },
-   "posicao": 18,
-   "pareto": false
-  },
-  {
    "chave": "minimax-m4",
    "slug": "minimax-m4",
    "familia": "minimax-m",
@@ -2083,8 +1986,8 @@
    "contexto": 1048576,
    "precoEntrada": 0.8,
    "precoSaida": 3.1,
-   "velocidade": 78,
-   "ttft": 1.2,
+   "velocidade": 76,
+   "ttft": 1.23,
    "tempoFim": null,
    "precoCache": 0.05,
    "custoTarefa": 1.8,
@@ -2099,7 +2002,7 @@
     "lb_pesquisa": 86.8,
     "lb_design": 78,
     "arena_texto": 1440,
-    "arena_webdev": 1732,
+    "arena_webdev": 1735,
     "arena_visao": 1266,
     "aa_inteligencia": 43,
     "aa_financas": 53,
@@ -2119,9 +2022,9 @@
    "percentis": {
     "lb_geral": 60,
     "aa_inteligencia": 68.5,
-    "arena_texto": 41.4,
-    "arena_webdev": 69.4,
-    "arena_visao": 47.6,
+    "arena_texto": 43.3,
+    "arena_webdev": 71.6,
+    "arena_visao": 47.7,
     "aa_financas": 66.3,
     "aa_estrategia": 64.1,
     "aa_juridico": 57.6,
@@ -2136,18 +2039,18 @@
     "lb_pesquisa": 62.9,
     "lb_design": 60
    },
-   "nota": 58.2,
+   "nota": 58.8,
    "cobertura": 1,
    "categorias": {
     "agentico": 57.9,
-    "codigo": 53.1,
+    "codigo": 53.9,
     "raciocinio": 42.1,
     "dados": 49.3,
     "pesquisa": 56.5,
-    "design": 59.8,
+    "design": 60.5,
     "navegador": 46.5,
-    "conversa": 45.7,
-    "visao": 48.8,
+    "conversa": 46.6,
+    "visao": 48.9,
     "financas": 58.1,
     "estrategia": 57,
     "juridico": 53.8,
@@ -2172,6 +2075,103 @@
     "engenharia": 15,
     "economia": 18
    },
+   "posicao": 18,
+   "pareto": false
+  },
+  {
+   "chave": "qwen4",
+   "slug": "qwen4",
+   "familia": "qwen",
+   "versao": 4,
+   "nome": "Qwen4 Max",
+   "empresa": "Alibaba",
+   "aberto": false,
+   "hf": null,
+   "lancamento": "2026-11-16",
+   "contexto": 1000000,
+   "precoEntrada": 1.425,
+   "precoSaida": 4.275,
+   "velocidade": 85,
+   "ttft": 2.96,
+   "tempoFim": null,
+   "precoCache": 0.075,
+   "custoTarefa": 2.38,
+   "custoIndice": 1596.14,
+   "metricas": {
+    "lb_geral": 69.33,
+    "lb_agentico": 46.6,
+    "lb_raciocinio": 92.2,
+    "lb_codigo": 47.1,
+    "lb_navegador": 80.7,
+    "lb_dados": 83.4,
+    "lb_pesquisa": 84.7,
+    "lb_design": 79.4,
+    "arena_webdev": 1735,
+    "aa_inteligencia": 39,
+    "aa_financas": 55,
+    "aa_estrategia": 58,
+    "aa_juridico": 50,
+    "aa_saude": 47,
+    "aa_engenharia": 46,
+    "aa_economia": 53
+   },
+   "origens": {
+    "livebench": "qwen4-max",
+    "lmarena": "Qwen4-Max (xHigh)",
+    "artificialanalysis": "qwen4-max",
+    "openrouter": "qwen/qwen4-max"
+   },
+   "parcial": false,
+   "percentis": {
+    "lb_geral": 57.1,
+    "aa_inteligencia": 58.7,
+    "arena_webdev": 71.6,
+    "aa_financas": 73.9,
+    "aa_estrategia": 72.8,
+    "aa_juridico": 72.8,
+    "aa_saude": 66.7,
+    "aa_engenharia": 63,
+    "aa_economia": 71.7,
+    "lb_agentico": 57.1,
+    "lb_raciocinio": 98.6,
+    "lb_codigo": 11.4,
+    "lb_navegador": 71.4,
+    "lb_dados": 91.4,
+    "lb_pesquisa": 48.6,
+    "lb_design": 65.7
+   },
+   "nota": 58.6,
+   "cobertura": 0.74,
+   "categorias": {
+    "agentico": 53.5,
+    "codigo": 44.3,
+    "raciocinio": 74.3,
+    "dados": 70.7,
+    "pesquisa": 49.3,
+    "design": 62.4,
+    "navegador": 60.7,
+    "financas": 62,
+    "estrategia": 61.4,
+    "juridico": 61.4,
+    "saude": 58.4,
+    "engenharia": 56.5,
+    "economia": 60.9
+   },
+   "posCategorias": {
+    "agentico": 16,
+    "codigo": 23,
+    "raciocinio": 2,
+    "dados": 4,
+    "pesquisa": 19,
+    "design": 11,
+    "navegador": 11,
+    "financas": 13,
+    "estrategia": 13,
+    "juridico": 13,
+    "saude": 15,
+    "engenharia": 19,
+    "economia": 14
+   },
    "posicao": 19,
    "pareto": false
   },
@@ -2188,8 +2188,8 @@
    "contexto": 4194304,
    "precoEntrada": 0.05,
    "precoSaida": 0.25,
-   "velocidade": 138,
-   "ttft": 67.6,
+   "velocidade": 140,
+   "ttft": 66.53,
    "tempoFim": null,
    "precoCache": 0.01,
    "custoTarefa": 0.92,
@@ -2239,6 +2239,85 @@
    "pareto": false
   },
   {
+   "chave": "muse-spark-1.3",
+   "slug": "muse-spark-1.3",
+   "familia": "muse-spark",
+   "versao": 1.3,
+   "nome": "Muse Spark 1.3",
+   "empresa": "Meta",
+   "aberto": false,
+   "hf": null,
+   "lancamento": "2026-09-02",
+   "contexto": 1048576,
+   "precoEntrada": 1.25,
+   "precoSaida": 4.25,
+   "velocidade": 133,
+   "ttft": 23.3,
+   "tempoFim": null,
+   "precoCache": 0.15,
+   "custoTarefa": null,
+   "custoIndice": null,
+   "metricas": {
+    "lb_geral": 65.32,
+    "lb_agentico": 47.9,
+    "lb_raciocinio": 89.7,
+    "lb_codigo": 64,
+    "lb_navegador": 30.9,
+    "lb_dados": 79.6,
+    "lb_pesquisa": 82.5,
+    "lb_design": 75.6,
+    "arena_texto": 1493,
+    "arena_webdev": 1652,
+    "arena_visao": 1309
+   },
+   "origens": {
+    "livebench": "muse-spark-1.3",
+    "lmarena": "Muse Spark 1.3 (Max)",
+    "artificialanalysis": "muse-spark-1-3",
+    "openrouter": "meta/muse-spark-1.3"
+   },
+   "parcial": false,
+   "percentis": {
+    "lb_geral": 40,
+    "arena_texto": 76.7,
+    "arena_webdev": 45.9,
+    "arena_visao": 81.8,
+    "lb_agentico": 61.4,
+    "lb_raciocinio": 60,
+    "lb_codigo": 51.4,
+    "lb_navegador": 11.4,
+    "lb_dados": 60,
+    "lb_pesquisa": 42.9,
+    "lb_design": 37.1
+   },
+   "nota": 54.7,
+   "cobertura": 0.68,
+   "categorias": {
+    "agentico": 55.7,
+    "codigo": 49.1,
+    "raciocinio": 55,
+    "dados": 55,
+    "pesquisa": 46.5,
+    "design": 44.3,
+    "navegador": 30.7,
+    "conversa": 63.4,
+    "visao": 65.9
+   },
+   "posCategorias": {
+    "agentico": 14,
+    "codigo": 21,
+    "raciocinio": 15,
+    "dados": 15,
+    "pesquisa": 21,
+    "design": 23,
+    "navegador": 32,
+    "conversa": 8,
+    "visao": 5
+   },
+   "posicao": 21,
+   "pareto": false
+  },
+  {
    "chave": "kimi-k3.1-pro",
    "slug": "kimi-k3.1-pro",
    "familia": "kimi-k-pro",
@@ -2252,7 +2331,7 @@
    "precoEntrada": 0.3,
    "precoSaida": 8,
    "velocidade": 35,
-   "ttft": 3.93,
+   "ttft": 3.8,
    "tempoFim": null,
    "precoCache": 0.2,
    "custoTarefa": 4.55,
@@ -2267,7 +2346,7 @@
     "lb_pesquisa": 82.1,
     "lb_design": 76.3,
     "arena_texto": 1457,
-    "arena_webdev": 1682,
+    "arena_webdev": 1683,
     "aa_inteligencia": 43,
     "aa_financas": 54,
     "aa_estrategia": 58,
@@ -2286,8 +2365,8 @@
    "percentis": {
     "lb_geral": 45.7,
     "aa_inteligencia": 68.5,
-    "arena_texto": 48.3,
-    "arena_webdev": 52.8,
+    "arena_texto": 50,
+    "arena_webdev": 54.1,
     "aa_financas": 70.7,
     "aa_estrategia": 72.8,
     "aa_juridico": 72.8,
@@ -2302,17 +2381,17 @@
     "lb_pesquisa": 37.1,
     "lb_design": 48.6
    },
-   "nota": 54.2,
+   "nota": 54.7,
    "cobertura": 0.95,
    "categorias": {
     "agentico": 40.7,
-    "codigo": 40,
+    "codigo": 40.4,
     "raciocinio": 67.2,
     "dados": 51.5,
     "pesquisa": 43.5,
-    "design": 50.5,
+    "design": 50.9,
     "navegador": 53.5,
-    "conversa": 49.1,
+    "conversa": 50,
     "financas": 60.4,
     "estrategia": 61.4,
     "juridico": 61.4,
@@ -2336,85 +2415,6 @@
     "engenharia": 16,
     "economia": 15
    },
-   "posicao": 21,
-   "pareto": false
-  },
-  {
-   "chave": "muse-spark-1.3",
-   "slug": "muse-spark-1.3",
-   "familia": "muse-spark",
-   "versao": 1.3,
-   "nome": "Muse Spark 1.3",
-   "empresa": "Meta",
-   "aberto": false,
-   "hf": null,
-   "lancamento": "2026-09-02",
-   "contexto": 1048576,
-   "precoEntrada": 1.25,
-   "precoSaida": 4.25,
-   "velocidade": 129,
-   "ttft": 18.2,
-   "tempoFim": null,
-   "precoCache": 0.15,
-   "custoTarefa": null,
-   "custoIndice": null,
-   "metricas": {
-    "lb_geral": 65.32,
-    "lb_agentico": 47.9,
-    "lb_raciocinio": 89.7,
-    "lb_codigo": 64,
-    "lb_navegador": 30.9,
-    "lb_dados": 79.6,
-    "lb_pesquisa": 82.5,
-    "lb_design": 75.6,
-    "arena_texto": 1492,
-    "arena_webdev": 1651,
-    "arena_visao": 1308
-   },
-   "origens": {
-    "livebench": "muse-spark-1.3",
-    "lmarena": "Muse Spark 1.3 (Max)",
-    "artificialanalysis": "muse-spark-1-3",
-    "openrouter": "meta/muse-spark-1.3"
-   },
-   "parcial": false,
-   "percentis": {
-    "lb_geral": 40,
-    "arena_texto": 74.1,
-    "arena_webdev": 44.4,
-    "arena_visao": 85.7,
-    "lb_agentico": 61.4,
-    "lb_raciocinio": 60,
-    "lb_codigo": 51.4,
-    "lb_navegador": 11.4,
-    "lb_dados": 60,
-    "lb_pesquisa": 42.9,
-    "lb_design": 37.1
-   },
-   "nota": 54.1,
-   "cobertura": 0.68,
-   "categorias": {
-    "agentico": 55.7,
-    "codigo": 48.6,
-    "raciocinio": 55,
-    "dados": 55,
-    "pesquisa": 46.5,
-    "design": 43.8,
-    "navegador": 30.7,
-    "conversa": 62,
-    "visao": 67.8
-   },
-   "posCategorias": {
-    "agentico": 14,
-    "codigo": 21,
-    "raciocinio": 15,
-    "dados": 15,
-    "pesquisa": 21,
-    "design": 23,
-    "navegador": 32,
-    "conversa": 8,
-    "visao": 4
-   },
    "posicao": 22,
    "pareto": false
   },
@@ -2431,8 +2431,8 @@
    "contexto": 1048576,
    "precoEntrada": 1.4,
    "precoSaida": 4.4,
-   "velocidade": 101,
-   "ttft": 2.26,
+   "velocidade": 109,
+   "ttft": 2.3,
    "tempoFim": null,
    "precoCache": 0.26,
    "custoTarefa": 9.25,
@@ -2446,8 +2446,8 @@
     "lb_dados": 72.2,
     "lb_pesquisa": 86,
     "lb_design": 75.8,
-    "arena_webdev": 1692,
-    "arena_visao": 1291,
+    "arena_webdev": 1694,
+    "arena_visao": 1294,
     "aa_inteligencia": 37,
     "aa_financas": 50,
     "aa_estrategia": 50,
@@ -2466,8 +2466,8 @@
    "percentis": {
     "lb_geral": 42.9,
     "aa_inteligencia": 51.1,
-    "arena_webdev": 55.6,
-    "arena_visao": 66.7,
+    "arena_webdev": 59.5,
+    "arena_visao": 68.2,
     "aa_financas": 53.3,
     "aa_estrategia": 44.6,
     "aa_juridico": 53.3,
@@ -2482,17 +2482,17 @@
     "lb_pesquisa": 54.3,
     "lb_design": 40
    },
-   "nota": 49.5,
+   "nota": 50.1,
    "cobertura": 0.79,
    "categorias": {
     "agentico": 45,
-    "codigo": 49.5,
+    "codigo": 50.8,
     "raciocinio": 40,
     "dados": 33.5,
     "pesquisa": 52.1,
-    "design": 48.5,
+    "design": 49.8,
     "navegador": 45,
-    "visao": 58.4,
+    "visao": 59.1,
     "financas": 51.6,
     "estrategia": 47.3,
     "juridico": 51.6,
@@ -2532,8 +2532,8 @@
    "contexto": 1048576,
    "precoEntrada": 0.07,
    "precoSaida": 0.35,
-   "velocidade": 287,
-   "ttft": 12.35,
+   "velocidade": 286,
+   "ttft": 15.73,
    "tempoFim": null,
    "precoCache": 0.002,
    "custoTarefa": 0.0932,
@@ -2547,7 +2547,7 @@
     "lb_dados": 80,
     "lb_pesquisa": 90.9,
     "lb_design": 70.7,
-    "arena_webdev": 1652,
+    "arena_webdev": 1655,
     "aa_inteligencia": 37,
     "aa_financas": 47,
     "aa_estrategia": 49,
@@ -2566,7 +2566,7 @@
    "percentis": {
     "lb_geral": 48.6,
     "aa_inteligencia": 51.1,
-    "arena_webdev": 47.2,
+    "arena_webdev": 48.6,
     "aa_financas": 45.7,
     "aa_estrategia": 38,
     "aa_juridico": 38,
@@ -2581,15 +2581,15 @@
     "lb_pesquisa": 82.9,
     "lb_design": 11.4
    },
-   "nota": 49.5,
+   "nota": 49.7,
    "cobertura": 0.74,
    "categorias": {
     "agentico": 43.5,
-    "codigo": 42.9,
+    "codigo": 43.3,
     "raciocinio": 62.9,
     "dados": 56.5,
     "pesquisa": 66.5,
-    "design": 36.2,
+    "design": 36.7,
     "navegador": 43.5,
     "financas": 47.9,
     "estrategia": 44,
@@ -2604,7 +2604,7 @@
     "raciocinio": 11,
     "dados": 14,
     "pesquisa": 7,
-    "design": 29,
+    "design": 28,
     "navegador": 23,
     "financas": 26,
     "estrategia": 29,
@@ -2629,8 +2629,8 @@
    "contexto": 1048576,
    "precoEntrada": 0.084,
    "precoSaida": 0.24,
-   "velocidade": 162,
-   "ttft": 1.18,
+   "velocidade": 165,
+   "ttft": 1.21,
    "tempoFim": null,
    "precoCache": 0.025,
    "custoTarefa": 0.97,
@@ -2644,8 +2644,8 @@
     "lb_dados": 81.6,
     "lb_pesquisa": 76.5,
     "lb_design": 78.9,
-    "arena_texto": 1404,
-    "arena_webdev": 1657,
+    "arena_texto": 1402,
+    "arena_webdev": 1658,
     "arena_visao": 1236,
     "aa_inteligencia": 37,
     "aa_financas": 50,
@@ -2665,9 +2665,9 @@
    "percentis": {
     "lb_geral": 62.9,
     "aa_inteligencia": 51.1,
-    "arena_texto": 24.1,
-    "arena_webdev": 50,
-    "arena_visao": 23.8,
+    "arena_texto": 23.3,
+    "arena_webdev": 51.4,
+    "arena_visao": 22.7,
     "aa_financas": 53.3,
     "aa_estrategia": 68.5,
     "aa_juridico": 57.6,
@@ -2682,18 +2682,18 @@
     "lb_pesquisa": 17.1,
     "lb_design": 62.9
    },
-   "nota": 47.8,
+   "nota": 47.7,
    "cobertura": 1,
    "categorias": {
     "agentico": 52.1,
-    "codigo": 52.4,
+    "codigo": 52.8,
     "raciocinio": 70,
     "dados": 62.9,
     "pesquisa": 33.5,
-    "design": 54.3,
+    "design": 54.8,
     "navegador": 49.3,
-    "conversa": 37,
-    "visao": 36.9,
+    "conversa": 36.6,
+    "visao": 36.4,
     "financas": 51.6,
     "estrategia": 59.3,
     "juridico": 53.8,
@@ -2707,10 +2707,10 @@
     "raciocinio": 5,
     "dados": 10,
     "pesquisa": 30,
-    "design": 19,
+    "design": 18,
     "navegador": 19,
-    "conversa": 23,
-    "visao": 17,
+    "conversa": 24,
+    "visao": 18,
     "financas": 23,
     "estrategia": 16,
     "juridico": 21,
@@ -2734,8 +2734,8 @@
    "contexto": null,
    "precoEntrada": 1,
    "precoSaida": 3,
-   "velocidade": 323,
-   "ttft": 16.5,
+   "velocidade": 328,
+   "ttft": 17.92,
    "tempoFim": null,
    "precoCache": 0.03,
    "custoTarefa": 2.15,
@@ -2796,15 +2796,15 @@
    "contexto": 1048576,
    "precoEntrada": 1,
    "precoSaida": 2.7,
-   "velocidade": 164,
-   "ttft": 0.75,
+   "velocidade": 165,
+   "ttft": 0.76,
    "tempoFim": null,
    "precoCache": 0.1,
    "custoTarefa": 1.9,
    "custoIndice": 1223.6,
    "metricas": {
     "arena_texto": 1443,
-    "arena_webdev": 1581,
+    "arena_webdev": 1582,
     "arena_visao": 1262,
     "aa_inteligencia": 37,
     "aa_financas": 52,
@@ -2822,9 +2822,9 @@
    "parcial": false,
    "percentis": {
     "aa_inteligencia": 51.1,
-    "arena_texto": 44.8,
-    "arena_webdev": 15.3,
-    "arena_visao": 42.9,
+    "arena_texto": 46.7,
+    "arena_webdev": 17.6,
+    "arena_visao": 40.9,
     "aa_financas": 62,
     "aa_estrategia": 51.1,
     "aa_juridico": 65.2,
@@ -2832,13 +2832,13 @@
     "aa_engenharia": 57.6,
     "aa_economia": 58.7
    },
-   "nota": 44,
+   "nota": 44.6,
    "cobertura": 0.68,
    "categorias": {
-    "codigo": 32.6,
-    "design": 32.6,
-    "conversa": 47.4,
-    "visao": 46.5,
+    "codigo": 33.8,
+    "design": 33.8,
+    "conversa": 48.4,
+    "visao": 45.5,
     "financas": 56,
     "estrategia": 50.5,
     "juridico": 57.6,
@@ -2847,10 +2847,10 @@
     "economia": 54.4
    },
    "posCategorias": {
-    "codigo": 34,
+    "codigo": 32,
     "design": 33,
     "conversa": 17,
-    "visao": 13,
+    "visao": 14,
     "financas": 19,
     "estrategia": 23,
     "juridico": 18,
@@ -2874,8 +2874,8 @@
    "contexto": 1048576,
    "precoEntrada": 0.435,
    "precoSaida": 0.87,
-   "velocidade": 76,
-   "ttft": 4.52,
+   "velocidade": 79,
+   "ttft": 4.87,
    "tempoFim": null,
    "precoCache": 0.0036,
    "custoTarefa": 0.32,
@@ -2890,8 +2890,8 @@
     "lb_pesquisa": 84.8,
     "lb_design": 73.5,
     "arena_texto": 1492,
-    "arena_webdev": 1625,
-    "arena_visao": 1267,
+    "arena_webdev": 1627,
+    "arena_visao": 1266,
     "aa_inteligencia": 27,
     "aa_financas": 40,
     "aa_estrategia": 46,
@@ -2910,9 +2910,9 @@
    "percentis": {
     "lb_geral": 31.4,
     "aa_inteligencia": 26.1,
-    "arena_texto": 74.1,
-    "arena_webdev": 33.3,
-    "arena_visao": 52.4,
+    "arena_texto": 73.3,
+    "arena_webdev": 35.1,
+    "arena_visao": 47.7,
     "aa_financas": 22.8,
     "aa_estrategia": 32.6,
     "aa_juridico": 23.9,
@@ -2927,18 +2927,18 @@
     "lb_pesquisa": 51.4,
     "lb_design": 25.7
    },
-   "nota": 41,
+   "nota": 40.8,
    "cobertura": 1,
    "categorias": {
     "agentico": 37.9,
-    "codigo": 29.7,
+    "codigo": 30.3,
     "raciocinio": 32.1,
     "dados": 35,
     "pesquisa": 50.7,
-    "design": 36.3,
+    "design": 36.9,
     "navegador": 56.5,
-    "conversa": 62,
-    "visao": 51.2,
+    "conversa": 61.6,
+    "visao": 48.9,
     "financas": 36.4,
     "estrategia": 41.3,
     "juridico": 37,
@@ -2948,14 +2948,14 @@
    },
    "posCategorias": {
     "agentico": 27,
-    "codigo": 37,
+    "codigo": 36,
     "raciocinio": 31,
     "dados": 29,
     "pesquisa": 18,
-    "design": 28,
+    "design": 27,
     "navegador": 14,
     "conversa": 9,
-    "visao": 11,
+    "visao": 13,
     "financas": 35,
     "estrategia": 31,
     "juridico": 35,
@@ -2979,8 +2979,8 @@
    "contexto": null,
    "precoEntrada": 0.83,
    "precoSaida": 2.5,
-   "velocidade": 90,
-   "ttft": 2.55,
+   "velocidade": 93,
+   "ttft": 2.51,
    "tempoFim": null,
    "precoCache": 0.042,
    "custoTarefa": 1.19,
@@ -3041,8 +3041,8 @@
    "contexto": 1000000,
    "precoEntrada": 0.1,
    "precoSaida": 0.5,
-   "velocidade": 255,
-   "ttft": 183.85,
+   "velocidade": 257,
+   "ttft": 187.55,
    "tempoFim": null,
    "precoCache": 0.01,
    "custoTarefa": 2.28,
@@ -3057,7 +3057,7 @@
     "lb_pesquisa": 84.3,
     "lb_design": 79.7,
     "arena_texto": 1400,
-    "arena_webdev": 1595,
+    "arena_webdev": 1593,
     "aa_inteligencia": 34,
     "aa_financas": 45,
     "aa_estrategia": 43,
@@ -3076,8 +3076,8 @@
    "percentis": {
     "lb_geral": 51.4,
     "aa_inteligencia": 41.3,
-    "arena_texto": 15.5,
-    "arena_webdev": 22.2,
+    "arena_texto": 13.3,
+    "arena_webdev": 24.3,
     "aa_financas": 38,
     "aa_estrategia": 23.9,
     "aa_juridico": 38,
@@ -3092,17 +3092,17 @@
     "lb_pesquisa": 45.7,
     "lb_design": 68.6
    },
-   "nota": 38.1,
+   "nota": 37.9,
    "cobertura": 0.95,
    "categorias": {
     "agentico": 55.7,
-    "codigo": 46.9,
+    "codigo": 47.6,
     "raciocinio": 35,
     "dados": 25,
     "pesquisa": 47.9,
-    "design": 46.9,
+    "design": 47.6,
     "navegador": 47.9,
-    "conversa": 32.8,
+    "conversa": 31.6,
     "financas": 44,
     "estrategia": 37,
     "juridico": 44,
@@ -3118,7 +3118,7 @@
     "pesquisa": 20,
     "design": 22,
     "navegador": 20,
-    "conversa": 25,
+    "conversa": 27,
     "financas": 29,
     "estrategia": 36,
     "juridico": 30,
@@ -3142,8 +3142,8 @@
    "contexto": 262144,
    "precoEntrada": 0.3,
    "precoSaida": 0.9,
-   "velocidade": 109,
-   "ttft": 2.58,
+   "velocidade": 112,
+   "ttft": 2.64,
    "tempoFim": null,
    "precoCache": 0.06,
    "custoTarefa": 6.25,
@@ -3205,8 +3205,8 @@
    "contexto": 1048576,
    "precoEntrada": 0.075,
    "precoSaida": 0.25,
-   "velocidade": 60,
-   "ttft": 1.99,
+   "velocidade": 61,
+   "ttft": 2.01,
    "tempoFim": null,
    "precoCache": 0.03,
    "custoTarefa": 1.26,
@@ -3222,7 +3222,7 @@
     "lb_design": 73.7,
     "arena_texto": 1470,
     "arena_webdev": 1612,
-    "arena_visao": 1297,
+    "arena_visao": 1298,
     "aa_inteligencia": 26,
     "aa_financas": 39,
     "aa_estrategia": 42,
@@ -3241,9 +3241,9 @@
    "percentis": {
     "lb_geral": 17.1,
     "aa_inteligencia": 23.9,
-    "arena_texto": 63.8,
-    "arena_webdev": 27.8,
-    "arena_visao": 71.4,
+    "arena_texto": 66.7,
+    "arena_webdev": 29.7,
+    "arena_visao": 75,
     "aa_financas": 17.4,
     "aa_estrategia": 20.7,
     "aa_juridico": 19.6,
@@ -3258,18 +3258,18 @@
     "lb_pesquisa": 14.3,
     "lb_design": 28.6
    },
-   "nota": 34.7,
+   "nota": 35.6,
    "cobertura": 1,
    "categorias": {
     "agentico": 29.3,
-    "codigo": 42.1,
+    "codigo": 42.8,
     "raciocinio": 29.3,
     "dados": 40.7,
     "pesquisa": 32.1,
-    "design": 35.5,
+    "design": 36.1,
     "navegador": 40.7,
-    "conversa": 56.9,
-    "visao": 60.7,
+    "conversa": 58.4,
+    "visao": 62.5,
     "financas": 33.7,
     "estrategia": 35.4,
     "juridico": 34.8,
@@ -3285,7 +3285,7 @@
     "pesquisa": 31,
     "design": 30,
     "navegador": 25,
-    "conversa": 12,
+    "conversa": 11,
     "visao": 7,
     "financas": 39,
     "estrategia": 37,
@@ -3310,14 +3310,14 @@
    "contexto": 1024000,
    "precoEntrada": 0.28,
    "precoSaida": 1.13,
-   "velocidade": 198,
-   "ttft": 6.25,
+   "velocidade": 204,
+   "ttft": 4.97,
    "tempoFim": null,
    "precoCache": 0.028,
    "custoTarefa": 0.79,
    "custoIndice": 527.23,
    "metricas": {
-    "arena_webdev": 1617,
+    "arena_webdev": 1618,
     "aa_inteligencia": 29,
     "aa_financas": 43,
     "aa_estrategia": 49,
@@ -3334,7 +3334,7 @@
    "parcial": false,
    "percentis": {
     "aa_inteligencia": 30.4,
-    "arena_webdev": 30.6,
+    "arena_webdev": 32.4,
     "aa_financas": 31.5,
     "aa_estrategia": 38,
     "aa_juridico": 34.8,
@@ -3342,11 +3342,11 @@
     "aa_engenharia": 28.3,
     "aa_economia": 28.3
    },
-   "nota": 34.4,
+   "nota": 34.7,
    "cobertura": 0.42,
    "categorias": {
-    "codigo": 40.3,
-    "design": 40.3,
+    "codigo": 41.2,
+    "design": 41.2,
     "financas": 40.8,
     "estrategia": 44,
     "juridico": 42.4,
@@ -3380,8 +3380,8 @@
    "contexto": 500000,
    "precoEntrada": 2,
    "precoSaida": 6,
-   "velocidade": 66,
-   "ttft": 47.57,
+   "velocidade": 70,
+   "ttft": 48.53,
    "tempoFim": null,
    "precoCache": 0.5,
    "custoTarefa": 13.13,
@@ -3395,7 +3395,7 @@
     "lb_dados": 76.9,
     "lb_pesquisa": 89.5,
     "lb_design": 75.4,
-    "arena_texto": 1400,
+    "arena_texto": 1401,
     "arena_webdev": 1641,
     "arena_visao": 1231,
     "aa_inteligencia": 34,
@@ -3416,9 +3416,9 @@
    "percentis": {
     "lb_geral": 34.3,
     "aa_inteligencia": 41.3,
-    "arena_texto": 15.5,
-    "arena_webdev": 38.9,
-    "arena_visao": 19,
+    "arena_texto": 18.3,
+    "arena_webdev": 40.5,
+    "arena_visao": 18.2,
     "aa_financas": 57.6,
     "aa_estrategia": 58.7,
     "aa_juridico": 69.6,
@@ -3433,18 +3433,18 @@
     "lb_pesquisa": 77.1,
     "lb_design": 34.3
    },
-   "nota": 33.9,
+   "nota": 34.6,
    "cobertura": 1,
    "categorias": {
     "agentico": 47.9,
-    "codigo": 34.4,
+    "codigo": 34.9,
     "raciocinio": 36.5,
     "dados": 43.5,
     "pesquisa": 63.5,
-    "design": 41.1,
+    "design": 41.6,
     "navegador": 36.5,
-    "conversa": 32.8,
-    "visao": 34.5,
+    "conversa": 34.1,
+    "visao": 34.1,
     "financas": 53.8,
     "estrategia": 54.4,
     "juridico": 59.8,
@@ -3454,14 +3454,14 @@
    },
    "posCategorias": {
     "agentico": 20,
-    "codigo": 32,
+    "codigo": 31,
     "raciocinio": 28,
     "dados": 23,
     "pesquisa": 9,
     "design": 25,
     "navegador": 28,
-    "conversa": 26,
-    "visao": 18,
+    "conversa": 25,
+    "visao": 19,
     "financas": 21,
     "estrategia": 21,
     "juridico": 15,
@@ -3486,7 +3486,7 @@
    "precoEntrada": 0.3,
    "precoSaida": 1.2,
    "velocidade": 188,
-   "ttft": 1.43,
+   "ttft": 1.34,
    "tempoFim": null,
    "precoCache": 0.04,
    "custoTarefa": 2.77,
@@ -3500,6 +3500,9 @@
     "lb_dados": 77.2,
     "lb_pesquisa": 81.3,
     "lb_design": 66.3,
+    "arena_texto": 1431,
+    "arena_webdev": 1590,
+    "arena_visao": 1272,
     "aa_inteligencia": 31,
     "aa_financas": 43,
     "aa_estrategia": 46,
@@ -3510,6 +3513,7 @@
    },
    "origens": {
     "livebench": "muse-glimmer-1.5",
+    "lmarena": "Muse Glimmer 1.5 (xhigh)",
     "artificialanalysis": "muse-glimmer-1-5",
     "openrouter": "meta/muse-glimmer-1.5"
    },
@@ -3517,6 +3521,9 @@
    "percentis": {
     "lb_geral": 22.9,
     "aa_inteligencia": 34.8,
+    "arena_texto": 40,
+    "arena_webdev": 21.6,
+    "arena_visao": 54.5,
     "aa_financas": 31.5,
     "aa_estrategia": 32.6,
     "aa_juridico": 31.5,
@@ -3531,16 +3538,18 @@
     "lb_pesquisa": 31.4,
     "lb_design": 8.6
    },
-   "nota": 31.9,
-   "cobertura": 0.63,
+   "nota": 33.5,
+   "cobertura": 1,
    "categorias": {
     "agentico": 39.3,
-    "codigo": 37.9,
+    "codigo": 32.4,
     "raciocinio": 43.5,
     "dados": 45,
     "pesquisa": 40.7,
-    "design": 29.3,
+    "design": 26.7,
     "navegador": 35,
+    "conversa": 45,
+    "visao": 52.3,
     "financas": 40.8,
     "estrategia": 41.3,
     "juridico": 40.8,
@@ -3550,12 +3559,14 @@
    },
    "posCategorias": {
     "agentico": 26,
-    "codigo": 31,
+    "codigo": 34,
     "raciocinio": 23,
     "dados": 22,
     "pesquisa": 25,
-    "design": 36,
+    "design": 39,
     "navegador": 29,
+    "conversa": 19,
+    "visao": 11,
     "financas": 33,
     "estrategia": 33,
     "juridico": 33,
@@ -3579,8 +3590,8 @@
    "contexto": 1048576,
    "precoEntrada": 0.042,
    "precoSaida": 0.12,
-   "velocidade": 285,
-   "ttft": 1.02,
+   "velocidade": 291,
+   "ttft": 1.03,
    "tempoFim": null,
    "precoCache": 0.0125,
    "custoTarefa": 0.57,
@@ -3595,8 +3606,8 @@
     "lb_pesquisa": 68.4,
     "lb_design": 76.4,
     "arena_texto": 1358,
-    "arena_webdev": 1607,
-    "arena_visao": 1197,
+    "arena_webdev": 1605,
+    "arena_visao": 1199,
     "aa_inteligencia": 34,
     "aa_financas": 49,
     "aa_estrategia": 53,
@@ -3614,9 +3625,9 @@
    "percentis": {
     "lb_geral": 37.1,
     "aa_inteligencia": 41.3,
-    "arena_texto": 3.4,
-    "arena_webdev": 25,
-    "arena_visao": 4.8,
+    "arena_texto": 3.3,
+    "arena_webdev": 27,
+    "arena_visao": 4.5,
     "aa_financas": 50,
     "aa_estrategia": 51.1,
     "aa_juridico": 43.5,
@@ -3630,18 +3641,18 @@
     "lb_pesquisa": 8.6,
     "lb_design": 51.4
    },
-   "nota": 30.4,
+   "nota": 30.6,
    "cobertura": 1,
    "categorias": {
     "agentico": 42.1,
-    "codigo": 40.2,
+    "codigo": 40.9,
     "raciocinio": 57.1,
     "dados": 47.9,
     "pesquisa": 29.3,
-    "design": 42.1,
+    "design": 42.8,
     "navegador": 39.3,
-    "conversa": 26.7,
-    "visao": 27.4,
+    "conversa": 26.6,
+    "visao": 27.3,
     "financas": 50,
     "estrategia": 50.5,
     "juridico": 46.8,
@@ -3656,8 +3667,8 @@
     "pesquisa": 33,
     "design": 24,
     "navegador": 26,
-    "conversa": 29,
-    "visao": 21,
+    "conversa": 30,
+    "visao": 22,
     "financas": 24,
     "estrategia": 24,
     "juridico": 28,
@@ -3678,10 +3689,10 @@
    "hf": "thinkingmachines/Inkling-2-Small",
    "lancamento": "2026-11-09",
    "contexto": 1048576,
-   "precoEntrada": 0.15,
-   "precoSaida": 0.5,
-   "velocidade": 125,
-   "ttft": 0.82,
+   "precoEntrada": 0.19,
+   "precoSaida": 1.5,
+   "velocidade": 128,
+   "ttft": 0.83,
    "tempoFim": null,
    "precoCache": 0.03,
    "custoTarefa": 1.39,
@@ -3697,7 +3708,7 @@
     "lb_design": 65.9,
     "arena_texto": 1401,
     "arena_webdev": 1639,
-    "arena_visao": 1240,
+    "arena_visao": 1238,
     "aa_inteligencia": 28,
     "aa_financas": 45,
     "aa_estrategia": 42,
@@ -3716,9 +3727,9 @@
    "percentis": {
     "lb_geral": 28.6,
     "aa_inteligencia": 28.3,
-    "arena_texto": 20.7,
-    "arena_webdev": 36.1,
-    "arena_visao": 28.6,
+    "arena_texto": 18.3,
+    "arena_webdev": 37.8,
+    "arena_visao": 27.3,
     "aa_financas": 38,
     "aa_estrategia": 20.7,
     "aa_juridico": 48.9,
@@ -3733,18 +3744,18 @@
     "lb_pesquisa": 71.4,
     "lb_design": 5.7
    },
-   "nota": 29.8,
+   "nota": 29.4,
    "cobertura": 1,
    "categorias": {
     "agentico": 36.5,
-    "codigo": 52.5,
+    "codigo": 53.1,
     "raciocinio": 45,
     "dados": 46.5,
     "pesquisa": 60.7,
-    "design": 30.6,
+    "design": 31.2,
     "navegador": 33.5,
-    "conversa": 35.4,
-    "visao": 39.3,
+    "conversa": 34.1,
+    "visao": 38.6,
     "financas": 44,
     "estrategia": 35.4,
     "juridico": 49.5,
@@ -3760,8 +3771,8 @@
     "pesquisa": 11,
     "design": 34,
     "navegador": 30,
-    "conversa": 24,
-    "visao": 16,
+    "conversa": 26,
+    "visao": 17,
     "financas": 30,
     "estrategia": 38,
     "juridico": 25,
@@ -3785,8 +3796,8 @@
    "contexto": 1048576,
    "precoEntrada": 0.075,
    "precoSaida": 0.3,
-   "velocidade": 148,
-   "ttft": 1.35,
+   "velocidade": 158,
+   "ttft": 1.25,
    "tempoFim": null,
    "precoCache": 0.015,
    "custoTarefa": null,
@@ -3812,7 +3823,7 @@
    "parcial": false,
    "percentis": {
     "lb_geral": 25.7,
-    "arena_webdev": 19.4,
+    "arena_webdev": 17.6,
     "aa_saude": 16.7,
     "lb_agentico": 20,
     "lb_raciocinio": 25.7,
@@ -3822,25 +3833,25 @@
     "lb_pesquisa": 20,
     "lb_design": 17.1
    },
-   "nota": 29.3,
+   "nota": 28.9,
    "cobertura": 0.42,
    "categorias": {
     "agentico": 35,
-    "codigo": 30.8,
+    "codigo": 30.2,
     "raciocinio": 37.9,
     "dados": 30.7,
     "pesquisa": 35,
-    "design": 28.8,
+    "design": 28.2,
     "navegador": 59.3,
     "saude": 33.4
    },
    "posCategorias": {
     "agentico": 29,
-    "codigo": 35,
+    "codigo": 37,
     "raciocinio": 27,
     "dados": 32,
     "pesquisa": 29,
-    "design": 38,
+    "design": 37,
     "navegador": 12,
     "saude": 37
    },
@@ -3927,16 +3938,16 @@
    "contexto": null,
    "precoEntrada": 0.7,
    "precoSaida": 2.1,
-   "velocidade": 109,
-   "ttft": 2.03,
+   "velocidade": 110,
+   "ttft": 2.06,
    "tempoFim": null,
    "precoCache": 0.07,
    "custoTarefa": 1.79,
    "custoIndice": 1108.04,
    "metricas": {
-    "arena_texto": 1415,
-    "arena_webdev": 1572,
-    "arena_visao": 1245,
+    "arena_texto": 1416,
+    "arena_webdev": 1575,
+    "arena_visao": 1244,
     "aa_inteligencia": 24,
     "aa_financas": 40,
     "aa_estrategia": 44,
@@ -3952,9 +3963,9 @@
    "parcial": false,
    "percentis": {
     "aa_inteligencia": 19.6,
-    "arena_texto": 34.5,
-    "arena_webdev": 11.1,
-    "arena_visao": 33.3,
+    "arena_texto": 33.3,
+    "arena_webdev": 10.8,
+    "arena_visao": 31.8,
     "aa_financas": 22.8,
     "aa_estrategia": 26.1,
     "aa_juridico": 23.9,
@@ -3962,13 +3973,13 @@
     "aa_engenharia": 21.7,
     "aa_economia": 21.7
    },
-   "nota": 27.4,
+   "nota": 26.9,
    "cobertura": 0.68,
    "categorias": {
-    "codigo": 30.6,
-    "design": 30.6,
-    "conversa": 42.3,
-    "visao": 41.6,
+    "codigo": 30.4,
+    "design": 30.4,
+    "conversa": 41.6,
+    "visao": 40.9,
     "financas": 36.4,
     "estrategia": 38,
     "juridico": 37,
@@ -3977,10 +3988,10 @@
     "economia": 35.9
    },
    "posCategorias": {
-    "codigo": 36,
+    "codigo": 35,
     "design": 35,
-    "conversa": 20,
-    "visao": 15,
+    "conversa": 21,
+    "visao": 16,
     "financas": 37,
     "estrategia": 35,
     "juridico": 36,
@@ -4004,7 +4015,7 @@
    "contexto": null,
    "precoEntrada": 0.1,
    "precoSaida": 0.4,
-   "velocidade": 289,
+   "velocidade": 288,
    "ttft": 1.77,
    "tempoFim": null,
    "precoCache": 0.01,
@@ -4066,8 +4077,8 @@
    "contexto": null,
    "precoEntrada": 0.07,
    "precoSaida": 0.28,
-   "velocidade": 118,
-   "ttft": 3.82,
+   "velocidade": 125,
+   "ttft": 3.56,
    "tempoFim": null,
    "precoCache": 0.003,
    "custoTarefa": 0.0675,
@@ -4122,14 +4133,14 @@
    "hf": null,
    "lancamento": "2026-10-16",
    "contexto": null,
-   "precoEntrada": 0.35,
+   "precoEntrada": 0.33,
    "precoSaida": 1.1,
-   "velocidade": 358,
-   "ttft": 0.75,
+   "velocidade": 375,
+   "ttft": 0.74,
    "tempoFim": null,
    "precoCache": 0.04,
-   "custoTarefa": 0.39,
-   "custoIndice": 256.57,
+   "custoTarefa": 0.38,
+   "custoIndice": 255.34,
    "metricas": {
     "aa_inteligencia": 15,
     "aa_financas": 30,
@@ -4253,8 +4264,8 @@
    "contexto": 1048576,
    "precoEntrada": 0.02,
    "precoSaida": 0.15,
-   "velocidade": 93,
-   "ttft": 2.64,
+   "velocidade": 94,
+   "ttft": 2.66,
    "tempoFim": null,
    "precoCache": 0.003,
    "custoTarefa": 0.24,
@@ -4287,7 +4298,7 @@
    "percentis": {
     "lb_geral": 11.4,
     "aa_inteligencia": 19.6,
-    "arena_webdev": 8.3,
+    "arena_webdev": 8.1,
     "aa_financas": 22.8,
     "aa_estrategia": 15.2,
     "aa_juridico": 23.9,
@@ -4306,11 +4317,11 @@
    "cobertura": 0.74,
    "categorias": {
     "agentico": 32.1,
-    "codigo": 26.1,
+    "codigo": 26,
     "raciocinio": 27.9,
     "dados": 37.9,
     "pesquisa": 36.5,
-    "design": 27.1,
+    "design": 27,
     "navegador": 37.9,
     "financas": 36.4,
     "estrategia": 32.6,
@@ -4325,7 +4336,7 @@
     "raciocinio": 34,
     "dados": 27,
     "pesquisa": 28,
-    "design": 39,
+    "design": 38,
     "navegador": 27,
     "financas": 38,
     "estrategia": 40,
@@ -4350,8 +4361,8 @@
    "contexto": 1050000,
    "precoEntrada": 0.1,
    "precoSaida": 0.5,
-   "velocidade": 136,
-   "ttft": 55.01,
+   "velocidade": 140,
+   "ttft": 61.97,
    "tempoFim": null,
    "precoCache": 0.01,
    "custoTarefa": 0.27,
@@ -4386,9 +4397,9 @@
    "percentis": {
     "lb_geral": 14.3,
     "aa_inteligencia": 19.6,
-    "arena_texto": 6.9,
-    "arena_webdev": 15.3,
-    "arena_visao": 14.3,
+    "arena_texto": 6.7,
+    "arena_webdev": 13.5,
+    "arena_visao": 13.6,
     "aa_financas": 14.1,
     "aa_estrategia": 15.2,
     "aa_juridico": 15.2,
@@ -4403,18 +4414,18 @@
     "lb_pesquisa": 0,
     "lb_design": 45.7
    },
-   "nota": 17.9,
+   "nota": 17.7,
    "cobertura": 1,
    "categorias": {
     "agentico": 32.1,
-    "codigo": 34.1,
+    "codigo": 33.5,
     "raciocinio": 33.5,
     "dados": 36.5,
     "pesquisa": 25,
-    "design": 37,
+    "design": 36.4,
     "navegador": 50.7,
     "conversa": 28.4,
-    "visao": 32.1,
+    "visao": 31.8,
     "financas": 32,
     "estrategia": 32.6,
     "juridico": 32.6,
@@ -4428,10 +4439,10 @@
     "raciocinio": 30,
     "dados": 28,
     "pesquisa": 36,
-    "design": 27,
+    "design": 29,
     "navegador": 18,
-    "conversa": 28,
-    "visao": 19,
+    "conversa": 29,
+    "visao": 20,
     "financas": 40,
     "estrategia": 41,
     "juridico": 40,
@@ -4456,7 +4467,7 @@
    "precoEntrada": 0,
    "precoSaida": 0,
    "velocidade": 167,
-   "ttft": 0.98,
+   "ttft": 0.95,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": 0,
@@ -4517,8 +4528,8 @@
    "contexto": 1048576,
    "precoEntrada": 0.15,
    "precoSaida": 0.47,
-   "velocidade": 351,
-   "ttft": 0.66,
+   "velocidade": 359,
+   "ttft": 0.67,
    "tempoFim": null,
    "precoCache": 0.04,
    "custoTarefa": 0.7,
@@ -4533,7 +4544,7 @@
     "lb_pesquisa": 67.1,
     "lb_design": 60.4,
     "arena_texto": 1408,
-    "arena_webdev": 1407,
+    "arena_webdev": 1409,
     "arena_visao": 1210,
     "aa_inteligencia": 13,
     "aa_financas": 27,
@@ -4553,9 +4564,9 @@
    "percentis": {
     "lb_geral": 2.9,
     "aa_inteligencia": 6.5,
-    "arena_texto": 27.6,
-    "arena_webdev": 2.8,
-    "arena_visao": 9.5,
+    "arena_texto": 26.7,
+    "arena_webdev": 2.7,
+    "arena_visao": 9.1,
     "aa_financas": 6.5,
     "aa_estrategia": 6.5,
     "aa_juridico": 6.5,
@@ -4570,18 +4581,18 @@
     "lb_pesquisa": 2.9,
     "lb_design": 2.9
    },
-   "nota": 13.4,
+   "nota": 13.2,
    "cobertura": 1,
    "categorias": {
     "agentico": 26.4,
-    "codigo": 18.6,
+    "codigo": 18.5,
     "raciocinio": 26.4,
     "dados": 27.9,
     "pesquisa": 26.4,
-    "design": 18.6,
+    "design": 18.5,
     "navegador": 29.3,
-    "conversa": 38.8,
-    "visao": 29.8,
+    "conversa": 38.4,
+    "visao": 29.6,
     "financas": 28.3,
     "estrategia": 28.3,
     "juridico": 28.3,
@@ -4597,8 +4608,8 @@
     "pesquisa": 35,
     "design": 42,
     "navegador": 33,
-    "conversa": 22,
-    "visao": 20,
+    "conversa": 23,
+    "visao": 21,
     "financas": 44,
     "estrategia": 44,
     "juridico": 44,
@@ -4688,8 +4699,8 @@
    "contexto": null,
    "precoEntrada": 0,
    "precoSaida": 0,
-   "velocidade": 242,
-   "ttft": 0.57,
+   "velocidade": 247,
+   "ttft": 0.59,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": 0,
@@ -4750,8 +4761,8 @@
    "contexto": null,
    "precoEntrada": 0.32,
    "precoSaida": 1.35,
-   "velocidade": 111,
-   "ttft": 1.35,
+   "velocidade": 109,
+   "ttft": 1.38,
    "tempoFim": null,
    "precoCache": 0.04,
    "custoTarefa": 0.17,
@@ -4773,7 +4784,7 @@
    "parcial": false,
    "percentis": {
     "aa_inteligencia": 3.3,
-    "arena_texto": 10.3,
+    "arena_texto": 10,
     "arena_webdev": 0,
     "aa_financas": 2.2,
     "aa_estrategia": 4.3,
@@ -4781,12 +4792,12 @@
     "aa_engenharia": 2.2,
     "aa_economia": 2.2
    },
-   "nota": 11.5,
+   "nota": 11.4,
    "cobertura": 0.63,
    "categorias": {
     "codigo": 25,
     "design": 25,
-    "conversa": 30.1,
+    "conversa": 30,
     "financas": 26.1,
     "estrategia": 27.1,
     "juridico": 26.1,
@@ -4796,7 +4807,7 @@
    "posCategorias": {
     "codigo": 40,
     "design": 41,
-    "conversa": 27,
+    "conversa": 28,
     "financas": 46,
     "estrategia": 45,
     "juridico": 46,
@@ -4819,8 +4830,8 @@
    "contexto": 1048576,
    "precoEntrada": 0.0248,
    "precoSaida": 0.099,
-   "velocidade": 112,
-   "ttft": 4.05,
+   "velocidade": 117,
+   "ttft": 3.82,
    "tempoFim": null,
    "precoCache": 0.015,
    "custoTarefa": 0.72,
@@ -4834,9 +4845,9 @@
     "lb_dados": 71.6,
     "lb_pesquisa": 71.8,
     "lb_design": 73.8,
-    "arena_texto": 1346,
-    "arena_webdev": 1559,
-    "arena_visao": 1181,
+    "arena_texto": 1342,
+    "arena_webdev": 1561,
+    "arena_visao": 1180,
     "aa_inteligencia": 19,
     "aa_financas": 35,
     "aa_estrategia": 35,
@@ -4855,7 +4866,7 @@
     "lb_geral": 5.7,
     "aa_inteligencia": 10.9,
     "arena_texto": 0,
-    "arena_webdev": 5.6,
+    "arena_webdev": 5.4,
     "arena_visao": 0,
     "aa_financas": 14.1,
     "aa_estrategia": 10.9,
@@ -4874,11 +4885,11 @@
    "cobertura": 1,
    "categorias": {
     "agentico": 27.9,
-    "codigo": 21.4,
+    "codigo": 21.3,
     "raciocinio": 30.7,
     "dados": 32.1,
     "pesquisa": 30.7,
-    "design": 29,
+    "design": 28.9,
     "navegador": 32.1,
     "conversa": 25,
     "visao": 25,
@@ -4894,10 +4905,10 @@
     "raciocinio": 32,
     "dados": 31,
     "pesquisa": 32,
-    "design": 37,
+    "design": 36,
     "navegador": 31,
-    "conversa": 30,
-    "visao": 22,
+    "conversa": 31,
+    "visao": 23,
     "financas": 41,
     "estrategia": 42,
     "juridico": 41,
@@ -4920,14 +4931,14 @@
    "contexto": 1048576,
    "precoEntrada": 4,
    "precoSaida": 20,
-   "velocidade": 80,
-   "ttft": 19.71,
+   "velocidade": 81,
+   "ttft": 22.04,
    "tempoFim": null,
    "precoCache": 0.2,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_texto": 1531,
+    "arena_texto": 1532,
     "arena_webdev": 1684
    },
    "origens": {
@@ -4937,8 +4948,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 93.3,
-    "arena_webdev": 54.1
+    "arena_texto": 93.5,
+    "arena_webdev": 55.3
    },
    "nota": null,
    "cobertura": 0.32,
@@ -4959,15 +4970,15 @@
    "contexto": 1000000,
    "precoEntrada": 10,
    "precoSaida": 50,
-   "velocidade": 80,
-   "ttft": 4.22,
+   "velocidade": 83,
+   "ttft": 6.72,
    "tempoFim": null,
    "precoCache": 0.25,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_texto": 1511,
-    "arena_webdev": 1742,
+    "arena_texto": 1510,
+    "arena_webdev": 1741,
     "arena_visao": 1322
    },
    "origens": {
@@ -4977,9 +4988,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 90,
-    "arena_webdev": 73,
-    "arena_visao": 95.5
+    "arena_texto": 88.7,
+    "arena_webdev": 73.7,
+    "arena_visao": 95.7
    },
    "nota": null,
    "cobertura": 0.37,
@@ -5000,8 +5011,8 @@
    "contexto": 1000000,
    "precoEntrada": 5,
    "precoSaida": 25,
-   "velocidade": 77,
-   "ttft": 13.12,
+   "velocidade": 79,
+   "ttft": 18.51,
    "tempoFim": null,
    "precoCache": 0.5,
    "custoTarefa": null,
@@ -5018,9 +5029,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 81.7,
-    "arena_webdev": 55.4,
-    "arena_visao": 86.4
+    "arena_texto": 83.9,
+    "arena_webdev": 55.3,
+    "arena_visao": 87
    },
    "nota": null,
    "cobertura": 0.37,
@@ -5041,15 +5052,15 @@
    "contexto": 1000000,
    "precoEntrada": 5,
    "precoSaida": 25,
-   "velocidade": 54,
-   "ttft": 1.85,
+   "velocidade": 56,
+   "ttft": 1.8,
    "tempoFim": null,
    "precoCache": 0.5,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1502,
-    "arena_webdev": 1546,
+    "arena_webdev": 1547,
     "arena_visao": 1315
    },
    "origens": {
@@ -5059,9 +5070,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 76.7,
-    "arena_webdev": 5.4,
-    "arena_visao": 86.4
+    "arena_texto": 77.4,
+    "arena_webdev": 5.3,
+    "arena_visao": 87
    },
    "nota": null,
    "cobertura": 0.37,
@@ -5082,16 +5093,16 @@
    "contexto": 1048576,
    "precoEntrada": 0.825,
    "precoSaida": 4.125,
-   "velocidade": 108,
-   "ttft": 7.14,
+   "velocidade": 112,
+   "ttft": 10.03,
    "tempoFim": null,
    "precoCache": 0.075,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_texto": 1501,
+    "arena_texto": 1502,
     "arena_webdev": 1585,
-    "arena_visao": 1318
+    "arena_visao": 1319
    },
    "origens": {
     "lmarena": "Gemini 3.8 Flash (High)",
@@ -5100,9 +5111,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 76.7,
-    "arena_webdev": 21.6,
-    "arena_visao": 86.4
+    "arena_texto": 77.4,
+    "arena_webdev": 21.1,
+    "arena_visao": 87
    },
    "nota": null,
    "cobertura": 0.37,
@@ -5123,8 +5134,8 @@
    "contexto": 1000000,
    "precoEntrada": 10,
    "precoSaida": 50,
-   "velocidade": 79,
-   "ttft": 52.09,
+   "velocidade": 82,
+   "ttft": 74.68,
    "tempoFim": null,
    "precoCache": 1,
    "custoTarefa": null,
@@ -5132,7 +5143,7 @@
    "metricas": {
     "arena_texto": 1492,
     "arena_webdev": 1625,
-    "arena_visao": 1326
+    "arena_visao": 1325
    },
    "origens": {
     "lmarena": "Claude Fable 5 (High)",
@@ -5141,9 +5152,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 73.3,
-    "arena_webdev": 33.8,
-    "arena_visao": 95.5
+    "arena_texto": 72.6,
+    "arena_webdev": 34.2,
+    "arena_visao": 95.7
    },
    "nota": null,
    "cobertura": 0.37,
@@ -5164,16 +5175,16 @@
    "contexto": 1000000,
    "precoEntrada": 5,
    "precoSaida": 25,
-   "velocidade": 74,
-   "ttft": 1.07,
+   "velocidade": 76,
+   "ttft": 0.96,
    "tempoFim": null,
    "precoCache": 0.5,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1490,
-    "arena_webdev": 1557,
-    "arena_visao": 1315
+    "arena_webdev": 1558,
+    "arena_visao": 1314
    },
    "origens": {
     "lmarena": "Claude Opus 4.7 (High)",
@@ -5182,9 +5193,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 70,
-    "arena_webdev": 5.4,
-    "arena_visao": 86.4
+    "arena_texto": 71,
+    "arena_webdev": 5.3,
+    "arena_visao": 87
    },
    "nota": null,
    "cobertura": 0.37,
@@ -5223,9 +5234,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 70,
-    "arena_webdev": 21.6,
-    "arena_visao": 86.4
+    "arena_texto": 71,
+    "arena_webdev": 21.1,
+    "arena_visao": 87
    },
    "nota": null,
    "cobertura": 0.37,
@@ -5247,7 +5258,7 @@
    "precoEntrada": 2,
    "precoSaida": 6,
    "velocidade": 61,
-   "ttft": 3.15,
+   "ttft": 3.17,
    "tempoFim": null,
    "precoCache": 0.25,
    "custoTarefa": null,
@@ -5264,9 +5275,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 70,
-    "arena_webdev": 51.4,
-    "arena_visao": 77.3
+    "arena_texto": 71,
+    "arena_webdev": 52.6,
+    "arena_visao": 78.3
    },
    "nota": null,
    "cobertura": 0.37,
@@ -5287,15 +5298,15 @@
    "contexto": 1048576,
    "precoEntrada": 1.25,
    "precoSaida": 4.25,
-   "velocidade": 342,
+   "velocidade": 381,
    "ttft": 3.44,
    "tempoFim": null,
    "precoCache": 0.15,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_texto": 1484,
-    "arena_webdev": 1533,
+    "arena_texto": 1485,
+    "arena_webdev": 1534,
     "arena_visao": 1303
    },
    "origens": {
@@ -5305,9 +5316,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 70,
-    "arena_webdev": 5.4,
-    "arena_visao": 77.3
+    "arena_texto": 71,
+    "arena_webdev": 5.3,
+    "arena_visao": 78.3
    },
    "nota": null,
    "cobertura": 0.37,
@@ -5329,14 +5340,14 @@
    "precoEntrada": 1.5,
    "precoSaida": 9,
    "velocidade": 143,
-   "ttft": 10.15,
+   "ttft": 11.66,
    "tempoFim": null,
    "precoCache": 0.15,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1483,
-    "arena_webdev": 1499,
+    "arena_webdev": 1500,
     "arena_visao": 1307
    },
    "origens": {
@@ -5346,9 +5357,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 70,
-    "arena_webdev": 5.4,
-    "arena_visao": 79.5
+    "arena_texto": 71,
+    "arena_webdev": 5.3,
+    "arena_visao": 78.3
    },
    "nota": null,
    "cobertura": 0.37,
@@ -5377,7 +5388,7 @@
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1480,
-    "arena_webdev": 1441,
+    "arena_webdev": 1442,
     "arena_visao": 1305
    },
    "origens": {
@@ -5386,9 +5397,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 68.3,
-    "arena_webdev": 5.4,
-    "arena_visao": 77.3
+    "arena_texto": 71,
+    "arena_webdev": 5.3,
+    "arena_visao": 78.3
    },
    "nota": null,
    "cobertura": 0.37,
@@ -5409,8 +5420,8 @@
    "contexto": 1048576,
    "precoEntrada": 2,
    "precoSaida": 12,
-   "velocidade": 121,
-   "ttft": 14.89,
+   "velocidade": 125,
+   "ttft": 15.27,
    "tempoFim": null,
    "precoCache": 0.2,
    "custoTarefa": null,
@@ -5427,9 +5438,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 68.3,
-    "arena_webdev": 5.4,
-    "arena_visao": 70.5
+    "arena_texto": 71,
+    "arena_webdev": 5.3,
+    "arena_visao": 69.6
    },
    "nota": null,
    "cobertura": 0.37,
@@ -5450,16 +5461,16 @@
    "contexto": 1048576,
    "precoEntrada": 0.75,
    "precoSaida": 3.75,
-   "velocidade": 180,
-   "ttft": 9.6,
+   "velocidade": 182,
+   "ttft": 11.03,
    "tempoFim": null,
    "precoCache": 0.15,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_texto": 1479,
+    "arena_texto": 1480,
     "arena_webdev": 1538,
-    "arena_visao": 1298
+    "arena_visao": 1297
    },
    "origens": {
     "lmarena": "Gemini 3.6 Flash (High)",
@@ -5468,9 +5479,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 66.7,
-    "arena_webdev": 5.4,
-    "arena_visao": 72.7
+    "arena_texto": 71,
+    "arena_webdev": 5.3,
+    "arena_visao": 69.6
    },
    "nota": null,
    "cobertura": 0.37,
@@ -5491,8 +5502,8 @@
    "contexto": 1048576,
    "precoEntrada": 1.25,
    "precoSaida": 4.25,
-   "velocidade": 326,
-   "ttft": 6.02,
+   "velocidade": 333,
+   "ttft": 6.89,
    "tempoFim": null,
    "precoCache": 0.15,
    "custoTarefa": null,
@@ -5509,9 +5520,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 66.7,
-    "arena_webdev": 5.4,
-    "arena_visao": 65.9
+    "arena_texto": 71,
+    "arena_webdev": 5.3,
+    "arena_visao": 65.2
    },
    "nota": null,
    "cobertura": 0.37,
@@ -5532,14 +5543,14 @@
    "contexto": 1048576,
    "precoEntrada": 0.45,
    "precoSaida": 2,
-   "velocidade": 65,
-   "ttft": 2.07,
+   "velocidade": 68,
+   "ttft": 1.85,
    "tempoFim": null,
    "precoCache": 0.26,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_texto": 1477,
+    "arena_texto": 1476,
     "arena_webdev": 1620
    },
    "origens": {
@@ -5549,8 +5560,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 66.7,
-    "arena_webdev": 32.4
+    "arena_texto": 67.7,
+    "arena_webdev": 34.2
    },
    "nota": null,
    "cobertura": 0.32,
@@ -5571,15 +5582,15 @@
    "contexto": 1048576,
    "precoEntrada": 0.192,
    "precoSaida": 15.9,
-   "velocidade": 46,
-   "ttft": 3.91,
+   "velocidade": 44,
+   "ttft": 5.77,
    "tempoFim": null,
    "precoCache": 0.3,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1475,
-    "arena_webdev": 1659,
+    "arena_webdev": 1658,
     "arena_visao": 1298
    },
    "origens": {
@@ -5589,9 +5600,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 66.7,
-    "arena_webdev": 51.4,
-    "arena_visao": 72.7
+    "arena_texto": 67.7,
+    "arena_webdev": 51.3,
+    "arena_visao": 73.9
    },
    "nota": null,
    "cobertura": 0.37,
@@ -5628,8 +5639,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 66.7,
-    "arena_visao": 77.3
+    "arena_texto": 67.7,
+    "arena_visao": 78.3
    },
    "nota": null,
    "cobertura": 0.26,
@@ -5650,8 +5661,8 @@
    "contexto": 1000000,
    "precoEntrada": 1.475,
    "precoSaida": 4.425,
-   "velocidade": 147,
-   "ttft": 2.67,
+   "velocidade": 153,
+   "ttft": 2.71,
    "tempoFim": null,
    "precoCache": 0.5,
    "custoTarefa": null,
@@ -5667,8 +5678,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 66.7,
-    "arena_webdev": 5.4
+    "arena_texto": 67.7,
+    "arena_webdev": 5.3
    },
    "nota": null,
    "cobertura": 0.32,
@@ -5689,15 +5700,15 @@
    "contexto": 1050000,
    "precoEntrada": 5,
    "precoSaida": 30,
-   "velocidade": 75,
-   "ttft": 29.79,
+   "velocidade": 79,
+   "ttft": 35.66,
    "tempoFim": null,
    "precoCache": 0.5,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1471,
-    "arena_webdev": 1512,
+    "arena_webdev": 1513,
     "arena_visao": 1296
    },
    "origens": {
@@ -5707,9 +5718,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 66.7,
-    "arena_webdev": 5.4,
-    "arena_visao": 68.2
+    "arena_texto": 67.7,
+    "arena_webdev": 5.3,
+    "arena_visao": 69.6
    },
    "nota": null,
    "cobertura": 0.37,
@@ -5744,7 +5755,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 66.7
+    "arena_texto": 67.7
    },
    "nota": null,
    "cobertura": 0.21,
@@ -5765,8 +5776,8 @@
    "contexto": 1048576,
    "precoEntrada": 0.62,
    "precoSaida": 2.42,
-   "velocidade": 212,
-   "ttft": 1.7,
+   "velocidade": 215,
+   "ttft": 1.6,
    "tempoFim": null,
    "precoCache": 0.26,
    "custoTarefa": null,
@@ -5782,8 +5793,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 63.3,
-    "arena_webdev": 27
+    "arena_texto": 66.1,
+    "arena_webdev": 28.9
    },
    "nota": null,
    "cobertura": 0.32,
@@ -5805,7 +5816,7 @@
    "precoEntrada": 2.5,
    "precoSaida": 15,
    "velocidade": 81,
-   "ttft": 1.19,
+   "ttft": 1.25,
    "tempoFim": null,
    "precoCache": 0.25,
    "custoTarefa": null,
@@ -5822,9 +5833,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 60,
-    "arena_webdev": 5.4,
-    "arena_visao": 77.3
+    "arena_texto": 62.9,
+    "arena_webdev": 5.3,
+    "arena_visao": 78.3
    },
    "nota": null,
    "cobertura": 0.37,
@@ -5859,7 +5870,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 58.3
+    "arena_texto": 59.7
    },
    "nota": null,
    "cobertura": 0.21,
@@ -5881,14 +5892,14 @@
    "precoEntrada": 0.5,
    "precoSaida": 3,
    "velocidade": 178,
-   "ttft": 1.18,
+   "ttft": 1.21,
    "tempoFim": null,
    "precoCache": 0.05,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1466,
-    "arena_webdev": 1440,
+    "arena_webdev": 1441,
     "arena_visao": 1285
    },
    "origens": {
@@ -5898,48 +5909,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 56.7,
-    "arena_webdev": 5.4,
-    "arena_visao": 56.8
-   },
-   "nota": null,
-   "cobertura": 0.37,
-   "categorias": {},
-   "posicao": null,
-   "pareto": false
-  },
-  {
-   "chave": "muse-ember-1.0",
-   "slug": "muse-ember-1.0",
-   "familia": "muse-ember",
-   "versao": 1,
-   "nome": "Muse Ember 1.0",
-   "empresa": "Meta",
-   "aberto": false,
-   "hf": null,
-   "lancamento": null,
-   "contexto": null,
-   "precoEntrada": null,
-   "precoSaida": null,
-   "velocidade": null,
-   "ttft": null,
-   "tempoFim": null,
-   "precoCache": null,
-   "custoTarefa": null,
-   "custoIndice": null,
-   "metricas": {
-    "arena_texto": 1466,
-    "arena_webdev": 1584,
-    "arena_visao": 1293
-   },
-   "origens": {
-    "lmarena": "Muse Ember 1.0 (Max)"
-   },
-   "parcial": true,
-   "percentis": {
-    "arena_texto": 56.7,
-    "arena_webdev": 21.6,
-    "arena_visao": 68.2
+    "arena_texto": 58.1,
+    "arena_webdev": 5.3,
+    "arena_visao": 60.9
    },
    "nota": null,
    "cobertura": 0.37,
@@ -5968,7 +5940,7 @@
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1464,
-    "arena_webdev": 1480
+    "arena_webdev": 1479
    },
    "origens": {
     "lmarena": "MiMo-V2.5-Pro",
@@ -5976,11 +5948,50 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 56.7,
-    "arena_webdev": 5.4
+    "arena_texto": 58.1,
+    "arena_webdev": 5.3
    },
    "nota": null,
    "cobertura": 0.32,
+   "categorias": {},
+   "posicao": null,
+   "pareto": false
+  },
+  {
+   "chave": "muse-ember-1.0",
+   "slug": "muse-ember-1.0",
+   "familia": "muse-ember",
+   "versao": 1,
+   "nome": "Muse Ember 1.0",
+   "empresa": "Meta",
+   "aberto": false,
+   "hf": null,
+   "lancamento": null,
+   "contexto": null,
+   "precoEntrada": null,
+   "precoSaida": null,
+   "velocidade": null,
+   "ttft": null,
+   "tempoFim": null,
+   "precoCache": null,
+   "custoTarefa": null,
+   "custoIndice": null,
+   "metricas": {
+    "arena_texto": 1464,
+    "arena_webdev": 1581,
+    "arena_visao": 1293
+   },
+   "origens": {
+    "lmarena": "Muse Ember 1.0 (Max)"
+   },
+   "parcial": true,
+   "percentis": {
+    "arena_texto": 58.1,
+    "arena_webdev": 14.5,
+    "arena_visao": 65.2
+   },
+   "nota": null,
+   "cobertura": 0.37,
    "categorias": {},
    "posicao": null,
    "pareto": false
@@ -5998,8 +6009,8 @@
    "contexto": 204800,
    "precoEntrada": 1.95,
    "precoSaida": 6.2,
-   "velocidade": 89,
-   "ttft": 2.07,
+   "velocidade": 102,
+   "ttft": 1.9,
    "tempoFim": null,
    "precoCache": 0.26,
    "custoTarefa": null,
@@ -6015,8 +6026,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 56.7,
-    "arena_webdev": 5.4
+    "arena_texto": 58.1,
+    "arena_webdev": 5.3
    },
    "nota": null,
    "cobertura": 0.32,
@@ -6037,8 +6048,8 @@
    "contexto": 1000000,
    "precoEntrada": 5,
    "precoSaida": 25,
-   "velocidade": 80,
-   "ttft": 23.62,
+   "velocidade": 83,
+   "ttft": 28.81,
    "tempoFim": null,
    "precoCache": 0.5,
    "custoTarefa": null,
@@ -6055,9 +6066,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 56.7,
-    "arena_webdev": 5.4,
-    "arena_visao": 68.2
+    "arena_texto": 58.1,
+    "arena_webdev": 5.3,
+    "arena_visao": 67.4
    },
    "nota": null,
    "cobertura": 0.37,
@@ -6078,8 +6089,8 @@
    "contexto": 1000000,
    "precoEntrada": 3,
    "precoSaida": 15,
-   "velocidade": 55,
-   "ttft": 1.36,
+   "velocidade": 58,
+   "ttft": 1.21,
    "tempoFim": null,
    "precoCache": 0.3,
    "custoTarefa": null,
@@ -6096,9 +6107,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 51.7,
-    "arena_webdev": 5.4,
-    "arena_visao": 54.5
+    "arena_texto": 53.2,
+    "arena_webdev": 5.3,
+    "arena_visao": 60.9
    },
    "nota": null,
    "cobertura": 0.37,
@@ -6136,9 +6147,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 51.7,
+    "arena_texto": 53.2,
     "arena_webdev": 0,
-    "arena_visao": 45.5
+    "arena_visao": 43.5
    },
    "nota": null,
    "cobertura": 0.37,
@@ -6159,15 +6170,15 @@
    "contexto": 1050000,
    "precoEntrada": 5.5,
    "precoSaida": 33,
-   "velocidade": 123,
-   "ttft": 2.09,
+   "velocidade": 133,
+   "ttft": 2.29,
    "tempoFim": null,
    "precoCache": 0.5,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_texto": 1458,
-    "arena_webdev": 1615,
+    "arena_texto": 1457,
+    "arena_webdev": 1616,
     "arena_visao": 1282
    },
    "origens": {
@@ -6177,9 +6188,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 51.7,
-    "arena_webdev": 29.7,
-    "arena_visao": 54.5
+    "arena_texto": 50,
+    "arena_webdev": 31.6,
+    "arena_visao": 60.9
    },
    "nota": null,
    "cobertura": 0.37,
@@ -6200,8 +6211,8 @@
    "contexto": 262144,
    "precoEntrada": 0.65,
    "precoSaida": 3.41,
-   "velocidade": 63,
-   "ttft": 6.03,
+   "velocidade": 67,
+   "ttft": 5.99,
    "tempoFim": null,
    "precoCache": 0.16,
    "custoTarefa": null,
@@ -6218,9 +6229,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 46.7,
-    "arena_webdev": 5.4,
-    "arena_visao": 54.5
+    "arena_texto": 48.4,
+    "arena_webdev": 5.3,
+    "arena_visao": 60.9
    },
    "nota": null,
    "cobertura": 0.37,
@@ -6241,8 +6252,8 @@
    "contexto": 1000000,
    "precoEntrada": 0.32,
    "precoSaida": 1.28,
-   "velocidade": 64,
-   "ttft": 2.89,
+   "velocidade": 66,
+   "ttft": 2.92,
    "tempoFim": null,
    "precoCache": 0.08,
    "custoTarefa": null,
@@ -6258,8 +6269,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 46.7,
-    "arena_visao": 54.5
+    "arena_texto": 48.4,
+    "arena_visao": 56.5
    },
    "nota": null,
    "cobertura": 0.26,
@@ -6297,8 +6308,47 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 46.7,
-    "arena_webdev": 20.3
+    "arena_texto": 48.4,
+    "arena_webdev": 18.4
+   },
+   "nota": null,
+   "cobertura": 0.32,
+   "categorias": {},
+   "posicao": null,
+   "pareto": false
+  },
+  {
+   "chave": "claude-opus-4.5",
+   "slug": "claude-opus-4.5",
+   "familia": "claude-opus",
+   "versao": 4.5,
+   "nome": "Claude Opus 4.5",
+   "empresa": "Anthropic",
+   "aberto": false,
+   "hf": null,
+   "lancamento": "2025-11-24",
+   "contexto": 200000,
+   "precoEntrada": 5,
+   "precoSaida": 25,
+   "velocidade": 68,
+   "ttft": 25.37,
+   "tempoFim": null,
+   "precoCache": 0.5,
+   "custoTarefa": null,
+   "custoIndice": null,
+   "metricas": {
+    "arena_texto": 1451,
+    "arena_webdev": 1494
+   },
+   "origens": {
+    "lmarena": "Claude Opus 4.5 (20251101)",
+    "artificialanalysis": "claude-opus-4-5-thinking",
+    "openrouter": "anthropic/claude-opus-4.5"
+   },
+   "parcial": true,
+   "percentis": {
+    "arena_texto": 48.4,
+    "arena_webdev": 5.3
    },
    "nota": null,
    "cobertura": 0.32,
@@ -6326,7 +6376,7 @@
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_texto": 1452,
+    "arena_texto": 1451,
     "arena_webdev": 1377,
     "arena_visao": 1262
    },
@@ -6337,51 +6387,12 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 46.7,
-    "arena_webdev": 2.7,
-    "arena_visao": 43.2
+    "arena_texto": 48.4,
+    "arena_webdev": 2.6,
+    "arena_visao": 41.3
    },
    "nota": null,
    "cobertura": 0.37,
-   "categorias": {},
-   "posicao": null,
-   "pareto": false
-  },
-  {
-   "chave": "claude-opus-4.5",
-   "slug": "claude-opus-4.5",
-   "familia": "claude-opus",
-   "versao": 4.5,
-   "nome": "Claude Opus 4.5",
-   "empresa": "Anthropic",
-   "aberto": false,
-   "hf": null,
-   "lancamento": "2025-11-24",
-   "contexto": 200000,
-   "precoEntrada": 5,
-   "precoSaida": 25,
-   "velocidade": 63,
-   "ttft": 36.51,
-   "tempoFim": null,
-   "precoCache": 0.5,
-   "custoTarefa": null,
-   "custoIndice": null,
-   "metricas": {
-    "arena_texto": 1451,
-    "arena_webdev": 1494
-   },
-   "origens": {
-    "lmarena": "Claude Opus 4.5 (20251101)",
-    "artificialanalysis": "claude-opus-4-5-thinking",
-    "openrouter": "anthropic/claude-opus-4.5"
-   },
-   "parcial": true,
-   "percentis": {
-    "arena_texto": 46.7,
-    "arena_webdev": 5.4
-   },
-   "nota": null,
-   "cobertura": 0.32,
    "categorias": {},
    "posicao": null,
    "pareto": false
@@ -6415,8 +6426,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 46.7,
-    "arena_visao": 40.9
+    "arena_texto": 48.4,
+    "arena_visao": 39.1
    },
    "nota": null,
    "cobertura": 0.26,
@@ -6437,8 +6448,8 @@
    "contexto": 1048576,
    "precoEntrada": 0.14,
    "precoSaida": 0.28,
-   "velocidade": 38,
-   "ttft": 3.15,
+   "velocidade": 36,
+   "ttft": 3.24,
    "tempoFim": null,
    "precoCache": 0.0028,
    "custoTarefa": null,
@@ -6446,7 +6457,7 @@
    "metricas": {
     "arena_texto": 1451,
     "arena_webdev": 1636,
-    "arena_visao": 1255,
+    "arena_visao": 1256,
     "aa_saude": 32
    },
    "origens": {
@@ -6456,9 +6467,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 46.7,
-    "arena_webdev": 35.1,
-    "arena_visao": 38.6,
+    "arena_texto": 48.4,
+    "arena_webdev": 36.8,
+    "arena_visao": 37,
     "aa_saude": 11.6
    },
    "nota": null,
@@ -6494,7 +6505,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 46.7
+    "arena_texto": 48.4
    },
    "nota": null,
    "cobertura": 0.21,
@@ -6523,15 +6534,15 @@
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1449,
-    "arena_visao": 1274
+    "arena_visao": 1275
    },
    "origens": {
     "lmarena": "Dola Seed 2.0 Pro"
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 46.7,
-    "arena_visao": 54.5
+    "arena_texto": 48.4,
+    "arena_visao": 56.5
    },
    "nota": null,
    "cobertura": 0.26,
@@ -6552,8 +6563,8 @@
    "contexto": 1050000,
    "precoEntrada": 2,
    "precoSaida": 12,
-   "velocidade": 71,
-   "ttft": 3.02,
+   "velocidade": 75,
+   "ttft": 3.63,
    "tempoFim": null,
    "precoCache": 0.2,
    "custoTarefa": null,
@@ -6570,9 +6581,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 46.7,
-    "arena_webdev": 5.4,
-    "arena_visao": 54.5
+    "arena_texto": 48.4,
+    "arena_webdev": 5.3,
+    "arena_visao": 52.2
    },
    "nota": null,
    "cobertura": 0.37,
@@ -6593,8 +6604,8 @@
    "contexto": 500000,
    "precoEntrada": 2,
    "precoSaida": 6,
-   "velocidade": 94,
-   "ttft": 5.61,
+   "velocidade": 91,
+   "ttft": 6.72,
    "tempoFim": null,
    "precoCache": 0.3,
    "custoTarefa": null,
@@ -6611,9 +6622,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 46.7,
-    "arena_webdev": 5.4,
-    "arena_visao": 61.4
+    "arena_texto": 48.4,
+    "arena_webdev": 5.3,
+    "arena_visao": 65.2
    },
    "nota": null,
    "cobertura": 0.37,
@@ -6634,8 +6645,8 @@
    "contexto": 204800,
    "precoEntrada": 0.6,
    "precoSaida": 1.92,
-   "velocidade": 89,
-   "ttft": 1.51,
+   "velocidade": 102,
+   "ttft": 1.44,
    "tempoFim": null,
    "precoCache": 0.2,
    "custoTarefa": null,
@@ -6651,8 +6662,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 46.7,
-    "arena_webdev": 5.4
+    "arena_texto": 48.4,
+    "arena_webdev": 5.3
    },
    "nota": null,
    "cobertura": 0.32,
@@ -6673,8 +6684,8 @@
    "contexto": 1050000,
    "precoEntrada": 2,
    "precoSaida": 10,
-   "velocidade": 49,
-   "ttft": 64.62,
+   "velocidade": 50,
+   "ttft": 80.17,
    "tempoFim": null,
    "precoCache": 0.1,
    "custoTarefa": null,
@@ -6691,9 +6702,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 46.7,
-    "arena_webdev": 73,
-    "arena_visao": 54.5
+    "arena_texto": 48.4,
+    "arena_webdev": 73.7,
+    "arena_visao": 60.9
    },
    "nota": null,
    "cobertura": 0.37,
@@ -6730,8 +6741,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 46.7,
-    "arena_webdev": 5.4
+    "arena_texto": 48.4,
+    "arena_webdev": 5.3
    },
    "nota": null,
    "cobertura": 0.32,
@@ -6766,7 +6777,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 46.7
+    "arena_texto": 48.4
    },
    "nota": null,
    "cobertura": 0.21,
@@ -6787,8 +6798,8 @@
    "contexto": 262144,
    "precoEntrada": 0.3,
    "precoSaida": 1.2,
-   "velocidade": 168,
-   "ttft": 1.15,
+   "velocidade": 176,
+   "ttft": 1.17,
    "tempoFim": null,
    "precoCache": 0.11,
    "custoTarefa": null,
@@ -6808,7 +6819,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 46.7,
+    "arena_texto": 48.4,
     "aa_financas": 6.4,
     "aa_estrategia": 6.4,
     "aa_juridico": 6.4,
@@ -6850,8 +6861,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 46.7,
-    "arena_visao": 36.4
+    "arena_texto": 48.4,
+    "arena_visao": 34.8
    },
    "nota": null,
    "cobertura": 0.26,
@@ -6872,8 +6883,8 @@
    "contexto": 262144,
    "precoEntrada": 0.6,
    "precoSaida": 3,
-   "velocidade": 67,
-   "ttft": 2.36,
+   "velocidade": 63,
+   "ttft": 2.39,
    "tempoFim": null,
    "precoCache": 0.33,
    "custoTarefa": null,
@@ -6890,9 +6901,50 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 46.7,
-    "arena_webdev": 5.4,
-    "arena_visao": 54.5
+    "arena_texto": 48.4,
+    "arena_webdev": 5.3,
+    "arena_visao": 52.2
+   },
+   "nota": null,
+   "cobertura": 0.37,
+   "categorias": {},
+   "posicao": null,
+   "pareto": false
+  },
+  {
+   "chave": "qwen3.8-27b",
+   "slug": "qwen3.8-27b",
+   "familia": "qwen-27b",
+   "versao": 3.8,
+   "nome": "Qwen3.8 27B",
+   "empresa": "Alibaba",
+   "aberto": true,
+   "hf": "Qwen/Qwen3.8-27B",
+   "lancamento": "2026-08-14",
+   "contexto": 1024000,
+   "precoEntrada": 0.06,
+   "precoSaida": 1.96,
+   "velocidade": 61,
+   "ttft": 4.69,
+   "tempoFim": null,
+   "precoCache": 0.1,
+   "custoTarefa": null,
+   "custoIndice": null,
+   "metricas": {
+    "arena_texto": 1444,
+    "arena_webdev": 1591,
+    "arena_visao": 1276
+   },
+   "origens": {
+    "lmarena": "Qwen3.8-27B",
+    "artificialanalysis": "qwen3-8-27b-non-reasoning",
+    "openrouter": "qwen/qwen3.8-27b"
+   },
+   "parcial": true,
+   "percentis": {
+    "arena_texto": 48.4,
+    "arena_webdev": 23.7,
+    "arena_visao": 56.5
    },
    "nota": null,
    "cobertura": 0.37,
@@ -6911,10 +6963,10 @@
    "hf": "google/gemma-4-31B-it",
    "lancamento": "2026-04-02",
    "contexto": 262144,
-   "precoEntrada": 0.2,
-   "precoSaida": 0.4,
-   "velocidade": 35,
-   "ttft": 0.95,
+   "precoEntrada": 0.083,
+   "precoSaida": 0.139,
+   "velocidade": 36,
+   "ttft": 0.97,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -6922,7 +6974,7 @@
    "metricas": {
     "arena_texto": 1443,
     "arena_webdev": 1371,
-    "arena_visao": 1279
+    "arena_visao": 1280
    },
    "origens": {
     "lmarena": "Gemma 4 31B",
@@ -6931,173 +6983,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 45,
-    "arena_webdev": 2.7,
-    "arena_visao": 54.5
-   },
-   "nota": null,
-   "cobertura": 0.37,
-   "categorias": {},
-   "posicao": null,
-   "pareto": false
-  },
-  {
-   "chave": "gpt-6-astra",
-   "slug": "gpt-6-astra",
-   "familia": "gpt-astra",
-   "versao": 6,
-   "nome": "GPT-6 Astra",
-   "empresa": "OpenAI",
-   "aberto": false,
-   "hf": null,
-   "lancamento": "2026-09-04",
-   "contexto": 1050000,
-   "precoEntrada": 10,
-   "precoSaida": 50,
-   "velocidade": 63,
-   "ttft": 56.61,
-   "tempoFim": null,
-   "precoCache": 1,
-   "custoTarefa": null,
-   "custoIndice": null,
-   "metricas": {
-    "arena_texto": 1443,
-    "arena_webdev": 1766,
-    "arena_visao": 1281
-   },
-   "origens": {
-    "lmarena": "GPT-6 Astra (Max)",
-    "artificialanalysis": "gpt-6-astra-xhigh",
-    "openrouter": "openai/gpt-6-astra"
-   },
-   "parcial": true,
-   "percentis": {
-    "arena_texto": 45,
-    "arena_webdev": 83.8,
-    "arena_visao": 54.5
-   },
-   "nota": null,
-   "cobertura": 0.37,
-   "categorias": {},
-   "posicao": null,
-   "pareto": false
-  },
-  {
-   "chave": "inkling",
-   "slug": "inkling",
-   "familia": "inkling",
-   "versao": 0,
-   "nome": "Inkling",
-   "empresa": "Thinking Machines",
-   "aberto": true,
-   "hf": "thinkingmachines/Inkling",
-   "lancamento": "2026-07-17",
-   "contexto": 1048576,
-   "precoEntrada": 1.2,
-   "precoSaida": 5,
-   "velocidade": 139,
-   "ttft": 1.11,
-   "tempoFim": null,
-   "precoCache": 0.27,
-   "custoTarefa": null,
-   "custoIndice": null,
-   "metricas": {
-    "arena_texto": 1443,
-    "arena_webdev": 1415,
-    "aa_saude": 17
-   },
-   "origens": {
-    "lmarena": "Inkling",
-    "artificialanalysis": "inkling",
-    "openrouter": "thinkingmachines/inkling"
-   },
-   "parcial": true,
-   "percentis": {
-    "arena_texto": 45,
-    "arena_webdev": 5.4,
-    "aa_saude": 4.7
-   },
-   "nota": null,
-   "cobertura": 0.32,
-   "categorias": {},
-   "posicao": null,
-   "pareto": false
-  },
-  {
-   "chave": "qwen3.8-27b",
-   "slug": "qwen3.8-27b",
-   "familia": "qwen-27b",
-   "versao": 3.8,
-   "nome": "Qwen3.8 27B",
-   "empresa": "Alibaba",
-   "aberto": true,
-   "hf": "Qwen/Qwen3.8-27B",
-   "lancamento": "2026-08-14",
-   "contexto": 1024000,
-   "precoEntrada": 0.06,
-   "precoSaida": 1.96,
-   "velocidade": 60,
-   "ttft": 4.57,
-   "tempoFim": null,
-   "precoCache": 0.1,
-   "custoTarefa": null,
-   "custoIndice": null,
-   "metricas": {
-    "arena_texto": 1443,
-    "arena_webdev": 1591,
-    "arena_visao": 1276
-   },
-   "origens": {
-    "lmarena": "Qwen3.8-27B",
-    "artificialanalysis": "qwen3-8-27b-non-reasoning",
-    "openrouter": "qwen/qwen3.8-27b"
-   },
-   "parcial": true,
-   "percentis": {
-    "arena_texto": 45,
-    "arena_webdev": 21.6,
-    "arena_visao": 54.5
-   },
-   "nota": null,
-   "cobertura": 0.37,
-   "categorias": {},
-   "posicao": null,
-   "pareto": false
-  },
-  {
-   "chave": "claude-sonnet-5",
-   "slug": "claude-sonnet-5",
-   "familia": "claude-sonnet",
-   "versao": 5,
-   "nome": "Claude Sonnet 5",
-   "empresa": "Anthropic",
-   "aberto": false,
-   "hf": null,
-   "lancamento": "2026-06-30",
-   "contexto": 1000000,
-   "precoEntrada": 2,
-   "precoSaida": 10,
-   "velocidade": 99,
-   "ttft": 1.71,
-   "tempoFim": null,
-   "precoCache": 0.2,
-   "custoTarefa": null,
-   "custoIndice": null,
-   "metricas": {
-    "arena_texto": 1442,
-    "arena_webdev": 1540,
-    "arena_visao": 1272
-   },
-   "origens": {
-    "lmarena": "Claude Sonnet 5 (High)",
-    "artificialanalysis": "claude-sonnet-5-low",
-    "openrouter": "anthropic/claude-sonnet-5"
-   },
-   "parcial": true,
-   "percentis": {
-    "arena_texto": 43.3,
-    "arena_webdev": 5.4,
-    "arena_visao": 54.5
+    "arena_texto": 46.8,
+    "arena_webdev": 2.6,
+    "arena_visao": 58.7
    },
    "nota": null,
    "cobertura": 0.37,
@@ -7118,15 +7006,15 @@
    "contexto": 400000,
    "precoEntrada": 1.25,
    "precoSaida": 10,
-   "velocidade": 80,
-   "ttft": 33.1,
+   "velocidade": 82,
+   "ttft": 41.53,
    "tempoFim": null,
    "precoCache": 0.13,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_texto": 1442,
-    "arena_webdev": 1397,
+    "arena_texto": 1443,
+    "arena_webdev": 1398,
     "arena_visao": 1249
    },
    "origens": {
@@ -7136,9 +7024,132 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 43.3,
-    "arena_webdev": 2.7,
-    "arena_visao": 36.4
+    "arena_texto": 46.8,
+    "arena_webdev": 2.6,
+    "arena_visao": 34.8
+   },
+   "nota": null,
+   "cobertura": 0.37,
+   "categorias": {},
+   "posicao": null,
+   "pareto": false
+  },
+  {
+   "chave": "gpt-6-astra",
+   "slug": "gpt-6-astra",
+   "familia": "gpt-astra",
+   "versao": 6,
+   "nome": "GPT-6 Astra",
+   "empresa": "OpenAI",
+   "aberto": false,
+   "hf": null,
+   "lancamento": "2026-09-04",
+   "contexto": 1050000,
+   "precoEntrada": 10,
+   "precoSaida": 50,
+   "velocidade": 66,
+   "ttft": 68.11,
+   "tempoFim": null,
+   "precoCache": 1,
+   "custoTarefa": null,
+   "custoIndice": null,
+   "metricas": {
+    "arena_texto": 1443,
+    "arena_webdev": 1766,
+    "arena_visao": 1281
+   },
+   "origens": {
+    "lmarena": "GPT-6 Astra (Max)",
+    "artificialanalysis": "gpt-6-astra-xhigh",
+    "openrouter": "openai/gpt-6-astra"
+   },
+   "parcial": true,
+   "percentis": {
+    "arena_texto": 46.8,
+    "arena_webdev": 84.2,
+    "arena_visao": 60.9
+   },
+   "nota": null,
+   "cobertura": 0.37,
+   "categorias": {},
+   "posicao": null,
+   "pareto": false
+  },
+  {
+   "chave": "inkling",
+   "slug": "inkling",
+   "familia": "inkling",
+   "versao": 0,
+   "nome": "Inkling",
+   "empresa": "Thinking Machines",
+   "aberto": true,
+   "hf": "thinkingmachines/Inkling",
+   "lancamento": "2026-07-17",
+   "contexto": 1048576,
+   "precoEntrada": 1.2,
+   "precoSaida": 5,
+   "velocidade": 136,
+   "ttft": 1.11,
+   "tempoFim": null,
+   "precoCache": 0.27,
+   "custoTarefa": null,
+   "custoIndice": null,
+   "metricas": {
+    "arena_texto": 1443,
+    "arena_webdev": 1415,
+    "aa_saude": 17
+   },
+   "origens": {
+    "lmarena": "Inkling",
+    "artificialanalysis": "inkling",
+    "openrouter": "thinkingmachines/inkling"
+   },
+   "parcial": true,
+   "percentis": {
+    "arena_texto": 46.8,
+    "arena_webdev": 5.3,
+    "aa_saude": 4.7
+   },
+   "nota": null,
+   "cobertura": 0.32,
+   "categorias": {},
+   "posicao": null,
+   "pareto": false
+  },
+  {
+   "chave": "claude-sonnet-5",
+   "slug": "claude-sonnet-5",
+   "familia": "claude-sonnet",
+   "versao": 5,
+   "nome": "Claude Sonnet 5",
+   "empresa": "Anthropic",
+   "aberto": false,
+   "hf": null,
+   "lancamento": "2026-06-30",
+   "contexto": 1000000,
+   "precoEntrada": 2,
+   "precoSaida": 10,
+   "velocidade": 100,
+   "ttft": 1.46,
+   "tempoFim": null,
+   "precoCache": 0.2,
+   "custoTarefa": null,
+   "custoIndice": null,
+   "metricas": {
+    "arena_texto": 1442,
+    "arena_webdev": 1540,
+    "arena_visao": 1272
+   },
+   "origens": {
+    "lmarena": "Claude Sonnet 5 (High)",
+    "artificialanalysis": "claude-sonnet-5-low",
+    "openrouter": "anthropic/claude-sonnet-5"
+   },
+   "parcial": true,
+   "percentis": {
+    "arena_texto": 45.2,
+    "arena_webdev": 5.3,
+    "arena_visao": 54.3
    },
    "nota": null,
    "cobertura": 0.37,
@@ -7166,7 +7177,7 @@
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_texto": 1441,
+    "arena_texto": 1442,
     "arena_webdev": 1508
    },
    "origens": {
@@ -7175,8 +7186,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 43.3,
-    "arena_webdev": 5.4
+    "arena_texto": 45.2,
+    "arena_webdev": 5.3
    },
    "nota": null,
    "cobertura": 0.32,
@@ -7197,8 +7208,8 @@
    "contexto": 202752,
    "precoEntrada": 0.5,
    "precoSaida": 2,
-   "velocidade": 50,
-   "ttft": 2.05,
+   "velocidade": 57,
+   "ttft": 2.13,
    "tempoFim": null,
    "precoCache": 0.11,
    "custoTarefa": null,
@@ -7214,7 +7225,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 41.7,
+    "arena_texto": 43.5,
     "arena_webdev": 0
    },
    "nota": null,
@@ -7251,7 +7262,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40
+    "arena_texto": 41.9
    },
    "nota": null,
    "cobertura": 0.21,
@@ -7272,8 +7283,8 @@
    "contexto": 1000000,
    "precoEntrada": 3,
    "precoSaida": 15,
-   "velocidade": 82,
-   "ttft": 25.05,
+   "velocidade": 87,
+   "ttft": 18.22,
    "tempoFim": null,
    "precoCache": 0.3,
    "custoTarefa": null,
@@ -7289,8 +7300,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40,
-    "arena_webdev": 2.7
+    "arena_texto": 41.9,
+    "arena_webdev": 2.6
    },
    "nota": null,
    "cobertura": 0.32,
@@ -7327,8 +7338,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40,
-    "arena_visao": 54.5
+    "arena_texto": 41.9,
+    "arena_visao": 52.2
    },
    "nota": null,
    "cobertura": 0.26,
@@ -7357,14 +7368,14 @@
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1437,
-    "arena_webdev": 1216
+    "arena_webdev": 1217
    },
    "origens": {
     "lmarena": "Grok 4.1 (Thinking)"
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40,
+    "arena_texto": 41.9,
     "arena_webdev": 0
    },
    "nota": null,
@@ -7386,8 +7397,8 @@
    "contexto": 262144,
    "precoEntrada": 0.5,
    "precoSaida": 3.6,
-   "velocidade": 43,
-   "ttft": 6.17,
+   "velocidade": 44,
+   "ttft": 6.02,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -7404,9 +7415,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40,
-    "arena_webdev": 2.7,
-    "arena_visao": 43.2
+    "arena_texto": 41.9,
+    "arena_webdev": 2.6,
+    "arena_visao": 41.3
    },
    "nota": null,
    "cobertura": 0.37,
@@ -7427,8 +7438,8 @@
    "contexto": 202752,
    "precoEntrada": 0.4,
    "precoSaida": 1.75,
-   "velocidade": 87,
-   "ttft": 2.62,
+   "velocidade": 90,
+   "ttft": 2.66,
    "tempoFim": null,
    "precoCache": 0.28,
    "custoTarefa": null,
@@ -7444,8 +7455,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40,
-    "arena_webdev": 5.4
+    "arena_texto": 41.9,
+    "arena_webdev": 5.3
    },
    "nota": null,
    "cobertura": 0.32,
@@ -7482,8 +7493,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40,
-    "arena_webdev": 5.4
+    "arena_texto": 41.9,
+    "arena_webdev": 5.3
    },
    "nota": null,
    "cobertura": 0.32,
@@ -7504,15 +7515,15 @@
    "contexto": 1000000,
    "precoEntrada": 0.325,
    "precoSaida": 1.95,
-   "velocidade": 47,
-   "ttft": 2.19,
+   "velocidade": 46,
+   "ttft": 2.27,
    "tempoFim": null,
    "precoCache": 0.05,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1436,
-    "arena_webdev": 1462
+    "arena_webdev": 1463
    },
    "origens": {
     "lmarena": "Qwen3.6-Plus",
@@ -7521,8 +7532,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40,
-    "arena_webdev": 5.4
+    "arena_texto": 41.9,
+    "arena_webdev": 5.3
    },
    "nota": null,
    "cobertura": 0.32,
@@ -7543,8 +7554,8 @@
    "contexto": 1048576,
    "precoEntrada": 0.3,
    "precoSaida": 2.5,
-   "velocidade": 327,
-   "ttft": 4.57,
+   "velocidade": 336,
+   "ttft": 4.7,
    "tempoFim": null,
    "precoCache": 0.03,
    "custoTarefa": null,
@@ -7562,9 +7573,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40,
-    "arena_webdev": 5.4,
-    "arena_visao": 54.5,
+    "arena_texto": 41.9,
+    "arena_webdev": 5.3,
+    "arena_visao": 52.2,
     "aa_saude": 7
    },
    "nota": null,
@@ -7584,9 +7595,9 @@
    "hf": "google/gemma-4-26B-A4B-it",
    "lancamento": "2026-04-03",
    "contexto": 262144,
-   "precoEntrada": 0.0638,
-   "precoSaida": 0.1913,
-   "velocidade": 167,
+   "precoEntrada": 0.075,
+   "precoSaida": 0.225,
+   "velocidade": 170,
    "ttft": 0.84,
    "tempoFim": null,
    "precoCache": 0.05,
@@ -7604,9 +7615,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40,
-    "arena_webdev": 2.7,
-    "arena_visao": 40.9
+    "arena_texto": 41.9,
+    "arena_webdev": 2.6,
+    "arena_visao": 39.1
    },
    "nota": null,
    "cobertura": 0.37,
@@ -7644,8 +7655,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40,
-    "arena_webdev": 20.3
+    "arena_texto": 41.9,
+    "arena_webdev": 18.4
    },
    "nota": null,
    "cobertura": 0.32,
@@ -7666,8 +7677,8 @@
    "contexto": 1050000,
    "precoEntrada": 0.2,
    "precoSaida": 1.2,
-   "velocidade": 94,
-   "ttft": 1.56,
+   "velocidade": 102,
+   "ttft": 1.68,
    "tempoFim": null,
    "precoCache": 0.02,
    "custoTarefa": null,
@@ -7684,9 +7695,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40,
-    "arena_webdev": 5.4,
-    "arena_visao": 40.9
+    "arena_texto": 40.3,
+    "arena_webdev": 5.3,
+    "arena_visao": 37
    },
    "nota": null,
    "cobertura": 0.37,
@@ -7722,7 +7733,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40
+    "arena_texto": 38.7
    },
    "nota": null,
    "cobertura": 0.21,
@@ -7743,8 +7754,8 @@
    "contexto": 500000,
    "precoEntrada": 2,
    "precoSaida": 6,
-   "velocidade": 80,
-   "ttft": 14.32,
+   "velocidade": 84,
+   "ttft": 15.7,
    "tempoFim": null,
    "precoCache": 0.5,
    "custoTarefa": null,
@@ -7752,7 +7763,7 @@
    "metricas": {
     "arena_texto": 1430,
     "arena_webdev": 1619,
-    "arena_visao": 1265
+    "arena_visao": 1264
    },
    "origens": {
     "lmarena": "Grok 4.6 (High)",
@@ -7761,9 +7772,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40,
-    "arena_webdev": 32.4,
-    "arena_visao": 45.5
+    "arena_texto": 38.7,
+    "arena_webdev": 34.2,
+    "arena_visao": 43.5
    },
    "nota": null,
    "cobertura": 0.37,
@@ -7784,8 +7795,8 @@
    "contexto": null,
    "precoEntrada": 0.5,
    "precoSaida": 1.5,
-   "velocidade": 70,
-   "ttft": 2.63,
+   "velocidade": 61,
+   "ttft": 2.87,
    "tempoFim": null,
    "precoCache": 0.05,
    "custoTarefa": null,
@@ -7801,9 +7812,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40,
+    "arena_texto": 38.7,
     "arena_webdev": 0,
-    "arena_visao": 18.2
+    "arena_visao": 17.4
    },
    "nota": null,
    "cobertura": 0.37,
@@ -7839,8 +7850,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40,
-    "arena_visao": 31.8
+    "arena_texto": 38.7,
+    "arena_visao": 30.4
    },
    "nota": null,
    "cobertura": 0.26,
@@ -7870,7 +7881,7 @@
    "metricas": {
     "arena_texto": 1428,
     "arena_webdev": 1438,
-    "arena_visao": 1247
+    "arena_visao": 1248
    },
    "origens": {
     "lmarena": "MiMo-V2.5",
@@ -7878,9 +7889,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40,
-    "arena_webdev": 5.4,
-    "arena_visao": 36.4
+    "arena_texto": 38.7,
+    "arena_webdev": 5.3,
+    "arena_visao": 34.8
    },
    "nota": null,
    "cobertura": 0.37,
@@ -7901,7 +7912,7 @@
    "contexto": 163840,
    "precoEntrada": 0.5,
    "precoSaida": 2.15,
-   "velocidade": 129,
+   "velocidade": 128,
    "ttft": 2.65,
    "tempoFim": null,
    "precoCache": null,
@@ -7917,7 +7928,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40
+    "arena_texto": 38.7
    },
    "nota": null,
    "cobertura": 0.21,
@@ -7953,7 +7964,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40
+    "arena_texto": 38.7
    },
    "nota": null,
    "cobertura": 0.21,
@@ -7988,7 +7999,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 40
+    "arena_texto": 38.7
    },
    "nota": null,
    "cobertura": 0.21,
@@ -8017,7 +8028,7 @@
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1425,
-    "arena_webdev": 1362
+    "arena_webdev": 1363
    },
    "origens": {
     "lmarena": "DeepSeek-V3.2-Exp (Thinking)",
@@ -8026,8 +8037,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 38.3,
-    "arena_webdev": 2.7
+    "arena_texto": 38.7,
+    "arena_webdev": 2.6
    },
    "nota": null,
    "cobertura": 0.32,
@@ -8064,7 +8075,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 38.3,
+    "arena_texto": 38.7,
     "arena_visao": 0
    },
    "nota": null,
@@ -8086,8 +8097,8 @@
    "contexto": 1048576,
    "precoEntrada": 0.3,
    "precoSaida": 1.2,
-   "velocidade": 135,
-   "ttft": 1.59,
+   "velocidade": 158,
+   "ttft": 1.34,
    "tempoFim": null,
    "precoCache": 0.06,
    "custoTarefa": null,
@@ -8104,9 +8115,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 36.7,
-    "arena_webdev": 5.4,
-    "arena_visao": 36.4
+    "arena_texto": 37.1,
+    "arena_webdev": 5.3,
+    "arena_visao": 34.8
    },
    "nota": null,
    "cobertura": 0.37,
@@ -8135,7 +8146,7 @@
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1423,
-    "arena_webdev": 1438
+    "arena_webdev": 1439
    },
    "origens": {
     "lmarena": "Beam 1.0 501B A23B",
@@ -8143,8 +8154,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 36.7,
-    "arena_webdev": 5.4
+    "arena_texto": 35.5,
+    "arena_webdev": 5.3
    },
    "nota": null,
    "cobertura": 0.32,
@@ -8172,8 +8183,8 @@
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_texto": 1423,
-    "arena_visao": 1228
+    "arena_texto": 1422,
+    "arena_visao": 1229
    },
    "origens": {
     "lmarena": "MiMo-V2-Omni",
@@ -8181,8 +8192,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 36.7,
-    "arena_visao": 18.2
+    "arena_texto": 35.5,
+    "arena_visao": 17.4
    },
    "nota": null,
    "cobertura": 0.26,
@@ -8204,7 +8215,7 @@
    "precoEntrada": 0.42,
    "precoSaida": 1.34,
    "velocidade": 107,
-   "ttft": 2.55,
+   "ttft": 2.59,
    "tempoFim": null,
    "precoCache": 0.36,
    "custoTarefa": null,
@@ -8218,7 +8229,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 36.7
+    "arena_texto": 35.5
    },
    "nota": null,
    "cobertura": 0.21,
@@ -8239,8 +8250,8 @@
    "contexto": null,
    "precoEntrada": 1.5,
    "precoSaida": 7.5,
-   "velocidade": 142,
-   "ttft": 6.99,
+   "velocidade": 147,
+   "ttft": 7.04,
    "tempoFim": null,
    "precoCache": 0.15,
    "custoTarefa": null,
@@ -8257,9 +8268,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 36.7,
+    "arena_texto": 35.5,
     "arena_webdev": 0,
-    "arena_visao": 18.2,
+    "arena_visao": 17.4,
     "aa_saude": 4.7
    },
    "nota": null,
@@ -8298,8 +8309,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 36.7,
-    "arena_visao": 36.4
+    "arena_texto": 35.5,
+    "arena_visao": 34.8
    },
    "nota": null,
    "cobertura": 0.26,
@@ -8337,8 +8348,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 36.7,
-    "arena_webdev": 2.7
+    "arena_texto": 35.5,
+    "arena_webdev": 2.6
    },
    "nota": null,
    "cobertura": 0.32,
@@ -8375,7 +8386,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 36.7
+    "arena_texto": 35.5
    },
    "nota": null,
    "cobertura": 0.21,
@@ -8396,8 +8407,8 @@
    "contexto": null,
    "precoEntrada": 5,
    "precoSaida": 30,
-   "velocidade": 150,
-   "ttft": 1.38,
+   "velocidade": 156,
+   "ttft": 1.34,
    "tempoFim": null,
    "precoCache": 0.5,
    "custoTarefa": null,
@@ -8412,8 +8423,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 36.7,
-    "arena_visao": 36.4
+    "arena_texto": 35.5,
+    "arena_visao": 34.8
    },
    "nota": null,
    "cobertura": 0.26,
@@ -8432,10 +8443,10 @@
    "hf": "Qwen/Qwen3-235B-A22B-Instruct-2507",
    "lancamento": "2025-07-21",
    "contexto": 262144,
-   "precoEntrada": 0.14,
-   "precoSaida": 0.8,
-   "velocidade": 50,
-   "ttft": 2.38,
+   "precoEntrada": 0.09,
+   "precoSaida": 0.55,
+   "velocidade": 52,
+   "ttft": 2.57,
    "tempoFim": null,
    "precoCache": 0.22,
    "custoTarefa": null,
@@ -8450,7 +8461,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 36.7
+    "arena_texto": 35.5
    },
    "nota": null,
    "cobertura": 0.21,
@@ -8472,14 +8483,14 @@
    "precoEntrada": 0.26,
    "precoSaida": 2.08,
    "velocidade": 103,
-   "ttft": 4.41,
+   "ttft": 4.6,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1418,
-    "arena_webdev": 1360,
+    "arena_webdev": 1361,
     "arena_visao": 1244
    },
    "origens": {
@@ -8489,9 +8500,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 36.7,
-    "arena_webdev": 2.7,
-    "arena_visao": 31.8
+    "arena_texto": 35.5,
+    "arena_webdev": 2.6,
+    "arena_visao": 32.6
    },
    "nota": null,
    "cobertura": 0.37,
@@ -8512,8 +8523,8 @@
    "contexto": null,
    "precoEntrada": 0.3,
    "precoSaida": 2.5,
-   "velocidade": 277,
-   "ttft": 4.2,
+   "velocidade": 307,
+   "ttft": 4.7,
    "tempoFim": null,
    "precoCache": 0.03,
    "custoTarefa": null,
@@ -8528,8 +8539,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 36.7,
-    "arena_visao": 36.4
+    "arena_texto": 35.5,
+    "arena_visao": 34.8
    },
    "nota": null,
    "cobertura": 0.26,
@@ -8566,8 +8577,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 36.7,
-    "arena_visao": 4.5
+    "arena_texto": 35.5,
+    "arena_visao": 4.3
    },
    "nota": null,
    "cobertura": 0.26,
@@ -8588,8 +8599,8 @@
    "contexto": 262144,
    "precoEntrada": 0.09,
    "precoSaida": 1.1,
-   "velocidade": 150,
-   "ttft": 0.91,
+   "velocidade": 145,
+   "ttft": 0.95,
    "tempoFim": null,
    "precoCache": 0.09,
    "custoTarefa": null,
@@ -8604,7 +8615,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 36.7
+    "arena_texto": 35.5
    },
    "nota": null,
    "cobertura": 0.21,
@@ -8625,8 +8636,8 @@
    "contexto": 1048576,
    "precoEntrada": 0.25,
    "precoSaida": 1.5,
-   "velocidade": 294,
-   "ttft": 3.56,
+   "velocidade": 311,
+   "ttft": 3.67,
    "tempoFim": null,
    "precoCache": 0.025,
    "custoTarefa": null,
@@ -8643,9 +8654,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 36.7,
+    "arena_texto": 33.9,
     "arena_webdev": 0,
-    "arena_visao": 29.5
+    "arena_visao": 30.4
    },
    "nota": null,
    "cobertura": 0.37,
@@ -8666,8 +8677,8 @@
    "contexto": 400000,
    "precoEntrada": 1.75,
    "precoSaida": 14,
-   "velocidade": 75,
-   "ttft": 66.18,
+   "velocidade": 72,
+   "ttft": 116.37,
    "tempoFim": null,
    "precoCache": 0.17,
    "custoTarefa": null,
@@ -8684,9 +8695,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 36.7,
-    "arena_webdev": 5.4,
-    "arena_visao": 36.4
+    "arena_texto": 33.9,
+    "arena_webdev": 5.3,
+    "arena_visao": 34.8
    },
    "nota": null,
    "cobertura": 0.37,
@@ -8707,15 +8718,15 @@
    "contexto": null,
    "precoEntrada": 0.3,
    "precoSaida": 1.2,
-   "velocidade": 150,
-   "ttft": 1.25,
+   "velocidade": 148,
+   "ttft": 1.27,
    "tempoFim": null,
    "precoCache": 0.06,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1414,
-    "arena_webdev": 1407,
+    "arena_webdev": 1408,
     "arena_visao": 1236
    },
    "origens": {
@@ -8724,9 +8735,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 33.3,
-    "arena_webdev": 4.1,
-    "arena_visao": 25
+    "arena_texto": 32.3,
+    "arena_webdev": 2.6,
+    "arena_visao": 23.9
    },
    "nota": null,
    "cobertura": 0.37,
@@ -8762,7 +8773,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 33.3,
+    "arena_texto": 32.3,
     "arena_webdev": 0
    },
    "nota": null,
@@ -8784,8 +8795,8 @@
    "contexto": 400000,
    "precoEntrada": 0.75,
    "precoSaida": 4.5,
-   "velocidade": 180,
-   "ttft": 4.08,
+   "velocidade": 189,
+   "ttft": 7.36,
    "tempoFim": null,
    "precoCache": 0.075,
    "custoTarefa": null,
@@ -8802,9 +8813,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 30,
-    "arena_webdev": 2.7,
-    "arena_visao": 34.1
+    "arena_texto": 29,
+    "arena_webdev": 2.6,
+    "arena_visao": 34.8
    },
    "nota": null,
    "cobertura": 0.37,
@@ -8825,8 +8836,8 @@
    "contexto": null,
    "precoEntrada": 3,
    "precoSaida": 15,
-   "velocidade": 70,
-   "ttft": 16.04,
+   "velocidade": 72,
+   "ttft": 15.73,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -8841,8 +8852,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 30,
-    "arena_visao": 11.4
+    "arena_texto": 29,
+    "arena_visao": 10.9
    },
    "nota": null,
    "cobertura": 0.26,
@@ -8871,7 +8882,7 @@
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1411,
-    "arena_webdev": 1332
+    "arena_webdev": 1333
    },
    "origens": {
     "lmarena": "MiMo-V2-Flash (Non-Thinking)",
@@ -8879,7 +8890,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 30,
+    "arena_texto": 29,
     "arena_webdev": 0
    },
    "nota": null,
@@ -8917,8 +8928,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 30,
-    "arena_visao": 15.9
+    "arena_texto": 29,
+    "arena_visao": 15.2
    },
    "nota": null,
    "cobertura": 0.26,
@@ -8939,8 +8950,8 @@
    "contexto": 262144,
    "precoEntrada": 0.26,
    "precoSaida": 2.6,
-   "velocidade": 22,
-   "ttft": 12.3,
+   "velocidade": 23,
+   "ttft": 12.36,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -8957,9 +8968,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 30,
-    "arena_webdev": 2.7,
-    "arena_visao": 27.3
+    "arena_texto": 29,
+    "arena_webdev": 2.6,
+    "arena_visao": 30.4
    },
    "nota": null,
    "cobertura": 0.37,
@@ -8997,50 +9008,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 28.3,
+    "arena_texto": 27.4,
     "arena_webdev": 0,
-    "arena_visao": 9.1
-   },
-   "nota": null,
-   "cobertura": 0.37,
-   "categorias": {},
-   "posicao": null,
-   "pareto": false
-  },
-  {
-   "chave": "gpt-5",
-   "slug": "gpt-5",
-   "familia": "gpt",
-   "versao": 5,
-   "nome": "GPT-5",
-   "empresa": "OpenAI",
-   "aberto": false,
-   "hf": null,
-   "lancamento": "2025-08-07",
-   "contexto": 400000,
-   "precoEntrada": 1.25,
-   "precoSaida": 10,
-   "velocidade": 98,
-   "ttft": 33.55,
-   "tempoFim": null,
-   "precoCache": 0.13,
-   "custoTarefa": null,
-   "custoIndice": null,
-   "metricas": {
-    "arena_texto": 1407,
-    "arena_webdev": 1418,
-    "arena_visao": 1208
-   },
-   "origens": {
-    "lmarena": "GPT-5 (High)",
-    "artificialanalysis": "gpt-5",
-    "openrouter": "openai/gpt-5"
-   },
-   "parcial": true,
-   "percentis": {
-    "arena_texto": 26.7,
-    "arena_webdev": 5.4,
-    "arena_visao": 9.1
+    "arena_visao": 8.7
    },
    "nota": null,
    "cobertura": 0.37,
@@ -9069,7 +9039,7 @@
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1407,
-    "arena_webdev": 1159
+    "arena_webdev": 1158
    },
    "origens": {
     "lmarena": "Grok 4 Fast (Non-Reasoning)",
@@ -9077,7 +9047,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 26.7,
+    "arena_texto": 25.8,
     "arena_webdev": 0
    },
    "nota": null,
@@ -9106,7 +9076,7 @@
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_texto": 1406,
+    "arena_texto": 1407,
     "arena_visao": 1179
    },
    "origens": {
@@ -9114,7 +9084,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 26.7,
+    "arena_texto": 25.8,
     "arena_visao": 0
    },
    "nota": null,
@@ -9124,43 +9094,39 @@
    "pareto": false
   },
   {
-   "chave": "gpt-6.2-astra",
-   "slug": "gpt-6.2-astra",
-   "familia": "gpt-astra",
-   "versao": 6.2,
-   "nome": "GPT-6.2 Astra",
+   "chave": "gpt-5",
+   "slug": "gpt-5",
+   "familia": "gpt",
+   "versao": 5,
+   "nome": "GPT-5",
    "empresa": "OpenAI",
    "aberto": false,
    "hf": null,
-   "lancamento": "2026-11-17",
-   "contexto": 1050000,
-   "precoEntrada": 8,
-   "precoSaida": 40,
-   "velocidade": 55,
-   "ttft": 28.94,
+   "lancamento": "2025-08-07",
+   "contexto": 400000,
+   "precoEntrada": 1.25,
+   "precoSaida": 10,
+   "velocidade": 106,
+   "ttft": 33.59,
    "tempoFim": null,
-   "precoCache": 0.4,
+   "precoCache": 0.13,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_texto": 1404,
-    "arena_webdev": 1779,
-    "arena_visao": 1249,
-    "aa_saude": 55,
-    "aa_engenharia": 60
+    "arena_texto": 1406,
+    "arena_webdev": 1418,
+    "arena_visao": 1208
    },
    "origens": {
-    "lmarena": "GPT-6.2 Astra (Max)",
-    "artificialanalysis": "gpt-6-2-astra-xhigh",
-    "openrouter": "openai/gpt-6.2-astra"
+    "lmarena": "GPT-5 (High)",
+    "artificialanalysis": "gpt-5",
+    "openrouter": "openai/gpt-5"
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 25,
-    "arena_webdev": 86.5,
-    "arena_visao": 36.4,
-    "aa_saude": 82.6,
-    "aa_engenharia": 85.1
+    "arena_texto": 25.8,
+    "arena_webdev": 5.3,
+    "arena_visao": 8.7
    },
    "nota": null,
    "cobertura": 0.37,
@@ -9188,8 +9154,8 @@
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_texto": 1404,
-    "arena_webdev": 1398
+    "arena_texto": 1405,
+    "arena_webdev": 1399
    },
    "origens": {
     "lmarena": "MiniMax-M2.7",
@@ -9198,8 +9164,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 25,
-    "arena_webdev": 2.7
+    "arena_texto": 25.8,
+    "arena_webdev": 2.6
    },
    "nota": null,
    "cobertura": 0.32,
@@ -9235,11 +9201,56 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 23.3,
-    "arena_visao": 22.7
+    "arena_texto": 25.8,
+    "arena_visao": 21.7
    },
    "nota": null,
    "cobertura": 0.26,
+   "categorias": {},
+   "posicao": null,
+   "pareto": false
+  },
+  {
+   "chave": "gpt-6.2-astra",
+   "slug": "gpt-6.2-astra",
+   "familia": "gpt-astra",
+   "versao": 6.2,
+   "nome": "GPT-6.2 Astra",
+   "empresa": "OpenAI",
+   "aberto": false,
+   "hf": null,
+   "lancamento": "2026-11-17",
+   "contexto": 1050000,
+   "precoEntrada": 8,
+   "precoSaida": 40,
+   "velocidade": 57,
+   "ttft": 37.8,
+   "tempoFim": null,
+   "precoCache": 0.4,
+   "custoTarefa": null,
+   "custoIndice": null,
+   "metricas": {
+    "arena_texto": 1403,
+    "arena_webdev": 1778,
+    "arena_visao": 1249,
+    "aa_saude": 55,
+    "aa_engenharia": 60
+   },
+   "origens": {
+    "lmarena": "GPT-6.2 Astra (Max)",
+    "artificialanalysis": "gpt-6-2-astra-xhigh",
+    "openrouter": "openai/gpt-6.2-astra"
+   },
+   "parcial": true,
+   "percentis": {
+    "arena_texto": 25.8,
+    "arena_webdev": 89.5,
+    "arena_visao": 34.8,
+    "aa_saude": 82.6,
+    "aa_engenharia": 85.1
+   },
+   "nota": null,
+   "cobertura": 0.37,
    "categorias": {},
    "posicao": null,
    "pareto": false
@@ -9257,8 +9268,8 @@
    "contexto": null,
    "precoEntrada": 0.1,
    "precoSaida": 0.3,
-   "velocidade": 104,
-   "ttft": 3.8,
+   "velocidade": 113,
+   "ttft": 3.76,
    "tempoFim": null,
    "precoCache": 0.02,
    "custoTarefa": null,
@@ -9272,7 +9283,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 23.3
+    "arena_texto": 24.2
    },
    "nota": null,
    "cobertura": 0.21,
@@ -9307,7 +9318,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 21.7
+    "arena_texto": 19.4
    },
    "nota": null,
    "cobertura": 0.21,
@@ -9328,14 +9339,14 @@
    "contexto": 1050000,
    "precoEntrada": 2,
    "precoSaida": 10,
-   "velocidade": 103,
-   "ttft": 1.52,
+   "velocidade": 108,
+   "ttft": 1.62,
    "tempoFim": null,
    "precoCache": 0.2,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_texto": 1400,
+    "arena_texto": 1399,
     "arena_webdev": 1674,
     "arena_visao": 1232
    },
@@ -9346,9 +9357,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 16.7,
-    "arena_webdev": 51.4,
-    "arena_visao": 22.7
+    "arena_texto": 12.9,
+    "arena_webdev": 52.6,
+    "arena_visao": 21.7
    },
    "nota": null,
    "cobertura": 0.37,
@@ -9369,8 +9380,8 @@
    "contexto": 200000,
    "precoEntrada": 1,
    "precoSaida": 5,
-   "velocidade": 102,
-   "ttft": 28.55,
+   "velocidade": 103,
+   "ttft": 23.76,
    "tempoFim": null,
    "precoCache": 0.1,
    "custoTarefa": null,
@@ -9386,7 +9397,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 13.3,
+    "arena_texto": 12.9,
     "arena_webdev": 0
    },
    "nota": null,
@@ -9408,16 +9419,16 @@
    "contexto": 1000000,
    "precoEntrada": 1.25,
    "precoSaida": 2.5,
-   "velocidade": 81,
-   "ttft": 8.65,
+   "velocidade": 82,
+   "ttft": 9.84,
    "tempoFim": null,
    "precoCache": 0.2,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1397,
-    "arena_webdev": 1358,
-    "arena_visao": 1229
+    "arena_webdev": 1357,
+    "arena_visao": 1228
    },
    "origens": {
     "lmarena": "Grok 4.3",
@@ -9426,9 +9437,9 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 13.3,
-    "arena_webdev": 2.7,
-    "arena_visao": 18.2
+    "arena_texto": 12.9,
+    "arena_webdev": 2.6,
+    "arena_visao": 17.4
    },
    "nota": null,
    "cobertura": 0.37,
@@ -9457,14 +9468,14 @@
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1397,
-    "arena_webdev": 1242
+    "arena_webdev": 1243
    },
    "origens": {
     "lmarena": "Qwen3.5-Flash"
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 13.3,
+    "arena_texto": 12.9,
     "arena_webdev": 0
    },
    "nota": null,
@@ -9486,8 +9497,8 @@
    "contexto": 262144,
    "precoEntrada": 0.14,
    "precoSaida": 1,
-   "velocidade": 110,
-   "ttft": 3.73,
+   "velocidade": 116,
+   "ttft": 3.74,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -9503,7 +9514,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 13.3,
+    "arena_texto": 12.9,
     "arena_webdev": 0
    },
    "nota": null,
@@ -9541,8 +9552,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 13.3,
-    "arena_webdev": 2.7
+    "arena_texto": 12.9,
+    "arena_webdev": 2.6
    },
    "nota": null,
    "cobertura": 0.32,
@@ -9577,7 +9588,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 10
+    "arena_texto": 9.7
    },
    "nota": null,
    "cobertura": 0.21,
@@ -9598,8 +9609,8 @@
    "contexto": null,
    "precoEntrada": 0.3,
    "precoSaida": 1.2,
-   "velocidade": 107,
-   "ttft": 2.58,
+   "velocidade": 120,
+   "ttft": 2.63,
    "tempoFim": null,
    "precoCache": 0.06,
    "custoTarefa": null,
@@ -9614,8 +9625,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 8.3,
-    "arena_webdev": 2.7
+    "arena_texto": 8.1,
+    "arena_webdev": 2.6
    },
    "nota": null,
    "cobertura": 0.32,
@@ -9636,8 +9647,8 @@
    "contexto": 131072,
    "precoEntrada": 0.2,
    "precoSaida": 1.1,
-   "velocidade": 45,
-   "ttft": 1.01,
+   "velocidade": 50,
+   "ttft": 1,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -9652,7 +9663,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7
+    "arena_texto": 6.5
    },
    "nota": null,
    "cobertura": 0.21,
@@ -9673,8 +9684,8 @@
    "contexto": 262144,
    "precoEntrada": 0.09,
    "precoSaida": 0.3,
-   "velocidade": 120,
-   "ttft": 0.39,
+   "velocidade": 113,
+   "ttft": 0.4,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -9689,7 +9700,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7
+    "arena_texto": 6.5
    },
    "nota": null,
    "cobertura": 0.21,
@@ -9710,8 +9721,8 @@
    "contexto": 1047576,
    "precoEntrada": 2,
    "precoSaida": 8,
-   "velocidade": 111,
-   "ttft": 1.75,
+   "velocidade": 121,
+   "ttft": 1.84,
    "tempoFim": null,
    "precoCache": 0.5,
    "custoTarefa": null,
@@ -9727,8 +9738,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7,
-    "arena_visao": 13.6
+    "arena_texto": 6.5,
+    "arena_visao": 13
    },
    "nota": null,
    "cobertura": 0.26,
@@ -9749,8 +9760,8 @@
    "contexto": null,
    "precoEntrada": 0.57,
    "precoSaida": 2.3,
-   "velocidade": 61,
-   "ttft": 7.77,
+   "velocidade": 62,
+   "ttft": 7.35,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -9764,7 +9775,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7
+    "arena_texto": 6.5
    },
    "nota": null,
    "cobertura": 0.21,
@@ -9785,8 +9796,8 @@
    "contexto": 1048576,
    "precoEntrada": 0.1,
    "precoSaida": 0.4,
-   "velocidade": 343,
-   "ttft": 0.33,
+   "velocidade": 357,
+   "ttft": 0.32,
    "tempoFim": null,
    "precoCache": 0.01,
    "custoTarefa": null,
@@ -9802,8 +9813,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7,
-    "arena_visao": 9.1
+    "arena_texto": 6.5,
+    "arena_visao": 4.3
    },
    "nota": null,
    "cobertura": 0.26,
@@ -9840,8 +9851,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7,
-    "arena_visao": 4.5
+    "arena_texto": 6.5,
+    "arena_visao": 4.3
    },
    "nota": null,
    "cobertura": 0.26,
@@ -9876,7 +9887,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7
+    "arena_texto": 6.5
    },
    "nota": null,
    "cobertura": 0.21,
@@ -9897,8 +9908,8 @@
    "contexto": 262144,
    "precoEntrada": 0.075,
    "precoSaida": 0.4,
-   "velocidade": 209,
-   "ttft": 1.03,
+   "velocidade": 216,
+   "ttft": 1.34,
    "tempoFim": null,
    "precoCache": 0.11,
    "custoTarefa": null,
@@ -9913,7 +9924,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7
+    "arena_texto": 6.5
    },
    "nota": null,
    "cobertura": 0.21,
@@ -9951,7 +9962,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7,
+    "arena_texto": 6.5,
     "arena_visao": 0
    },
    "nota": null,
@@ -9973,8 +9984,8 @@
    "contexto": null,
    "precoEntrada": 0.29,
    "precoSaida": 0.57,
-   "velocidade": 43,
-   "ttft": 0.87,
+   "velocidade": 40,
+   "ttft": 1.28,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -9988,7 +9999,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7
+    "arena_texto": 6.5
    },
    "nota": null,
    "cobertura": 0.21,
@@ -10009,8 +10020,8 @@
    "contexto": 400000,
    "precoEntrada": 0.25,
    "precoSaida": 2,
-   "velocidade": 134,
-   "ttft": 30.66,
+   "velocidade": 136,
+   "ttft": 38.86,
    "tempoFim": null,
    "precoCache": 0.025,
    "custoTarefa": null,
@@ -10026,8 +10037,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7,
-    "arena_visao": 9.1
+    "arena_texto": 6.5,
+    "arena_visao": 8.7
    },
    "nota": null,
    "cobertura": 0.26,
@@ -10049,7 +10060,7 @@
    "precoEntrada": 0.2,
    "precoSaida": 1.25,
    "velocidade": 148,
-   "ttft": 3.27,
+   "ttft": 4.66,
    "tempoFim": null,
    "precoCache": 0.02,
    "custoTarefa": null,
@@ -10065,8 +10076,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7,
-    "arena_visao": 4.5
+    "arena_texto": 6.5,
+    "arena_visao": 4.3
    },
    "nota": null,
    "cobertura": 0.26,
@@ -10103,7 +10114,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7,
+    "arena_texto": 6.5,
     "arena_visao": 0
    },
    "nota": null,
@@ -10140,7 +10151,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7
+    "arena_texto": 6.5
    },
    "nota": null,
    "cobertura": 0.21,
@@ -10176,7 +10187,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7
+    "arena_texto": 6.5
    },
    "nota": null,
    "cobertura": 0.21,
@@ -10197,8 +10208,8 @@
    "contexto": 131072,
    "precoEntrada": 0.09,
    "precoSaida": 0.36,
-   "velocidade": 221,
-   "ttft": 1.26,
+   "velocidade": 222,
+   "ttft": 1.22,
    "tempoFim": null,
    "precoCache": 0.13,
    "custoTarefa": null,
@@ -10213,7 +10224,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7
+    "arena_texto": 6.5
    },
    "nota": null,
    "cobertura": 0.21,
@@ -10250,7 +10261,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7,
+    "arena_texto": 6.5,
     "arena_visao": 0
    },
    "nota": null,
@@ -10286,7 +10297,43 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7
+    "arena_texto": 6.5
+   },
+   "nota": null,
+   "cobertura": 0.21,
+   "categorias": {},
+   "posicao": null,
+   "pareto": false
+  },
+  {
+   "chave": "ling-flash-2.0",
+   "slug": "ling-flash-2.0",
+   "familia": "ling-flash",
+   "versao": 2,
+   "nome": "Ling-flash-2.0",
+   "empresa": "InclusionAI",
+   "aberto": true,
+   "hf": null,
+   "lancamento": "2025-09-17",
+   "contexto": null,
+   "precoEntrada": 0.14,
+   "precoSaida": 0.57,
+   "velocidade": 45,
+   "ttft": 3.2,
+   "tempoFim": null,
+   "precoCache": null,
+   "custoTarefa": null,
+   "custoIndice": null,
+   "metricas": {
+    "arena_texto": 1361
+   },
+   "origens": {
+    "lmarena": "Ling-flash-2.0",
+    "artificialanalysis": "ling-flash-2-0"
+   },
+   "parcial": true,
+   "percentis": {
+    "arena_texto": 6.5
    },
    "nota": null,
    "cobertura": 0.21,
@@ -10314,7 +10361,7 @@
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_texto": 1361
+    "arena_texto": 1360
    },
    "origens": {
     "lmarena": "Granite 4.2 30B",
@@ -10322,43 +10369,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7
-   },
-   "nota": null,
-   "cobertura": 0.21,
-   "categorias": {},
-   "posicao": null,
-   "pareto": false
-  },
-  {
-   "chave": "ling-flash-2.0",
-   "slug": "ling-flash-2.0",
-   "familia": "ling-flash",
-   "versao": 2,
-   "nome": "Ling-flash-2.0",
-   "empresa": "InclusionAI",
-   "aberto": true,
-   "hf": null,
-   "lancamento": "2025-09-17",
-   "contexto": null,
-   "precoEntrada": 0.14,
-   "precoSaida": 0.57,
-   "velocidade": 44,
-   "ttft": 3.22,
-   "tempoFim": null,
-   "precoCache": null,
-   "custoTarefa": null,
-   "custoIndice": null,
-   "metricas": {
-    "arena_texto": 1361
-   },
-   "origens": {
-    "lmarena": "Ling-flash-2.0",
-    "artificialanalysis": "ling-flash-2-0"
-   },
-   "parcial": true,
-   "percentis": {
-    "arena_texto": 6.7
+    "arena_texto": 6.5
    },
    "nota": null,
    "cobertura": 0.21,
@@ -10379,8 +10390,8 @@
    "contexto": 65536,
    "precoEntrada": 0.3,
    "precoSaida": 1.2,
-   "velocidade": 56,
-   "ttft": 3.01,
+   "velocidade": 57,
+   "ttft": 2.62,
    "tempoFim": null,
    "precoCache": 0.06,
    "custoTarefa": null,
@@ -10396,8 +10407,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 6.7,
-    "arena_webdev": 2.7
+    "arena_texto": 6.5,
+    "arena_webdev": 2.6
    },
    "nota": null,
    "cobertura": 0.32,
@@ -10418,8 +10429,8 @@
    "contexto": 131072,
    "precoEntrada": 0.08,
    "precoSaida": 0.45,
-   "velocidade": 54,
-   "ttft": 2.64,
+   "velocidade": 52,
+   "ttft": 3.07,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -10435,7 +10446,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 5,
+    "arena_texto": 4.8,
     "arena_visao": 0
    },
    "nota": null,
@@ -10472,7 +10483,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 3.3
+    "arena_texto": 3.2
    },
    "nota": null,
    "cobertura": 0.21,
@@ -10493,15 +10504,15 @@
    "contexto": null,
    "precoEntrada": 0.38,
    "precoSaida": 1.4,
-   "velocidade": 80,
-   "ttft": 4,
+   "velocidade": 83,
+   "ttft": 3.45,
    "tempoFim": null,
    "precoCache": 0.28,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1356,
-    "arena_webdev": 1274
+    "arena_webdev": 1275
    },
    "origens": {
     "lmarena": "Qwen3-Coder-480B-A35B-Instruct",
@@ -10509,45 +10520,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 3.3,
-    "arena_webdev": 0
-   },
-   "nota": null,
-   "cobertura": 0.32,
-   "categorias": {},
-   "posicao": null,
-   "pareto": false
-  },
-  {
-   "chave": "mercury-2",
-   "slug": "mercury-2",
-   "familia": "mercury",
-   "versao": 2,
-   "nome": "Mercury 2",
-   "empresa": "Inception",
-   "aberto": false,
-   "hf": null,
-   "lancamento": "2026-02-20",
-   "contexto": null,
-   "precoEntrada": 0.25,
-   "precoSaida": 0.75,
-   "velocidade": 323,
-   "ttft": 4.36,
-   "tempoFim": null,
-   "precoCache": 0.025,
-   "custoTarefa": null,
-   "custoIndice": null,
-   "metricas": {
-    "arena_texto": 1355,
-    "arena_webdev": 1169
-   },
-   "origens": {
-    "lmarena": "Mercury 2",
-    "artificialanalysis": "mercury-2"
-   },
-   "parcial": true,
-   "percentis": {
-    "arena_texto": 3.3,
+    "arena_texto": 3.2,
     "arena_webdev": 0
    },
    "nota": null,
@@ -10585,11 +10558,49 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 3.3,
+    "arena_texto": 3.2,
     "arena_visao": 0
    },
    "nota": null,
    "cobertura": 0.26,
+   "categorias": {},
+   "posicao": null,
+   "pareto": false
+  },
+  {
+   "chave": "mercury-2",
+   "slug": "mercury-2",
+   "familia": "mercury",
+   "versao": 2,
+   "nome": "Mercury 2",
+   "empresa": "Inception",
+   "aberto": false,
+   "hf": null,
+   "lancamento": "2026-02-20",
+   "contexto": null,
+   "precoEntrada": 0.25,
+   "precoSaida": 0.75,
+   "velocidade": 321,
+   "ttft": 4.75,
+   "tempoFim": null,
+   "precoCache": 0.025,
+   "custoTarefa": null,
+   "custoIndice": null,
+   "metricas": {
+    "arena_texto": 1354,
+    "arena_webdev": 1169
+   },
+   "origens": {
+    "lmarena": "Mercury 2",
+    "artificialanalysis": "mercury-2"
+   },
+   "parcial": true,
+   "percentis": {
+    "arena_texto": 3.2,
+    "arena_webdev": 0
+   },
+   "nota": null,
+   "cobertura": 0.32,
    "categorias": {},
    "posicao": null,
    "pareto": false
@@ -10623,8 +10634,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 3.3,
-    "arena_visao": 4.5
+    "arena_texto": 3.2,
+    "arena_visao": 4.3
    },
    "nota": null,
    "cobertura": 0.26,
@@ -10661,8 +10672,8 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 3.3,
-    "arena_visao": 4.5
+    "arena_texto": 3.2,
+    "arena_visao": 4.3
    },
    "nota": null,
    "cobertura": 0.26,
@@ -10683,8 +10694,8 @@
    "contexto": 131072,
    "precoEntrada": 0.0605,
    "precoSaida": 0.4,
-   "velocidade": 183,
-   "ttft": 2.09,
+   "velocidade": 172,
+   "ttft": 2.1,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -10699,7 +10710,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 3.3
+    "arena_texto": 3.2
    },
    "nota": null,
    "cobertura": 0.21,
@@ -10735,7 +10746,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 3.3,
+    "arena_texto": 3.2,
     "arena_visao": 0
    },
    "nota": null,
@@ -10757,8 +10768,8 @@
    "contexto": null,
    "precoEntrada": 0.05,
    "precoSaida": 0.2,
-   "velocidade": 186,
-   "ttft": 0.93,
+   "velocidade": 189,
+   "ttft": 0.91,
    "tempoFim": null,
    "precoCache": 0.03,
    "custoTarefa": null,
@@ -10772,7 +10783,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 3.3
+    "arena_texto": 3.2
    },
    "nota": null,
    "cobertura": 0.21,
@@ -10807,7 +10818,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_texto": 0
+    "arena_texto": 3.2
    },
    "nota": null,
    "cobertura": 0.21,
@@ -10828,7 +10839,7 @@
    "contexto": 1047576,
    "precoEntrada": 0.4,
    "precoSaida": 1.6,
-   "velocidade": 57,
+   "velocidade": 59,
    "ttft": 2.02,
    "tempoFim": null,
    "precoCache": 0.1,
@@ -10846,7 +10857,7 @@
    "parcial": true,
    "percentis": {
     "arena_texto": 0,
-    "arena_visao": 2.3
+    "arena_visao": 4.3
    },
    "nota": null,
    "cobertura": 0.26,
@@ -10868,7 +10879,7 @@
    "precoEntrada": 0.3,
    "precoSaida": 1.2,
    "velocidade": 101,
-   "ttft": 1.29,
+   "ttft": 1.34,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -10905,8 +10916,8 @@
    "contexto": 131072,
    "precoEntrada": 0.08,
    "precoSaida": 0.28,
-   "velocidade": 40,
-   "ttft": 0.85,
+   "velocidade": 45,
+   "ttft": 0.76,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -10950,7 +10961,7 @@
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1340,
-    "arena_webdev": 1236
+    "arena_webdev": 1237
    },
    "origens": {
     "lmarena": "Trinity Large Thinking",
@@ -10963,6 +10974,44 @@
    },
    "nota": null,
    "cobertura": 0.32,
+   "categorias": {},
+   "posicao": null,
+   "pareto": false
+  },
+  {
+   "chave": "mistral-small-3.2",
+   "slug": "mistral-small-3.2",
+   "familia": "mistral-small",
+   "versao": 3.2,
+   "nome": "Mistral Small 3.2",
+   "empresa": "Mistral",
+   "aberto": true,
+   "hf": null,
+   "lancamento": "2025-06-20",
+   "contexto": null,
+   "precoEntrada": 0.075,
+   "precoSaida": 0.2,
+   "velocidade": 35,
+   "ttft": 1.91,
+   "tempoFim": null,
+   "precoCache": null,
+   "custoTarefa": null,
+   "custoIndice": null,
+   "metricas": {
+    "arena_texto": 1339,
+    "arena_visao": 1142
+   },
+   "origens": {
+    "lmarena": "Mistral Small 3.2 (2506)",
+    "artificialanalysis": "mistral-small-3-2"
+   },
+   "parcial": true,
+   "percentis": {
+    "arena_texto": 0,
+    "arena_visao": 0
+   },
+   "nota": null,
+   "cobertura": 0.26,
    "categorias": {},
    "posicao": null,
    "pareto": false
@@ -10987,7 +11036,7 @@
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_texto": 1339
+    "arena_texto": 1338
    },
    "origens": {
     "lmarena": "Llama 3.3 Nemotron Super 49B v1.5"
@@ -10998,44 +11047,6 @@
    },
    "nota": null,
    "cobertura": 0.21,
-   "categorias": {},
-   "posicao": null,
-   "pareto": false
-  },
-  {
-   "chave": "mistral-small-3.2",
-   "slug": "mistral-small-3.2",
-   "familia": "mistral-small",
-   "versao": 3.2,
-   "nome": "Mistral Small 3.2",
-   "empresa": "Mistral",
-   "aberto": true,
-   "hf": null,
-   "lancamento": "2025-06-20",
-   "contexto": null,
-   "precoEntrada": 0.075,
-   "precoSaida": 0.2,
-   "velocidade": 31,
-   "ttft": 2.39,
-   "tempoFim": null,
-   "precoCache": null,
-   "custoTarefa": null,
-   "custoIndice": null,
-   "metricas": {
-    "arena_texto": 1338,
-    "arena_visao": 1142
-   },
-   "origens": {
-    "lmarena": "Mistral Small 3.2 (2506)",
-    "artificialanalysis": "mistral-small-3-2"
-   },
-   "parcial": true,
-   "percentis": {
-    "arena_texto": 0,
-    "arena_visao": 0
-   },
-   "nota": null,
-   "cobertura": 0.26,
    "categorias": {},
    "posicao": null,
    "pareto": false
@@ -11105,7 +11116,7 @@
    "parcial": true,
    "percentis": {
     "arena_texto": 0,
-    "arena_visao": 4.5
+    "arena_visao": 4.3
    },
    "nota": null,
    "cobertura": 0.26,
@@ -11126,8 +11137,8 @@
    "contexto": 131072,
    "precoEntrada": 0.05,
    "precoSaida": 0.15,
-   "velocidade": 71,
-   "ttft": 2.04,
+   "velocidade": 73,
+   "ttft": 1.92,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -11206,7 +11217,7 @@
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_texto": 1333,
+    "arena_texto": 1332,
     "arena_visao": 1154
    },
    "origens": {
@@ -11237,8 +11248,8 @@
    "contexto": 256000,
    "precoEntrada": 2.5,
    "precoSaida": 10,
-   "velocidade": 61,
-   "ttft": 4.57,
+   "velocidade": 55,
+   "ttft": 6.18,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -11528,8 +11539,8 @@
    "contexto": 131072,
    "precoEntrada": 0.06,
    "precoSaida": 0.15,
-   "velocidade": 68,
-   "ttft": 1.17,
+   "velocidade": 81,
+   "ttft": 1.15,
    "tempoFim": null,
    "precoCache": 0.015,
    "custoTarefa": null,
@@ -11701,6 +11712,42 @@
    "pareto": false
   },
   {
+   "chave": "olmo-3.1-32b",
+   "slug": "olmo-3.1-32b",
+   "familia": "olmo-32b",
+   "versao": 3.1,
+   "nome": "Olmo 3.1 32B Instruct",
+   "empresa": "Allen Institute For AI",
+   "aberto": true,
+   "hf": null,
+   "lancamento": "2026-01-13",
+   "contexto": null,
+   "precoEntrada": null,
+   "precoSaida": null,
+   "velocidade": null,
+   "ttft": null,
+   "tempoFim": null,
+   "precoCache": null,
+   "custoTarefa": null,
+   "custoIndice": null,
+   "metricas": {
+    "arena_texto": 1312
+   },
+   "origens": {
+    "lmarena": "Olmo 3.1 32B Instruct",
+    "artificialanalysis": "olmo-3-1-32b-instruct"
+   },
+   "parcial": true,
+   "percentis": {
+    "arena_texto": 0
+   },
+   "nota": null,
+   "cobertura": 0.21,
+   "categorias": {},
+   "posicao": null,
+   "pareto": false
+  },
+  {
    "chave": "hunyuan-turbo",
    "slug": "hunyuan-turbo",
    "familia": "hunyuan-turbo",
@@ -11724,42 +11771,6 @@
    },
    "origens": {
     "lmarena": "Hunyuan Turbo (0110)"
-   },
-   "parcial": true,
-   "percentis": {
-    "arena_texto": 0
-   },
-   "nota": null,
-   "cobertura": 0.21,
-   "categorias": {},
-   "posicao": null,
-   "pareto": false
-  },
-  {
-   "chave": "olmo-3.1-32b",
-   "slug": "olmo-3.1-32b",
-   "familia": "olmo-32b",
-   "versao": 3.1,
-   "nome": "Olmo 3.1 32B Instruct",
-   "empresa": "Allen Institute For AI",
-   "aberto": true,
-   "hf": null,
-   "lancamento": "2026-01-13",
-   "contexto": null,
-   "precoEntrada": null,
-   "precoSaida": null,
-   "velocidade": null,
-   "ttft": null,
-   "tempoFim": null,
-   "precoCache": null,
-   "custoTarefa": null,
-   "custoIndice": null,
-   "metricas": {
-    "arena_texto": 1311
-   },
-   "origens": {
-    "lmarena": "Olmo 3.1 32B Instruct",
-    "artificialanalysis": "olmo-3-1-32b-instruct"
    },
    "parcial": true,
    "percentis": {
@@ -12118,7 +12129,7 @@
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_texto": 1294
+    "arena_texto": 1293
    },
    "origens": {
     "lmarena": "Granite 4.2 3B",
@@ -12182,8 +12193,8 @@
    "contexto": 131072,
    "precoEntrada": 0.05,
    "precoSaida": 0.1,
-   "velocidade": 108,
-   "ttft": 1.22,
+   "velocidade": 127,
+   "ttft": 1.16,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -12257,8 +12268,8 @@
    "contexto": 131072,
    "precoEntrada": 0.03,
    "precoSaida": 0.13,
-   "velocidade": 163,
-   "ttft": 1.24,
+   "velocidade": 181,
+   "ttft": 1.26,
    "tempoFim": null,
    "precoCache": 0.07,
    "custoTarefa": null,
@@ -12375,7 +12386,7 @@
    "custoIndice": null,
    "metricas": {
     "arena_texto": 1287,
-    "arena_visao": 1142
+    "arena_visao": 1141
    },
    "origens": {
     "lmarena": "Llama 4 Maverick 17B 128E Instruct"
@@ -12441,8 +12452,8 @@
    "contexto": 128000,
    "precoEntrada": 0.15,
    "precoSaida": 0.6,
-   "velocidade": 54,
-   "ttft": 2.14,
+   "velocidade": 59,
+   "ttft": 2.11,
    "tempoFim": null,
    "precoCache": 0.075,
    "custoTarefa": null,
@@ -12480,8 +12491,8 @@
    "contexto": 1047576,
    "precoEntrada": 0.1,
    "precoSaida": 0.4,
-   "velocidade": 183,
-   "ttft": 0.9,
+   "velocidade": 179,
+   "ttft": 1,
    "tempoFim": null,
    "precoCache": 0.025,
    "custoTarefa": null,
@@ -12875,8 +12886,8 @@
    "contexto": null,
    "precoEntrada": 10,
    "precoSaida": 30,
-   "velocidade": 103,
-   "ttft": 0.97,
+   "velocidade": 114,
+   "ttft": 1.03,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -13108,7 +13119,7 @@
    "parcial": true,
    "percentis": {
     "arena_texto": 0,
-    "arena_visao": 0
+    "arena_visao": 2.2
    },
    "nota": null,
    "cobertura": 0.26,
@@ -13993,8 +14004,8 @@
    "contexto": 16384,
    "precoEntrada": 0.07,
    "precoSaida": 0.14,
-   "velocidade": 39,
-   "ttft": 1.75,
+   "velocidade": 40,
+   "ttft": 1.68,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -16673,7 +16684,7 @@
    "precoEntrada": 0.15,
    "precoSaida": 0.2,
    "velocidade": 101,
-   "ttft": 0.41,
+   "ttft": 0.4,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -17345,7 +17356,7 @@
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_webdev": 1195
+    "arena_webdev": 1196
    },
    "origens": {
     "lmarena": "Devstral 2",
@@ -17381,7 +17392,7 @@
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_webdev": 1074
+    "arena_webdev": 1072
    },
    "origens": {
     "lmarena": "Devstral Medium (2507)",
@@ -17417,14 +17428,14 @@
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_webdev": 1614
+    "arena_webdev": 1612
    },
    "origens": {
     "lmarena": "Ergo"
    },
    "parcial": true,
    "percentis": {
-    "arena_webdev": 29.7
+    "arena_webdev": 30.3
    },
    "nota": null,
    "cobertura": 0.11,
@@ -17445,14 +17456,14 @@
    "contexto": 400000,
    "precoEntrada": 1.25,
    "precoSaida": 10,
-   "velocidade": 108,
-   "ttft": 13.31,
+   "velocidade": 109,
+   "ttft": 15.25,
    "tempoFim": null,
    "precoCache": 0.13,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_webdev": 1338
+    "arena_webdev": 1339
    },
    "origens": {
     "lmarena": "GPT-5.1-Codex",
@@ -17482,8 +17493,8 @@
    "contexto": 400000,
    "precoEntrada": 0.25,
    "precoSaida": 2,
-   "velocidade": 154,
-   "ttft": 9.75,
+   "velocidade": 156,
+   "ttft": 10.84,
    "tempoFim": null,
    "precoCache": 0.025,
    "custoTarefa": null,
@@ -17519,8 +17530,8 @@
    "contexto": 400000,
    "precoEntrada": 1.75,
    "precoSaida": 14,
-   "velocidade": 96,
-   "ttft": 52.88,
+   "velocidade": 101,
+   "ttft": 57.08,
    "tempoFim": null,
    "precoCache": 0.17,
    "custoTarefa": null,
@@ -17556,8 +17567,8 @@
    "contexto": 400000,
    "precoEntrada": 1.75,
    "precoSaida": 14,
-   "velocidade": 107,
-   "ttft": 30.88,
+   "velocidade": 109,
+   "ttft": 34.16,
    "tempoFim": null,
    "precoCache": 0.17,
    "custoTarefa": null,
@@ -17572,7 +17583,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_webdev": 2.7
+    "arena_webdev": 2.6
    },
    "nota": null,
    "cobertura": 0.11,
@@ -17671,7 +17682,7 @@
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_webdev": 1652
+    "arena_webdev": 1651
    },
    "origens": {
     "lmarena": "Hy4",
@@ -17679,7 +17690,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_webdev": 47.3
+    "arena_webdev": 44.7
    },
    "nota": null,
    "cobertura": 0.11,
@@ -17707,7 +17718,7 @@
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_webdev": 1578
+    "arena_webdev": 1584
    },
    "origens": {
     "lmarena": "Hy4 Flash",
@@ -17715,7 +17726,43 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_webdev": 13.5
+    "arena_webdev": 21.1
+   },
+   "nota": null,
+   "cobertura": 0.11,
+   "categorias": {},
+   "posicao": null,
+   "pareto": false
+  },
+  {
+   "chave": "hy4.1-flash",
+   "slug": "hy4.1-flash",
+   "familia": "hy-flash",
+   "versao": 4.1,
+   "nome": "Hy4.1 flash",
+   "empresa": "Tencent",
+   "aberto": true,
+   "hf": "tencent/Hy4.1-flash",
+   "lancamento": "2026-12-24",
+   "contexto": 1048576,
+   "precoEntrada": 0.035,
+   "precoSaida": 0.1405,
+   "velocidade": null,
+   "ttft": null,
+   "tempoFim": null,
+   "precoCache": null,
+   "custoTarefa": null,
+   "custoIndice": null,
+   "metricas": {
+    "arena_webdev": 1632
+   },
+   "origens": {
+    "lmarena": "Hy4.1 Flash (High)",
+    "openrouter": "tencent/hy4.1-flash"
+   },
+   "parcial": true,
+   "percentis": {
+    "arena_webdev": 36.8
    },
    "nota": null,
    "cobertura": 0.11,
@@ -17806,8 +17853,8 @@
    "contexto": null,
    "precoEntrada": 0,
    "precoSaida": 0,
-   "velocidade": 147,
-   "ttft": 3.4,
+   "velocidade": 142,
+   "ttft": 3.41,
    "tempoFim": null,
    "precoCache": null,
    "custoTarefa": null,
@@ -17885,8 +17932,8 @@
    "contexto": 262144,
    "precoEntrada": 0.63,
    "precoSaida": 3.5,
-   "velocidade": 77,
-   "ttft": 6.29,
+   "velocidade": 74,
+   "ttft": 6.14,
    "tempoFim": null,
    "precoCache": 0.19,
    "custoTarefa": null,
@@ -17901,7 +17948,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_webdev": 5.4
+    "arena_webdev": 5.3
    },
    "nota": null,
    "cobertura": 0.11,
@@ -17964,7 +18011,7 @@
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_webdev": 1304
+    "arena_webdev": 1303
    },
    "origens": {
     "lmarena": "Laguna XS.2"
@@ -18175,7 +18222,7 @@
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_webdev": 1742
+    "arena_webdev": 1740
    },
    "origens": {
     "lmarena": "MAI-Code-2.1",
@@ -18183,7 +18230,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_webdev": 73
+    "arena_webdev": 73.7
    },
    "nota": null,
    "cobertura": 0.11,
@@ -18310,8 +18357,8 @@
    "contexto": 1048576,
    "precoEntrada": 0.1,
    "precoSaida": 0.5,
-   "velocidade": 456,
-   "ttft": 3.36,
+   "velocidade": 453,
+   "ttft": 3.82,
    "tempoFim": null,
    "precoCache": 0.004,
    "custoTarefa": null,
@@ -18346,14 +18393,14 @@
    "contexto": 1048576,
    "precoEntrada": 1.25,
    "precoSaida": 4.25,
-   "velocidade": 195,
+   "velocidade": 190,
    "ttft": 1.01,
    "tempoFim": null,
    "precoCache": 0.15,
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_webdev": 1521,
+    "arena_webdev": 1522,
     "aa_financas": 42,
     "aa_estrategia": 41,
     "aa_juridico": 40,
@@ -18367,7 +18414,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_webdev": 5.4,
+    "arena_webdev": 5.3,
     "aa_financas": 29.8,
     "aa_estrategia": 16,
     "aa_juridico": 38.3,
@@ -18620,7 +18667,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_visao": 13.6
+    "arena_visao": 13
    },
    "nota": null,
    "cobertura": 0.05,
@@ -18782,8 +18829,8 @@
    "contexto": null,
    "precoEntrada": 0.15,
    "precoSaida": 0.47,
-   "velocidade": 87,
-   "ttft": 2.4,
+   "velocidade": 89,
+   "ttft": 2.42,
    "tempoFim": null,
    "precoCache": 0.016,
    "custoTarefa": null,
@@ -18798,7 +18845,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_webdev": 35.1,
+    "arena_webdev": 36.8,
     "aa_saude": 22.1
    },
    "nota": null,
@@ -18834,7 +18881,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_webdev": 51.4
+    "arena_webdev": 52.6
    },
    "nota": null,
    "cobertura": 0.11,
@@ -18862,14 +18909,14 @@
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_webdev": 1518
+    "arena_webdev": 1517
    },
    "origens": {
     "lmarena": "Seed2.1 Pro Preview"
    },
    "parcial": true,
    "percentis": {
-    "arena_webdev": 5.4
+    "arena_webdev": 5.3
    },
    "nota": null,
    "cobertura": 0.11,
@@ -18897,14 +18944,14 @@
    "custoTarefa": null,
    "custoIndice": null,
    "metricas": {
-    "arena_webdev": 1487
+    "arena_webdev": 1486
    },
    "origens": {
     "lmarena": "Spark-X2.6"
    },
    "parcial": true,
    "percentis": {
-    "arena_webdev": 5.4
+    "arena_webdev": 5.3
    },
    "nota": null,
    "cobertura": 0.11,
@@ -19009,7 +19056,7 @@
    },
    "parcial": true,
    "percentis": {
-    "arena_webdev": 24.3
+    "arena_webdev": 26.3
    },
    "nota": null,
    "cobertura": 0.11,
