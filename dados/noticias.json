@@ -1,7 +1,46 @@
 {
- "atualizadoEm": "2026-12-29",
- "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "atualizadoEm": "2026-12-30",
+ "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
  "itens": [
+  {
+   "id": "292bf4b3ca38",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+   "data": "2026-12-30",
+   "titulo": "Dropbox transforms product launch process with AWS Quick",
+   "resumo": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+   "tituloPt": "Dropbox transforma o processo de lançamento de produtos com o AWS Quick",
+   "resumoPt": "Saiba como a Dropbox usou o AWS Quick para automatizar a prontidão de lançamento de produtos. A Plataforma de Orquestração de Conteúdo de Prontidão de Lançamento (LRCOP) substitui um processo manual de 40 horas de compilação de notas de versão, FAQs e guias de suporte de mais de 20 sistemas por um pipeline de IA construído com AWS Quick Flows e Knowledge Bases que equipes não técnicas gerenciam.",
+   "traduzidoEm": "2026-12-30T16:44:08.450Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "dcde6eacf214",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+   "data": "2026-12-30",
+   "titulo": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+   "resumo": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop.",
+   "tituloPt": "Do primeiro login ao aplicativo funcional: Grupo de Usuários AWS Quick – Bengaluru",
+   "resumoPt": "Resumo do primeiro encontro do Grupo de Usuários AWS Quick na Índia e na região APAC, realizado em Bengaluru em 13 de outubro de 2026. Noventa e nove participantes, a maioria vendo IA agente pela primeira vez, cada um criou um aplicativo funcional em uma tarde. Veja como um consultor usa o AWS Quick semanalmente, o que os iniciantes construíram e como começar com a versão web gratuita e o workshop autoguiado.",
+   "traduzidoEm": "2026-12-30T16:44:08.450Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "17a126bdef40",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "data": "2026-12-29",
+   "titulo": "60 of our biggest announcements in 2026",
+   "resumo": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+   "tituloPt": "60 dos nossos maiores anúncios em 2026",
+   "resumoPt": "Uma linha do tempo mês a mês dos 60 principais lançamentos de IA do Google em 2026, incluindo Gemini 4, Gemini Omni, Pixel 11 e mais.",
+   "traduzidoEm": "2026-12-30T16:44:08.450Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
   {
    "id": "42998fc41373",
    "empresa": "Amazon",
@@ -14,6 +53,19 @@
    "resumoPt": "Quando os engenheiros de IA implantados na linha de frente são rotacionados para fora, os prompts, pipelines e avaliações que eles ajustaram saem com eles. Este post descreve a arquitetura de uma Camada de Reutilização, um catálogo governado que ingere, enriquece e exibe blocos de construção validados por intenção, para que engenheiros e agentes de IA possam encontrar, confiar e reutilizar o que já existe.",
    "traduzidoEm": "2026-12-29T16:57:56.345Z",
    "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+   "id": "8f5e311dbe36",
+   "empresa": "Google",
+   "fonte": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "data": "2026-12-29",
+   "titulo": "The latest AI news we announced in December 2026",
+   "resumo": "Here are Google’s latest AI updates from December 2026",
+   "tituloPt": "As últimas notícias de IA que anunciamos em dezembro de 2026",
+   "resumoPt": "Aqui estão as últimas atualizações de IA do Google de dezembro de 2026",
+   "traduzidoEm": "2026-12-30T16:44:08.450Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
    "id": "d9df964af7d6",
@@ -1758,6 +1810,19 @@
    "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
+   "id": "df8d2f9f08ee",
+   "empresa": "Microsoft",
+   "fonte": "Microsoft AI",
+   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/08/frontier-transformation-in-local-government-the-city-of-barrie/",
+   "data": "2026-12-08",
+   "titulo": "Frontier Transformation in local government: The City of Barrie",
+   "resumo": "The City of Barrie is transforming local government with Microsoft Copilot and AI agents, empowering employees to work more efficiently, improve resident services, and innovate responsibly despite tight budgets. The post Frontier Transformation in local government: The City of Barrie appeared first on The Microsoft Cloud Blog .",
+   "tituloPt": "Transformação de fronteira no governo local: A cidade de Barrie",
+   "resumoPt": "A cidade de Barrie está transformando o governo local com o Microsoft Copilot e agentes de IA, capacitando os funcionários a trabalhar de forma mais eficiente, melhorar os serviços aos moradores e inovar de maneira responsável, apesar de orçamentos apertados. A postagem Transformação de fronteira no governo local: A cidade de Barrie apareceu primeiro no The Microsoft Cloud Blog.",
+   "traduzidoEm": "2026-12-30T16:44:08.450Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
    "id": "f86062a39cd2",
    "empresa": "NVIDIA",
    "fonte": "NVIDIA",
@@ -2534,71 +2599,6 @@
    "resumo": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
    "tituloPt": "O app Gemini agora está disponível em dispositivos Android com menos memória.",
    "resumoPt": "O app Google Gemini agora é compatível com dispositivos Android com menos memória. Acesse o Gemini Live e a criação personalizada de imagens no seu celular. Baixe o app hoje.",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
-  },
-  {
-   "id": "0c3c8b23c6ca",
-   "empresa": "Google",
-   "fonte": "Google DeepMind",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-   "data": "2026-11-18",
-   "titulo": "Introducing Gemini 4 Neon",
-   "resumo": "",
-   "tituloPt": "Apresentando o Gemini 4 Neon",
-   "resumoPt": "",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
-  },
-  {
-   "id": "10efd2d033fa",
-   "empresa": "Google",
-   "fonte": "Google DeepMind",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-   "data": "2026-11-18",
-   "titulo": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-   "resumo": "",
-   "tituloPt": "Apresentando o Gemini 4 Live e o Gemini 4 Live Translate",
-   "resumoPt": "",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
-  },
-  {
-   "id": "074991d4c711",
-   "empresa": "Cohere",
-   "fonte": "Cohere",
-   "url": "https://cohere.com/blog/video-intelligence-preview",
-   "data": "2026-11-16",
-   "titulo": "Introducing Video Intelligence in Compass",
-   "resumo": "Make recorded meetings, training videos, and media archives searchable with Video Intelligence in Compass, now available in Private Preview.",
-   "tituloPt": "Apresentando o Video Intelligence no Compass",
-   "resumoPt": "Torne reuniões gravadas, vídeos de treinamento e arquivos de mídia pesquisáveis com o Video Intelligence no Compass, agora disponível em Prévia Privada.",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
-  },
-  {
-   "id": "8defbacffd87",
-   "empresa": "Microsoft",
-   "fonte": "Microsoft AI",
-   "url": "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/",
-   "data": "2026-11-12",
-   "titulo": "From AI ambition to business impact",
-   "resumo": "Most business leaders I meet no longer need to be convinced that AI works. They’ve seen the pilots, the demos and the copilots. The post From AI ambition to business impact appeared first on The Microsoft Cloud Blog .",
-   "tituloPt": "Da ambição de IA ao impacto nos negócios",
-   "resumoPt": "A maioria dos líderes empresariais que conheço já não precisa ser convencida de que a IA funciona. Eles viram os pilotos, as demonstrações e os copilotos. O post Da ambição de IA ao impacto nos negócios apareceu primeiro no Microsoft Cloud Blog.",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
-  },
-  {
-   "id": "e14c223c89af",
-   "empresa": "Microsoft",
-   "fonte": "Microsoft AI",
-   "url": "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/",
-   "data": "2026-11-12",
-   "titulo": "Scaling AI value without losing control: Lessons from Frontier Firms",
-   "resumo": "Results are widespread. Value at scale is not, and that gap is what this year’s research from IDC, commissioned by Microsoft, set out to explain. In our fourth year commissioning IDC, more than 5,200 senior IT and business leaders across 28 industries shared what it takes to maximize value as AI scales.",
-   "tituloPt": "Ampliando o valor da IA sem perder o controle: lições das Frontier Firms",
-   "resumoPt": "Os resultados são generalizados. Valor em escala, não, e é essa lacuna que a pesquisa deste ano da IDC, encomendada pela Microsoft, buscou explicar. No quarto ano da parceria com a IDC, mais de 5.200 líderes seniores de TI e de negócios, em 28 setores, compartilharam o que é preciso para maximizar o valor à medida que a IA escala.",
    "traduzidoEm": "2026-12-03T18:45:32.353Z",
    "modelo": "claude-sonnet-5-5 (carga inicial)"
   }
