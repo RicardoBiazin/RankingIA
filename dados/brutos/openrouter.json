@@ -1,6 +1,6 @@
 {
  "fonte": "openrouter",
- "coletadoEm": "2026-12-30T16:41:55.593Z",
+ "coletadoEm": "2026-12-31T16:54:20.864Z",
  "modelos": [
   {
    "origem": "moonshotai/kimi-k3.2-flash",
@@ -247,8 +247,8 @@
    "chave": "qwen4-35b-a3b",
    "nome": "Qwen4 35B A3B",
    "empresa": "Alibaba",
-   "precoEntrada": 0.06,
-   "precoSaida": 0.36,
+   "precoEntrada": 0.02,
+   "precoSaida": 0.15,
    "contexto": 1048576,
    "lancamento": "2026-12-04",
    "aberto": true,
@@ -847,8 +847,8 @@
    "chave": "beam-1.0-501b-a23b",
    "nome": "Beam 1.0 501B A23B",
    "empresa": "Reflection",
-   "precoEntrada": 0.125,
-   "precoSaida": 0.4,
+   "precoEntrada": 0.26,
+   "precoSaida": 1,
    "contexto": 1048576,
    "lancamento": "2026-10-16",
    "aberto": true,
@@ -2347,8 +2347,8 @@
    "chave": "deepseek-v4-pro",
    "nome": "DeepSeek V4 Pro 0423",
    "empresa": "DeepSeek",
-   "precoEntrada": 0.9,
-   "precoSaida": 1.7,
+   "precoEntrada": 1.3,
+   "precoSaida": 2.6,
    "contexto": 1048576,
    "lancamento": "2026-04-24",
    "aberto": true,
@@ -2443,8 +2443,8 @@
    "chave": "gemma-4-31b",
    "nome": "Gemma 4 31B",
    "empresa": "Google",
-   "precoEntrada": 0.087,
-   "precoSaida": 0.146,
+   "precoEntrada": 0.059,
+   "precoSaida": 0.098,
    "contexto": 262144,
    "lancamento": "2026-04-02",
    "aberto": true,
@@ -3399,18 +3399,6 @@
    "hf": null
   },
   {
-   "origem": "mistralai/codestral-2508",
-   "chave": "codestral",
-   "nome": "Codestral 2508",
-   "empresa": "Mistral",
-   "precoEntrada": 0.3,
-   "precoSaida": 0.9,
-   "contexto": 256000,
-   "lancamento": "2025-08-01",
-   "aberto": false,
-   "hf": null
-  },
-  {
    "origem": "qwen/qwen3-coder-30b-a3b-instruct",
    "chave": "qwen3-coder-30b-a3b",
    "nome": "Qwen3 Coder 30B A3B Instruct",
@@ -3865,18 +3853,6 @@
    "lancamento": "2025-01-27",
    "aberto": false,
    "hf": null
-  },
-  {
-   "origem": "microsoft/phi-4",
-   "chave": "phi-4",
-   "nome": "Phi 4",
-   "empresa": "Microsoft",
-   "precoEntrada": 0.07,
-   "precoSaida": 0.14,
-   "contexto": 16384,
-   "lancamento": "2025-01-10",
-   "aberto": true,
-   "hf": "microsoft/phi-4"
   },
   {
    "origem": "deepseek/deepseek-chat",

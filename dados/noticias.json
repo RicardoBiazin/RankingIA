@@ -1,7 +1,33 @@
 {
- "atualizadoEm": "2026-12-30",
+ "atualizadoEm": "2026-12-31",
  "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
  "itens": [
+  {
+   "id": "0d69908df2eb",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+   "data": "2026-12-31",
+   "titulo": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+   "resumo": "Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second post, see how the system is used day to day, how the team's work has shifted toward agentic engineering, and how they're preparing for greater operational autonomy.",
+   "tituloPt": "AIOps da Samsung Account: Casos de uso práticos e expansão da autonomia com o Amazon Bedrock AgentCore",
+   "resumoPt": "A equipe de SRE da Samsung Account executa um sistema AIOps multiagente no Amazon Bedrock AgentCore para ajudar a operar um serviço usado por cerca de 2,1 bilhões de pessoas. Neste segundo post, veja como o sistema é usado no dia a dia, como o trabalho da equipe mudou para a engenharia agente e como eles estão se preparando para maior autonomia operacional.",
+   "traduzidoEm": "2026-12-31T16:56:33.743Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "7a8c30dd81d8",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+   "data": "2026-12-31",
+   "titulo": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+   "resumo": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations for dependable operations: managed runtime, observability, evaluation, and guardrails, with humans in control of higher-risk changes.",
+   "tituloPt": "AIOps da Samsung Account: Jornada de automação de operações multiagente com o Amazon Bedrock AgentCore",
+   "resumoPt": "A equipe de SRE da Samsung Account construiu um sistema AIOps agente no Amazon Bedrock AgentCore para operar um serviço usado por 2,1 bilhões de pessoas. A Parte 1 aborda a arquitetura multiagente e as bases para operações confiáveis: runtime gerenciado, observabilidade, avaliação e guardrails, com humanos no controle de mudanças de maior risco.",
+   "traduzidoEm": "2026-12-31T16:56:33.743Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
   {
    "id": "292bf4b3ca38",
    "empresa": "Amazon",
@@ -13,6 +39,32 @@
    "tituloPt": "Dropbox transforma o processo de lançamento de produtos com o AWS Quick",
    "resumoPt": "Saiba como a Dropbox usou o AWS Quick para automatizar a prontidão de lançamento de produtos. A Plataforma de Orquestração de Conteúdo de Prontidão de Lançamento (LRCOP) substitui um processo manual de 40 horas de compilação de notas de versão, FAQs e guias de suporte de mais de 20 sistemas por um pipeline de IA construído com AWS Quick Flows e Knowledge Bases que equipes não técnicas gerenciam.",
    "traduzidoEm": "2026-12-30T16:44:08.450Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "3e6002aa0527",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+   "data": "2026-12-30",
+   "titulo": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+   "resumo": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+   "tituloPt": "Como a Senpex construiu um servidor MCP de logística no Amazon Bedrock AgentCore",
+   "resumoPt": "A Senpex, uma plataforma de entrega de última milha nos EUA e Canadá, construiu um agente de logística de autoatendimento no Amazon Bedrock AgentCore. Despachantes agora consultam dados operacionais em tempo real em linguagem natural, muitas vezes em menos de 60 segundos, e relatórios de desempenho de motoristas são gerados automaticamente. Veja como a New Math Data construiu o servidor MCP.",
+   "traduzidoEm": "2026-12-31T16:56:33.743Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "b712c759b280",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+   "data": "2026-12-30",
+   "titulo": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+   "resumo": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+   "tituloPt": "Recomendações otimizadas de inferência de IA generativa do Amazon SageMaker agora estão disponíveis nos seus clusters do Amazon SageMaker HyperPod",
+   "resumoPt": "As recomendações de inferência de IA do Amazon SageMaker agora são executadas nos seus clusters do Amazon SageMaker HyperPod. Um trabalho de recomendação faz benchmark de configurações de serviço candidatas em um nó que ele adiciona ao seu cluster, contra seu próprio tráfego, e retorna um manifesto Kubernetes pronto para implantação e classificado para cada uma.",
+   "traduzidoEm": "2026-12-31T16:56:33.743Z",
    "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
@@ -2547,58 +2599,6 @@
    "resumo": "AWS Quick is the AI workspace built only for work. Today we're releasing updates that help your team get more done: build and run business-process flows in chat, triage your day in the updated web app, get more complete answers from multiple agents at once, and connect new data sources like Meta ads and Amplitude.",
    "tituloPt": "Novidades no AWS Quick: fluxos mais capazes, uma experiência web atualizada e agentes que trabalham juntos",
    "resumoPt": "O AWS Quick é o espaço de trabalho de IA feito só para o trabalho. Hoje lançamos atualizações para a sua equipe render mais: crie e execute fluxos de processos de negócios no chat, organize o seu dia no app web atualizado, receba respostas mais completas de vários agentes ao mesmo tempo e conecte novas fontes de dados, como Meta Ads e Amplitude.",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
-  },
-  {
-   "id": "9afed0143cc7",
-   "empresa": "Anthropic",
-   "fonte": "Anthropic",
-   "url": "https://www.anthropic.com/news/ipo-close",
-   "data": "2026-11-20",
-   "titulo": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-   "resumo": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
-   "tituloPt": "Anthropic anuncia o encerramento da oferta pública inicial, com o exercício integral da opção dos subscritores de comprar ações adicionais, e o encerramento da colocação privada simultânea",
-   "resumoPt": "Hoje a Anthropic, PBC anunciou o encerramento de sua oferta pública inicial de 1.127.000.000 de ações ordinárias Classe A, ao preço de US$ 83,00 por ação, incluindo o exercício integral, pelos subscritores, da opção de comprar da Anthropic outras 147.000.000 de ações ordinárias Classe A ao preço da oferta pública inicial.",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
-  },
-  {
-   "id": "57728669e048",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-   "data": "2026-11-19",
-   "titulo": "Introducing Tool Retrieval in the Gemini API",
-   "resumo": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-   "tituloPt": "Apresentando a Recuperação de Ferramentas na API Gemini",
-   "resumoPt": "Dê aos seus agentes acesso a centenas de ferramentas usando menos tokens com a Recuperação de Ferramentas, agora em prévia na API Gemini.",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
-  },
-  {
-   "id": "c3e7758a2373",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-   "data": "2026-11-19",
-   "titulo": "Walter Isaacson on curiosity and creativity in the AI age.",
-   "resumo": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
-   "tituloPt": "Walter Isaacson sobre curiosidade e criatividade na era da IA.",
-   "resumoPt": "Walter Isaacson se junta ao Google para discutir como os maiores inovadores da história inspiram a criatividade e o julgamento humano na era da IA. Assista ao episódio.",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
-  },
-  {
-   "id": "03ca256a4adf",
-   "empresa": "Google",
-   "fonte": "Google AI",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-   "data": "2026-11-18",
-   "titulo": "The Gemini app is now available on lower-memory Android devices.",
-   "resumo": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-   "tituloPt": "O app Gemini agora está disponível em dispositivos Android com menos memória.",
-   "resumoPt": "O app Google Gemini agora é compatível com dispositivos Android com menos memória. Acesse o Gemini Live e a criação personalizada de imagens no seu celular. Baixe o app hoje.",
    "traduzidoEm": "2026-12-03T18:45:32.353Z",
    "modelo": "claude-sonnet-5-5 (carga inicial)"
   }
