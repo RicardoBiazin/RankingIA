@@ -1,6 +1,6 @@
 {
  "fonte": "noticias",
- "coletadoEm": "2026-12-31T16:56:24.311Z",
+ "coletadoEm": "2027-01-01T17:02:25.106Z",
  "fontes": [
   {
    "id": "openai",
@@ -509,21 +509,12 @@
    "data": "2026-12-08"
   },
   {
-   "id": "0d69908df2eb",
+   "id": "852d3a92c5ac",
    "empresa": "Amazon",
    "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
-   "titulo": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
-   "resumo": "Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second post, see how the system is used day to day, how the team's work has shifted toward agentic engineering, and how they're preparing for greater operational autonomy.",
-   "data": "2026-12-31"
-  },
-  {
-   "id": "7a8c30dd81d8",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
-   "titulo": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
-   "resumo": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations for dependable operations: managed runtime, observability, evaluation, and guardrails, with humans in control of higher-risk changes.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+   "titulo": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+   "resumo": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes.",
    "data": "2026-12-31"
   },
   {
@@ -542,6 +533,15 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
    "titulo": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
    "resumo": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+   "data": "2026-12-30"
+  },
+  {
+   "id": "292bf4b3ca38",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+   "titulo": "Dropbox transforms product launch process with AWS Quick",
+   "resumo": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
    "data": "2026-12-30"
   },
   {

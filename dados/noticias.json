@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-31",
+ "atualizadoEm": "2027-01-01",
  "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
  "itens": [
   {
@@ -26,6 +26,19 @@
    "tituloPt": "AIOps da Samsung Account: Jornada de automação de operações multiagente com o Amazon Bedrock AgentCore",
    "resumoPt": "A equipe de SRE da Samsung Account construiu um sistema AIOps agente no Amazon Bedrock AgentCore para operar um serviço usado por 2,1 bilhões de pessoas. A Parte 1 aborda a arquitetura multiagente e as bases para operações confiáveis: runtime gerenciado, observabilidade, avaliação e guardrails, com humanos no controle de mudanças de maior risco.",
    "traduzidoEm": "2026-12-31T16:56:33.743Z",
+   "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "id": "852d3a92c5ac",
+   "empresa": "Amazon",
+   "fonte": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+   "data": "2026-12-31",
+   "titulo": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+   "resumo": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes.",
+   "tituloPt": "Reduza custos de armazenamento em bloco com Amazon EBS Adaptive Volumes e AWS Transform",
+   "resumoPt": "Os Amazon EBS Adaptive Volumes (gp3a e io2a) cobram armazenamento com base nos dados que você armazena, não na capacidade provisionada, para que volumes migrados possam manter seus tamanhos on-premises sem pagar por espaço vazio. O AWS Transform recomenda o tipo certo de volume EBS para cada carga de trabalho durante uma avaliação de migração e o migra para volumes adaptativos.",
+   "traduzidoEm": "2027-01-01T17:02:35.413Z",
    "modelo": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
@@ -2586,19 +2599,6 @@
    "resumo": "AWS Quick now has a Meta ads AI connector. Meta advertisers can use natural language in Quick to create, manage, and analyze campaigns while staying connected to the Meta ad management network, and combine Meta ad data with first- and third-party sources to build dashboards, documents, slide decks, and automated workflows.",
    "tituloPt": "Meta Ads agora está disponível no AWS Quick",
    "resumoPt": "O AWS Quick agora tem um conector de IA para o Meta Ads. Anunciantes da Meta podem usar linguagem natural no Quick para criar, gerenciar e analisar campanhas, mantendo a conexão com a rede de gerenciamento de anúncios da Meta, e combinar dados do Meta Ads com fontes próprias e de terceiros para criar painéis, documentos, apresentações e fluxos de trabalho automatizados.",
-   "traduzidoEm": "2026-12-03T18:45:32.353Z",
-   "modelo": "claude-sonnet-5-5 (carga inicial)"
-  },
-  {
-   "id": "15d139ec7c49",
-   "empresa": "Amazon",
-   "fonte": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/",
-   "data": "2026-11-21",
-   "titulo": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
-   "resumo": "AWS Quick is the AI workspace built only for work. Today we're releasing updates that help your team get more done: build and run business-process flows in chat, triage your day in the updated web app, get more complete answers from multiple agents at once, and connect new data sources like Meta ads and Amplitude.",
-   "tituloPt": "Novidades no AWS Quick: fluxos mais capazes, uma experiência web atualizada e agentes que trabalham juntos",
-   "resumoPt": "O AWS Quick é o espaço de trabalho de IA feito só para o trabalho. Hoje lançamos atualizações para a sua equipe render mais: crie e execute fluxos de processos de negócios no chat, organize o seu dia no app web atualizado, receba respostas mais completas de vários agentes ao mesmo tempo e conecte novas fontes de dados, como Meta Ads e Amplitude.",
    "traduzidoEm": "2026-12-03T18:45:32.353Z",
    "modelo": "claude-sonnet-5-5 (carga inicial)"
   }

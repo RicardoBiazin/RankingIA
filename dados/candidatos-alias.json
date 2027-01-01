@@ -1,5 +1,11 @@
 [
  {
+  "chave": "grok-5",
+  "parecidas": [
+   "grok"
+  ]
+ },
+ {
   "chave": "muse-wonder-full",
   "parecidas": [
    "muse-wonder"
